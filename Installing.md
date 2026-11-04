@@ -124,4 +124,4 @@ xargs rm < build/install_manifest.txt
 
 On Windows, open Settings, then Apps, then Path of Upgrading, and uninstall it. If you used the zip, delete its folder.
 
-Settings and characters stay after uninstalling. [Your Data and Privacy](Your-Data-and-Privacy) says where they are kept.
+Settings and characters stay after uninstalling, and on Linux so does the autostart entry, so turn off "Start with the desktop" before you uninstall. [Your Data and Privacy](Your-Data-and-Privacy) says where they are kept.

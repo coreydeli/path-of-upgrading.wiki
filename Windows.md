@@ -48,9 +48,11 @@ On Windows, the hotkeys are set in the app only. Change them on the Popup and
 Hotkeys page. The same rules apply as on Linux: one key or one combination, no
 sequences, and "That key is already taken." when a key is in use.
 
-Turn on "Start with the desktop" on the same page to start the app when you sign in.
-That writes an entry to the Run key for your account, so no administrator
-rights are needed. The entry is named Path of Upgrading.
+The app starts when you sign in, from the first time it runs. That writes an
+entry to the Run key for your account, so no administrator rights are needed.
+The entry is named Path of Upgrading. To turn it off, use the "Start with the
+desktop" switch on the same page. Once you've set the switch, it stays as you
+left it, and removing the entry by hand also keeps it off.
 
 ## How copying works
 

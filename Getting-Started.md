@@ -68,4 +68,4 @@ The tray icon has three items:
 - **Pause the Hotkeys** stops the hotkeys until you turn them back on.
 - **Quit** closes the app.
 
-Starting the app again shows the window that is already open, rather than a second copy. To start the app with your desktop, use the switch on the Popup and Hotkeys page. Turn on "Start with the desktop", and it then starts hidden, with only the tray icon.
+Starting the app again shows the window that is already open, rather than a second copy. The app starts with your desktop from the first time it runs, hidden, with only the tray icon. To turn that off, use the "Start with the desktop" switch on the Popup and Hotkeys page.

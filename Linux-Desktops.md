@@ -41,10 +41,13 @@ keep working.
 
 ## Start with the desktop
 
-On the Popup and Hotkeys page, turn on "Start with the desktop". This writes an
+The app starts with your desktop from the first time it runs. It writes an
 entry to `~/.config/autostart`, and the app starts with only the tray icon, as
-`path-of-upgrading --background` does. You can also turn it off in System
-Settings, under autostart.
+`path-of-upgrading --background` does. The switch for it is "Start with the
+desktop" on the Popup and Hotkeys page. Once you've set the switch, it stays as
+you left it, and removing the entry by hand also keeps it off. If the entry
+can't be written the first time, the page says why, and the app tries again at
+the next start. You can also turn it off in System Settings, under autostart.
 
 ## Remote control permission
 

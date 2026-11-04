@@ -12,8 +12,8 @@ On Linux:
   folder, and your history of checked items, in `history.json`.
 - `~/.cache/path-of-upgrading` has what the app learned from the trade site and
   poe.ninja, such as the trade data and the rates.
-- If you turn on "Start with the desktop", `~/.config/autostart` has an entry for
-  the app.
+- `~/.config/autostart` has an entry for the app, written the first time it
+  starts, unless you've turned off "Start with the desktop".
 
 On Windows:
 
@@ -69,10 +69,11 @@ Your session ID is like a password for your account. Treat it that way.
 ## Remove your data
 
 To remove everything the app keeps, close the app, then remove the folders above.
-Remove the autostart entry as well if you turned it on. The session ID stays in
+Remove the autostart entry as well if it's there. The session ID stays in
 the keyring until you sign out, or remove it with your keyring tool.
 
-On Linux, removing the package doesn't remove these folders. See
+On Linux, removing the package doesn't remove these folders or the autostart
+entry, so turn off "Start with the desktop" before you uninstall. See
 [Installing](https://github.com/coreydeli/path-of-upgrading#uninstalling) in the
 README.
 
