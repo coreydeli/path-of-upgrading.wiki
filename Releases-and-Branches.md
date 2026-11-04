@@ -1,0 +1,122 @@
+# Releases and Branches
+
+Work goes through two long-lived branches, `main` and `beta`, and short
+branches cut from `beta`.
+
+## The branches
+
+- `beta` is long-lived and is cut from `main`. It's where the work comes
+  together.
+- Short branches are cut from `beta`, for one piece of work each. Each goes
+  back into `beta` through a pull request.
+- `main` gets `beta` through a pull request, when the owner wants a release.
+
+Merges into `beta` are normal. Merging `beta` into `main` makes a public
+latest release, so that's the owner's decision, and not part of a pull request
+into `beta`.
+
+## Naming branches
+
+Name a short branch for the change, with a prefix that says what kind it is:
+`app/`, `core/`, `fix/`, `pob/`, `trade/`, `review/`, `ci/`, `docs/` or
+`windows/`, as the existing branches do. Examples from the history are
+`pob/timeouts` and `fix/changes-comment`.
+
+Delete a branch once it's merged and has nothing `main` lacks. Delete it on
+your computer and on origin:
+
+```bash
+git branch -d <branch>
+git push origin --delete <branch>
+```
+
+## What a beta release is
+
+Each push to `beta` makes a pre-release, named `v<version>-beta.N`, where `N`
+counts up from 1 for each beta of the same version. The workflow
+`.github/workflows/release.yml` builds the packages for it:
+
+- the Arch package as `<version>betaN`, the form pacman needs
+- the Debian package as `<version>~beta.N`, which sorts before the release
+- the Windows setup exe and the zip
+- the source tarball
+
+## What a main release is
+
+Each push to `main` makes the latest release, named `v<version>`. It goes out
+once, as `.github/scripts/release-tag.sh` only tags a version that doesn't
+exist yet. The release shows as the latest, not as a pre-release.
+
+After a main release, raise the version before the next beta. The version
+lives in three places, and they must agree:
+
+- `CMakeLists.txt`, on the `project(... VERSION ...)` line
+- the newest `<release version>` entry in the AppStream metainfo
+- `pkgver` in `packaging/arch/PKGBUILD`
+
+`.github/scripts/check-version.sh` checks that they say the same, and CI runs
+it.
+
+## The scripts
+
+- `release-tag.sh` works out the version, the tag, whether it's a pre-release,
+  and the package versions. It warns when the tag already exists.
+- `release-notes.sh` writes the notes. GitHub's generated list of pull requests
+  comes first, since the previous tag, then a list of every commit under
+  "Every commit". The previous tag is the last beta when the release is a beta,
+  and the last main release otherwise. `.github/release.yml` sorts GitHub's
+  list into Features, Fixes, Documentation and Other changes, by each pull
+  request's label.
+- `check-version.sh` checks the three version numbers.
+
+## The release workflow
+
+`release.yml` runs on pushes to `main` and `beta`, and on pull requests that
+change how releases are made, `ci.yml` among them. A pull request only checks
+them and doesn't release. The jobs run in this order:
+
+1. Source works out the version and the tag, and makes the source tarball.
+2. Build runs the CI workflow, `ci.yml`, with a job for each platform that
+   builds and tests it. When there is something to release, or on a pull
+   request, each job also makes its package from the same build, so the
+   packages are what the tests ran on. On Arch Linux, `makepkg` builds, tests
+   and packages in one go.
+3. Release makes the GitHub release with `gh release create`, and a
+   `SHA256SUMS` file for every file in it. It runs only when every platform
+   has passed.
+
+## Commit titles
+
+Commit titles aren't reused. Each commit gets its own title, so the release
+notes list each change once. If a title is used already, change the wording.
+
+Keep commits small, as one change each, and push the branch often.
+
+## Pull requests
+
+Open a pull request from your branch into `beta`:
+
+```bash
+gh pr create --base beta
+```
+
+Merge it as a merge commit, and keep the branch's history:
+
+```bash
+gh pr merge <number> --merge
+git checkout beta && git pull --ff-only
+```
+
+After it's merged, check that `beta` builds with no warnings and that
+`ctest -j8` passes on it. See [Testing](Testing).
+
+## Checking a release
+
+Before a main release, check that:
+
+- the release run is green on `beta`, on Arch Linux, Debian 13 and Windows
+- the three version numbers agree
+- the release notes list the changes you expect
+- the packages install and run, at least on Arch and Debian 13
+
+The owner decides when a main release goes out.

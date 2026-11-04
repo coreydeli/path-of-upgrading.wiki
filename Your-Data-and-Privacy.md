@@ -1,0 +1,84 @@
+# Your Data and Privacy
+
+This page says where Path of Upgrading keeps your data, what it sends out, and
+what to keep private.
+
+## Where the data is
+
+On Linux:
+
+- `~/.config/path-of-upgradingrc` has the settings.
+- `~/.local/share/path-of-upgrading` has your characters, in a `characters`
+  folder, and your history of checked items, in `history.json`.
+- `~/.cache/path-of-upgrading` has what the app learned from the trade site and
+  poe.ninja, such as the trade data and the rates.
+- If you turn on "Start with the desktop", `~/.config/autostart` has an entry for
+  the app.
+
+On Windows:
+
+- `AppData\Local\path-of-upgradingrc` has the settings.
+- `AppData\Roaming\path-of-upgrading` has your characters and history.
+- `AppData\Local\path-of-upgrading\cache` has what the app learned from the
+  trade site and poe.ninja.
+- "Start with the desktop" adds a Path of Upgrading entry to the Run key for
+  your account.
+
+## What is not in those folders
+
+Your session ID (POESESSID) is not in any of them. It is in the system keyring:
+
+- On Linux, a secret service such as KWallet.
+- On Windows, the Windows Credential Manager.
+
+The app has no insecure fallback. If the keyring isn't running, the app can't
+keep your session ID, and it says so.
+
+## What the app sends
+
+The app talks to these places, and only these.
+
+- The official trade site, for searches and listings. It sends your session ID
+  to the trade site only, and only when you're signed in.
+- poe.ninja, for currency rates.
+- Path of Building, which runs on your computer with no network access. The
+  Flatpak runs with `--unshare=network`, so it can't send anything out.
+
+The app doesn't send your settings, your characters or your history anywhere.
+
+## Keep private
+
+Don't post these in an issue, a chat or a screenshot:
+
+- your session ID (POESESSID),
+- your settings file, or
+- your own Path of Building builds.
+
+Check any logs and screenshots for them before you post. See
+[the bug report form](https://github.com/coreydeli/path-of-upgrading/issues/new/choose)
+for what to include instead.
+
+## Session ID
+
+Paste your session ID on the Trade page to sign in. The app saves it to the
+keyring, and it doesn't show it again. To sign out, use the Trade page's
+"Signed In" card, which removes it from the keyring.
+
+Your session ID is like a password for your account. Treat it that way.
+
+## Remove your data
+
+To remove everything the app keeps, close the app, then remove the folders above.
+Remove the autostart entry as well if you turned it on. The session ID stays in
+the keyring until you sign out, or remove it with your keyring tool.
+
+On Linux, removing the package doesn't remove these folders. See
+[Installing](https://github.com/coreydeli/path-of-upgrading#uninstalling) in the
+README.
+
+## Related pages
+
+- [Trade Search](Trade-Search) for signing in.
+- [Windows](Windows) for the Windows locations.
+- [Linux Desktops](Linux-Desktops) for the autostart entry.
+- Source for the paths: https://github.com/coreydeli/path-of-upgrading/blob/main/src/app/app.cpp

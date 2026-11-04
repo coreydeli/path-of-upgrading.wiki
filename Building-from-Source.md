@@ -1,0 +1,191 @@
+# Building from Source
+
+This page is for building Path of Upgrading yourself. If you only want to use
+it, get a release from the
+[releases page](https://github.com/coreydeli/path-of-upgrading/releases)
+instead, as [Installing](Installing) says.
+
+## Requirements
+
+Path of Upgrading needs these to build. The minimum versions are the ones
+Debian 13 has.
+
+- A C++20 compiler, CMake 3.21 and Ninja
+- Qt 6.8 or newer, with Core, Gui, Network, Widgets, Qml, Quick, Quick
+  Controls 2, DBus, Test and QuickTest
+- KDE Frameworks 6.13 or newer: Kirigami, Declarative, I18n, GlobalAccel,
+  Notifications, StatusNotifierItem, WindowSystem and DBusAddons, and Config
+  for the tests
+- Kirigami Addons 1.7 or newer
+- LayerShellQt 6
+- Qt6Keychain
+- The xcb libraries: xcb, xcb-keysyms, xcb-randr, xcb-xfixes and xcb-xtest
+- zlib, which the build finds for Path of Building codes
+
+The scripts in
+[`.github/scripts`](https://github.com/coreydeli/path-of-upgrading/blob/beta/.github/scripts)
+list the package names on Arch Linux and Debian 13:
+[install-arch.sh](https://github.com/coreydeli/path-of-upgrading/blob/beta/.github/scripts/install-arch.sh)
+and
+[install-debian.sh](https://github.com/coreydeli/path-of-upgrading/blob/beta/.github/scripts/install-debian.sh).
+Other distros call the packages by close names.
+
+To run it, you need a secret service for the keyring (KWallet on Plasma), a
+system tray that shows StatusNotifierItem icons, and Path of Building if you
+want to import builds. See the [README](https://github.com/coreydeli/path-of-upgrading/blob/beta/README.md#requirements).
+
+## Getting the code
+
+Clone the repository from GitHub. Work on `beta`, which is where branches are
+merged, or on `main` for the last release:
+
+```bash
+git clone https://github.com/coreydeli/path-of-upgrading.git
+cd path-of-upgrading
+git checkout beta
+```
+
+Or unpack the source tarball from a release, which is named
+`path-of-upgrading-<version>.tar.gz`.
+
+## A debug build
+
+A debug build has the symbols and the checks you want while you change code.
+Configure it into a folder called `build`, then build:
+
+```bash
+cmake -B build -G Ninja -DCMAKE_BUILD_TYPE=Debug
+cmake --build build
+```
+
+The build must finish with no warnings, as CI treats them as errors. See
+[Testing](Testing) for how to run the tests.
+
+## A release build
+
+A release build is the one you install or hand to someone else:
+
+```bash
+cmake -B build -G Ninja -DCMAKE_BUILD_TYPE=Release
+cmake --build build
+```
+
+Pass `-DBUILD_TESTING=OFF` to leave out the tests. The Windows release does
+that.
+
+## Running it from the build folder
+
+The program is in the build folder, so you can run it without installing:
+
+```bash
+build/src/path-of-upgrading
+```
+
+It takes these options:
+
+- `--background` starts with only the tray icon, without the window
+- `--help` lists the options
+- `--version` prints the version
+
+Starting it while it's already running shows the window that is open, rather
+than a second copy.
+
+## Installing to ~/.local
+
+Install it for you alone, with its entry in the application menu:
+
+```bash
+cmake --install build --prefix ~/.local
+```
+
+That installs the program, the desktop file, the icon, the AppStream metainfo
+and the notifications file. To install for everyone, use `sudo cmake --install
+build`, which puts it in `/usr/local`.
+
+To remove an install made this way, run this in the source folder, with `sudo`
+if you installed it for everyone:
+
+```bash
+xargs rm < build/install_manifest.txt
+```
+
+## The Arch Linux package
+
+The package is in `packaging/arch`. Its PKGBUILD reads the source from a
+tarball named for the version, so make that first from the repository, then
+run `makepkg` in the folder. `makepkg` won't run as root, and `-s` installs
+what the package needs with pacman:
+
+```bash
+git archive --prefix=path-of-upgrading-0.1.0/ -o packaging/arch/path-of-upgrading-0.1.0.tar.gz HEAD
+cd packaging/arch
+makepkg -s
+```
+
+Use the version in `CMakeLists.txt` and the PKGBUILD in place of `0.1.0`.
+The release builds set the version this way, and check that the three say
+the same. See [Releases and Branches](Releases-and-Branches).
+
+## The Debian package
+
+On Debian 13, make the package with `cpack` in the build folder, after a
+release build:
+
+```bash
+cmake -B build -G Ninja -DCMAKE_BUILD_TYPE=Release
+cmake --build build
+cd build
+cpack
+```
+
+`cpack` makes `path-of-upgrading_<version>-1_amd64.deb`. Install it with apt,
+which installs what it depends on:
+
+```bash
+sudo apt install ./path-of-upgrading_*_amd64.deb
+```
+
+The package lists the QML modules the app loads at run time, which the
+libraries don't show. See `packaging/debian.cmake` in the repository for the
+details.
+
+## Building on Windows, in MSYS2
+
+Windows builds in the UCRT64 shell of [MSYS2](https://www.msys2.org). Open the
+UCRT64 shell, go to the source folder, and install what the build needs. The
+script installs the Qt, Kirigami and KDE packages, LuaJIT and NSIS:
+
+```bash
+sh .github/scripts/install-msys2.sh
+```
+
+Then configure and build, in Release as the CI does:
+
+```bash
+cmake -B build -G Ninja -DCMAKE_BUILD_TYPE=Release
+cmake --build build
+```
+
+On Windows the program is `build/path-of-upgrading.exe`, at the top of the
+build folder.
+
+To make the installer and the zip, as the release does, run the packaging
+script from an empty folder in the UCRT64 shell. It takes the build folder,
+the version, and the label the files are named with:
+
+```bash
+mkdir dist
+cd dist
+sh ../.github/scripts/package-windows.sh ../build 0.1.0 0.1.0-local
+```
+
+That makes `path-of-upgrading-0.1.0-local-setup.exe` and
+`path-of-upgrading-0.1.0-local-windows.zip` in `dist`. The script copies in
+the libraries the program loads from MSYS2, the QML modules, the icons, and
+LuaJIT for Path of Building. The installer is built with NSIS, which the
+install script installs.
+
+The Windows code is in `src/platform/win`, and the Windows packaging is in
+`packaging/windows`.
+
+These steps are the ones the CI runs. They're checked there, on each push.

@@ -1,0 +1,77 @@
+# Trade Results
+
+The results window shows the listings from the last trade search. It sits
+over the game, on the side away from the popup, and it stays on the same screen
+as the popup.
+
+## Open the window
+
+There are two ways to open it.
+
+- Choose "Show Results" on the popup. This is there only after a search has
+  listed something.
+- Press the Results hotkey, Ctrl+Shift+D by default. It toggles the window, so
+  press it again to close it. It does nothing while the hotkeys are paused.
+
+The results come from the last search you ran. The window doesn't search by
+itself.
+
+## What each listing shows
+
+Each row shows:
+
+- The item's name, and its price.
+- The price in exalts or divines, when the rates are for the league you
+  searched. For example, "about 3 div" or "about 40 ex".
+- The verdict for the character you play. It says whether the listing is an
+  upgrade, by how much, and what it changes, in the same way the popup does.
+- What the listing compares with, such as "vs Grim Crown".
+- Whether the seller is online or offline, or whether it's an instant buyout.
+- The item level, and the defences or DPS of the base.
+- Gear score, when Path of Building isn't used. It reads "Gear score 13 D, yours
+  5", for example.
+
+A listing that would drop one of your resistances under the cap says so, as
+"Caps your fire resistance".
+
+## Load more
+
+The window asks the trade site for ten listings at a time. Choose "Load More"
+at the bottom to get the next ten.
+
+The trade site lists only the first part of a large search. When that happens,
+the window says "The trade site lists only the first %1. Open it to see the
+rest." Use "Open on the Trade Site" to see the rest on the trade site itself.
+
+## How the verdicts are made
+
+The listings are judged for the character you play, by the same steps the popup
+uses. Path of Building judges five listings at a time, and the window says
+"Checking with Path of Building" while it works.
+
+The verdicts are made again when you change character, change your build, or
+change the Path of Building settings.
+
+If Path of Building can't judge a listing, the row says so, and the gear score
+is used where it can be.
+
+## When a search fails
+
+If the trade site couldn't take a search, the popup says why, and it still offers
+"Open on the Trade Site" for that search. Choose "Try Again" in the results
+window to run the same search again.
+
+## What isn't in the window
+
+The results window only shows the values. It doesn't have saved searches, price
+alerts, whisper buttons, a character sheet, "What's it worth?", a custom search,
+or sorting and filters. To do any of those, use the trade site.
+
+## Related pages
+
+- [Trade Search](Trade-Search) for how the searches start.
+- [Hotkeys and the Overlay](Hotkeys-and-the-Overlay) for the Results key.
+- [Path of Building](Path-of-Building) for the verdicts' source.
+- [Troubleshooting](Troubleshooting) for what to do when a search fails.
+- Source for the results window: https://github.com/coreydeli/path-of-upgrading/blob/main/src/app/qml/ResultsCard.qml
+- Source for the rows: https://github.com/coreydeli/path-of-upgrading/blob/main/src/app/qml/ResultRow.qml

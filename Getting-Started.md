@@ -1,0 +1,71 @@
+# Getting Started
+
+This page takes you from a fresh install to checking your first item. Install the app first, from [Installing](Installing).
+
+## The keys
+
+| Key | What it does |
+| --- | --- |
+| F2 (default) | Checks the item under the mouse, and shows the popup for it. |
+| Ctrl+Shift+D (default) | Shows or hides the trade results of your last search. |
+| Ctrl+C in the game | Also checks gear you copy yourself, when "Also check gear you copy yourself" is on (it is on by default). |
+| Ctrl+Alt+C | The copy the app makes when "Use advanced copy" is on. It tells prefixes from suffixes, so the popup can show what is left to craft. |
+
+Both hotkeys are changed on the Popup and Hotkeys page. The full list is on [Hotkeys and the Overlay](Hotkeys-and-the-Overlay).
+
+## 1. Install Path of Building (optional)
+
+Without Path of Building, items are judged by a gear score or your stat weights. With it, the app judges items by what your build does. On Linux the Flatpak is the easiest:
+
+```bash
+flatpak install flathub community.pathofbuilding.PathOfBuilding
+```
+
+Open it once for Path of Exile 2 so it downloads what it needs. More is on [Path of Building](Path-of-Building).
+
+## 2. Open Path of Upgrading
+
+Start it from the app menu, or run this in a terminal.
+
+```bash
+path-of-upgrading
+```
+
+The main window opens on the Characters page. Closing the window doesn't quit the app. The tray icon keeps it running.
+
+## 3. Add a character, or import a build
+
+You play one character at a time, and the app judges items for that character. You don't need a build to start.
+
+- To start from nothing, type a name under **Add a Character** and press **Add**. The new character is the one you play.
+- To start from your build, copy its code or link from Path of Building, paste it under **Import a Build**, and press **Import**. The gear, the build and the gear score profile come with it. If you have no character yet, one is made for the build.
+- You can also choose a `.xml` file with **From a File**, or pick a build saved in Path of Building's Builds folder under **Saved in Path of Building**.
+- If you wear gear or set stat weights before adding a character, the app makes one called **My character** and plays it. Rename it on the Characters page.
+
+More on this is on [Characters and Builds](Characters-and-Builds).
+
+## 4. Check the hotkey
+
+The check hotkey is F2 at first. To change it, go to the Popup and Hotkeys page. On KDE the key is also kept in the desktop's shortcut settings, and the app follows what the desktop has.
+
+## 5. Check an item in the game
+
+Hover an item in the game until its tooltip shows, then press F2. The game needs to be in front, and the app must be running.
+
+If the app can't read the item, the popup says why. For example, "No item under the mouse" means no tooltip was showing where the mouse was.
+
+## 6. Read the popup
+
+The popup shows the item's name, a verdict and a score, then the changes it would make. The rest is on [The Popup](The-Popup).
+
+To keep the item, press **Wear as** and pick its slot. The item then takes the place of what you had there.
+
+## The tray icon
+
+The tray icon has three items:
+
+- **Show** brings the window back.
+- **Pause the Hotkeys** stops the hotkeys until you turn them back on.
+- **Quit** closes the app.
+
+Starting the app again shows the window that is already open, rather than a second copy. To start the app with your desktop, use the switch on the Popup and Hotkeys page. Turn on "Start with the desktop", and it then starts hidden, with only the tray icon.

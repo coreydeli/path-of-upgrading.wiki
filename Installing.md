@@ -1,0 +1,127 @@
+# Installing
+
+Each [release](https://github.com/coreydeli/path-of-upgrading/releases) has the files for each system. Betas are marked as pre-releases. Their packages are named `<version>betaN` for Arch and `<version>~beta.N` for Debian and Windows.
+
+| System | File |
+| --- | --- |
+| Arch Linux, and distros built from it | `path-of-upgrading-*-x86_64.pkg.tar.zst` |
+| Debian 13 | `path-of-upgrading_*_amd64.deb` |
+| Windows, installed | the setup exe, `path-of-upgrading-<version>-setup.exe` |
+| Windows, no install | the zip, `path-of-upgrading-<version>-windows.zip` |
+| Any other Linux, to build yourself | `path-of-upgrading-<version>.tar.gz` |
+
+The app runs on Linux with KDE Plasma on Wayland. [Linux Desktops](Linux-Desktops) says what else works.
+
+## Arch Linux
+
+Update the system first, then install the package you downloaded.
+
+```bash
+sudo pacman -Syu
+```
+
+```bash
+sudo pacman -U ./path-of-upgrading-*-x86_64.pkg.tar.zst
+```
+
+## Debian 13
+
+apt installs the package with what it needs, when you give it the file's path.
+
+```bash
+sudo apt install ./path-of-upgrading_*_amd64.deb
+```
+
+If apt can't find what the app depends on, build it from source instead.
+
+## Other Linux distros
+
+Build the app from the source in the release. First install the libraries listed in [Building from Source](Building-from-Source).
+
+Unpack the source.
+
+```bash
+tar -xf path-of-upgrading-<version>.tar.gz
+```
+
+Go into the folder it made.
+
+```bash
+cd path-of-upgrading-<version>
+```
+
+Configure the build.
+
+```bash
+cmake -B build -G Ninja -DCMAKE_BUILD_TYPE=Release
+```
+
+Build it.
+
+```bash
+cmake --build build
+```
+
+Install it for you alone.
+
+```bash
+cmake --install build --prefix ~/.local
+```
+
+To install it for everyone, in `/usr/local`, run `sudo cmake --install build` instead.
+
+## Windows
+
+The setup exe installs the app for you alone, without asking for an administrator. It puts the app in `AppData\Local\Programs\Path of Upgrading`. The zip has the same program, and needs no installing. Unzip it anywhere and open `path-of-upgrading.exe`.
+
+The Windows builds are not signed yet. The first time you open one, SmartScreen says it doesn't know the app. Choose More info, then Run anyway.
+
+More on Windows is on the [Windows](Windows) page.
+
+## Checking a download
+
+Each release has a `SHA256SUMS` file. Put it in the same folder as the files you downloaded. On Linux, run this there.
+
+```bash
+sha256sum --ignore-missing -c SHA256SUMS
+```
+
+On Windows, in PowerShell, compare the output with the line for the file in `SHA256SUMS`.
+
+```powershell
+Get-FileHash path-of-upgrading-<version>-setup.exe
+```
+
+## Path of Building
+
+Path of Building judges items with your build. The app doesn't include it, so install it on its own. On Linux, the Flatpak from Flathub is the easiest.
+
+```bash
+flatpak install flathub community.pathofbuilding.PathOfBuilding
+```
+
+Open it once for Path of Exile 2 so it downloads what it needs. The app finds the Flatpak by itself. Without Path of Building, items are judged by the gear score or your stat weights. See [Path of Building](Path-of-Building).
+
+## Uninstalling
+
+Arch Linux:
+
+```bash
+sudo pacman -R path-of-upgrading
+```
+
+Debian:
+
+```bash
+sudo apt remove path-of-upgrading
+```
+
+Built from source, run this in the source folder, with `sudo` if you installed it for everyone.
+
+```bash
+xargs rm < build/install_manifest.txt
+```
+
+On Windows, open Settings, then Apps, then Path of Upgrading, and uninstall it. If you used the zip, delete its folder.
+
+Settings and characters stay after uninstalling. [Your Data and Privacy](Your-Data-and-Privacy) says where they are kept.

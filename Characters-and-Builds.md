@@ -1,0 +1,86 @@
+# Characters and Builds
+
+You can keep several characters. Each has its own gear, build, stat weights, ignored stats, gear score profile and resistances. You play one at a time, and the app judges items for that character.
+
+The Characters page is shown first when the app opens.
+
+## The Characters page
+
+Your characters are listed under **Your Characters**. Each row shows the name and the build, or "No build imported".
+
+- Pick the radio button on a row to play that character.
+- **Rename** changes the name.
+- **Remove** deletes the character, with its gear, weights and imported build. The app asks first.
+
+To add one, type a name under **Add a Character** and press **Add**. The new character is the one you play.
+
+## My character
+
+You don't need to add a character before you use the app. If you wear gear or set stat weights with no character yet, the app makes one called **My character** and plays it. Rename it on this page.
+
+## Importing a build
+
+Import a build under **Import a Build**, in one of three ways.
+
+- **Code or link**: paste a Path of Building code, or a link to one, then press **Import**. A link is downloaded first, and the button says "Downloading the Build" while it does.
+- **From a File**: choose a `.xml` build file.
+- **Saved in Path of Building**: the builds saved in Path of Building's Builds folder are listed. Press one to import it. **Look Again** checks for builds you have saved since the page opened.
+
+The build's gear goes on the character you play. With no character yet, a new one is made. It is named after the file, or else after the build's ascendancy, or else its class.
+
+Items you copied in the game are kept, so the build's gear doesn't replace them.
+
+After an import, a message says what happened, or why the import failed. Some links and files can't be imported. Examples of the reasons:
+
+- "That's a build for Path of Exile 1."
+- "That isn't a Path of Building code or a link to one."
+- "That link doesn't give a Path of Building code."
+
+## Build profile on import
+
+Each import chooses a gear score profile for the build, unless you picked one yourself:
+
+- Minions, when the build has minion damage.
+- Energy Shield attacker, when the build's Energy Shield is over twice its Life and its main skill attacks.
+- Energy Shield spellcaster, when the build's Energy Shield is over twice its Life and its main skill doesn't attack.
+- Life and resistances, otherwise.
+
+The message says which profile it chose. If you change the profile on the Gear Score page, a later import leaves it alone. See [Gear Score and Stat Weights](Gear-Score-and-Stat-Weights) for what each profile wants.
+
+## The Gear page
+
+**Your Gear** shows what the character you play wears.
+
+- Each main slot is listed, with the item's name and base, and the gear score of the item in that slot with its grade.
+- Items that came with the build say "from Path of Building".
+- **Take Off** removes an item.
+- **Overall gear score** is the average of the main slots, with its grade.
+- The three main slots with the lowest gear scores, such as "Gloves 31, Boots 40, Belt 44", are named at the top, with where to start, such as "Start with Gloves."
+- Under a slot's score is what would raise it: stats the item is missing that your build wants, stats it has that your build doesn't use, and weak rolls, which are stats under half of an excellent roll.
+- An empty main slot says what your build wants most there, such as "Your build wants most: Life, Fire res, Movement speed."
+- A card below lists the weapon swap, flasks, charms and jewels.
+
+To wear an item you have found, hover it in the game, press the check hotkey, then pick its slot under **Wear as** in the popup.
+
+## Your Resistances
+
+The resistances card shows what the character resists now. They come from one of two places:
+
+- Your build in Path of Building, with what you wear now. This is used once a build is imported.
+- Numbers you type in off your character sheet. Turn on **Typed in off your character sheet** to do this. Type Fire, Cold, Lightning and Chaos in. Each takes a number from -200 to 500.
+
+Two more settings sit under them:
+
+- **Maximum resistance** is the cap. It is 75 unless your passive tree raises it.
+- **Margin over the maximum** is the buffer above the cap that you want to keep.
+
+The popup uses these to warn when an item drops a resistance below the cap.
+
+## Checked Items
+
+**Checked Items** lists the items you checked lately, newest first.
+
+- **Check Again** shows the popup for that item again. It is judged for the character you play now.
+- **Forget Them** empties the list, after a confirmation. Forgetting the items doesn't forget their stats, which the stat picker still offers.
+
+With no items yet, the page says so, with the check hotkey, which is F2 by default.

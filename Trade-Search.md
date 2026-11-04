@@ -1,0 +1,105 @@
+# Trade Search
+
+From the popup, Path of Upgrading can search the official trade site for items
+that are better than the one you checked. This page covers the settings and what
+each kind of search does. For the listings, see [Trade Results](Trade-Results).
+
+Searches use the official Path of Exile trade site:
+https://www.pathofexile.com/trade2
+
+## Turn trade on or off
+
+On the Trade page, turn trade searches on or off. When they are off, the popup
+doesn't offer the search buttons, and it says why.
+
+Trade is off in these cases:
+
+- You turned it off. The app says "Trade searches are turned off in the settings."
+- You play solo self-found. There's no trading in it, so the app says "There's
+  no trading in solo self-found, so trade searches are off."
+
+## Choose the league
+
+Set the league you play in on the Trade page. Hardcore leagues are in the list,
+and so is Standard, which is last.
+
+The rates the app uses to price items come from poe.ninja, for the league you
+search. Rates are kept for an hour, one file per league. If poe.ninja can't be
+reached, the app waits five minutes before it tries again.
+
+## Sign in with your session ID
+
+Signed out, the trade site takes only simple searches. Upgrade searches then look
+for a few key stats from your build, and the results still show what each
+listing changes.
+
+To sign in, paste your session ID (POESESSID) on the Trade page and press Enter.
+The app keeps it in the system keyring:
+
+- On Linux, the keyring is a secret service, such as KWallet.
+- On Windows, it is the Windows Credential Manager.
+
+The app never writes the session ID to a file. To sign out, use the Trade page's
+"Signed In" card. Signed in, the searches can use your whole build, through
+Path of Building, as described below.
+
+Never post your session ID in an issue or a chat.
+
+## The kinds of search
+
+The popup has four search buttons for gear. They appear when trade is on.
+
+- Find Upgrades. Looks for items in the same slot that score higher than the one
+  you wear.
+- Same or Better. Looks for items with the same stats or better.
+- By My Weights. Looks for items that are better by the stat weights you set.
+- Bases to Craft On. Looks for base items to craft on, for the slot.
+
+Each search reports what it's doing. You may see "Searching the trade site", or
+"Waiting N seconds for the trade site" when the site asks the app to slow down.
+
+## Upgrade searches and Path of Building
+
+When you're signed in, Path of Building has the build loaded, and it's on, an
+upgrade search asks Path of Building what each mod is worth in that slot. It
+then searches for the mods that matter most to your build. Path of Building
+weighs damage and survivability by the slider on its page.
+
+Without a weighing, the search goes by the gear score. Flasks and charms are
+never weighed, so they always go by the gear score.
+
+## When a search finds nothing
+
+If a search finds nothing, the app tries again with looser limits. There are
+three levels of looseness. When the site says the search is too complex, the app
+drops filters and tries again. It remembers the size that worked, and the next
+search starts there.
+
+If the site says "The trade site says the search has too many filters.", the
+app will still try a smaller search. You can also run a search by hand on the
+trade site.
+
+## Budget
+
+Each search keeps to a budget, in the currency you pick. When poe.ninja has a
+divine rate and "Go by poe.ninja's rate" is on in the Budget card, the budget
+uses it. Otherwise it uses "Exalted Orbs to a Divine Orb", which you set.
+
+## Rate limits
+
+The trade site limits how fast the app can ask. Signed out, it allows 30
+searches in 5 minutes, and it bans the address for 30 minutes after going past
+that. The app spaces its requests out to keep under the limit, and it shows the
+wait while it does.
+
+Go easy on live searches while you're testing. Each one counts toward the limit.
+
+## Related pages
+
+- [Trade Results](Trade-Results) for the results window.
+- [Path of Building](Path-of-Building) for the build that weighs items.
+- [Hotkeys and the Overlay](Hotkeys-and-the-Overlay) for the keys that open the
+  popup.
+- [Troubleshooting](Troubleshooting) for trade messages you may see.
+- Source for the trade page: https://github.com/coreydeli/path-of-upgrading/blob/main/src/app/qml/TradePage.qml
+- Source for the searches: https://github.com/coreydeli/path-of-upgrading/blob/main/src/app/tradefinder.cpp
