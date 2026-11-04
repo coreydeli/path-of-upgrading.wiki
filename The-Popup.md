@@ -87,7 +87,7 @@ Some rows and notes sit behind **Show More**, so the popup stays short. Press **
 
 - **Stats that change**: every stat that changes, with what you have now and with the item.
 - **Gear score points**: what the gear score is made of, with the points each stat adds. The points add up to the score. Each says how close it is, as "80% of an excellent roll", and rune stats say "runes count half".
-- **Gear notes**: a resistance note, "Not used by your build:" with the stats it doesn't use, and "Missing what your build wants:" with the ones the item lacks.
+- **Gear notes**: a resistance note, "Not in the gear score:" with the stats the profile doesn't rate, and "Missing what your build wants:" with the ones the item lacks.
 
 ## Path of Building status
 

@@ -10,10 +10,10 @@ The app judges an item in one of three ways. Which one it uses depends on your c
 
 A build profile says what a kind of character wants from its gear. The Gear Score page lists these profiles:
 
-- **Life and resistances**: the default. It is a safe all-rounder for any build: life, resistances, Armour or Evasion and movement speed. Weapons are rated by damage per second.
-- **Energy Shield spellcaster**: spell skill levels, spell and elemental damage, cast speed and critical hits on weapons. Energy Shield and resistances on armour.
-- **Energy Shield attacker**: weapon damage, attack speed, critical hits and added damage to attacks, with Energy Shield, resistances and movement speed to stay alive.
-- **Minion summoner on Energy Shield**: minion skill levels and Spirit first, then ally and minion damage, Energy Shield and resistances. Movement speed on boots.
+- **Life and resistances**: the default. It is a safe all-rounder for any build: life, resistances, Armour or Evasion and movement speed. Weapons are rated by damage per second. It also rates stun threshold, and life regeneration and flask life recovery in the slots that roll them.
+- **Energy Shield spellcaster**: spell skill levels, spell and elemental damage, cast speed and critical hits on weapons. Energy Shield and resistances on armour. It also rates Energy Shield recharge, mana regeneration and stun threshold.
+- **Energy Shield attacker**: weapon damage, attack speed, critical hits and added damage to attacks, with Energy Shield, resistances and movement speed to stay alive. It also rates Energy Shield recharge and stun threshold.
+- **Minion summoner on Energy Shield**: minion skill levels and Spirit first, then ally and minion damage, Energy Shield and resistances. Movement speed on boots. It also rates Energy Shield recharge, mana regeneration, life regeneration and stun threshold.
 - **None, by my stat weights alone**: no gear score. Items are judged by your stat weights.
 
 Pick a profile on the Gear Score page, under **Build profile**. The page shows what the chosen one wants.
@@ -26,6 +26,8 @@ Each slot has its own list of what the profile wants, with how much each stat co
 
 A stat only counts in the slots where it is wanted. For example, movement speed counts on boots.
 
+Utility stats, such as stun threshold and Energy Shield recharge, count for much less than the main stats, so they never outweigh them.
+
 Some things are left out of the score:
 
 - Stats you ignore. See [Ignored stats](#ignored-stats) below.
@@ -36,13 +38,17 @@ Under **Show More** on the [popup](The-Popup), **Gear score points** shows the p
 
 ## What the gear score tells you
 
-Under a slot on the Gear page, and in the popup's gear notes, the app says what would raise the score:
+On the Gear page, each slot lists what would raise its score, as labelled lines. On a wide window they sit beside the item. On a narrow one they go under it.
 
-- **Missing what your build wants**: the most important stats the item doesn't have, such as "Missing what your build wants: Life, Fire res."
-- **Not used by your build**: the stats on the item that the profile has no use for.
-- **Weak rolls**: up to three stats rolled under half of an excellent roll, the weakest first, such as "Weak rolls: Life 40%, Cold res 35% of an excellent roll." Runes aren't rolls, so they are left out.
+- **Missing**: the most important stats the item doesn't have, such as "Life, Fire res".
+- **Not scored**: the stats on the item that the build profile doesn't rate. The gear score adds nothing for them. That doesn't mean your build has no use for them, only that the profile doesn't count them.
+- **Weak rolls**: up to three stats rolled under half of an excellent roll, the weakest first, such as "Life 40%, Cold res 35% of an excellent roll". Runes aren't rolls, so they are left out.
 
-An empty main slot says what the build wants most there, such as "Your build wants most: Life, Fire res, Movement speed." The Gear page starts with the weakest slot that has something to improve.
+The popup's gear notes give the missing and not scored stats as full sentences, such as "Missing what your build wants: Life, Fire res." and "Not in the gear score: #% increased Rarity of Items found." The **Start with** line on the Gear page uses the same sentences, weak rolls included.
+
+An empty main slot shows **Wants most**, with the three stats the build wants most there, such as "Life, Fire res, Movement speed".
+
+The Gear page's **Upgrade first** line names the three weakest main slots. Under it, **Start with** names the weakest main slot that has something to fix, and the first thing to fix there, such as "Start with Gloves. Missing what your build wants: Life."
 
 ## How much each stat counts
 
