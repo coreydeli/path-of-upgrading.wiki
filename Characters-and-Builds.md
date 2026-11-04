@@ -58,7 +58,8 @@ The message says which profile it chose. If you change the profile on the Gear S
 - The three main slots with the lowest gear scores, such as "Gloves 31, Boots 40, Belt 44", are named under **Upgrade first** at the top. Under that, **Start with** names the weakest main slot that has something to fix, and the first thing to fix there, such as "Start with Gloves. Missing what your build wants: Life."
 - Each slot's notes sit beside its item on a wide window, or under it on a narrow one, as labelled lines: **Missing** (stats the item lacks that your build wants), **Not scored** (stats on the item that the build profile doesn't rate) and **Weak rolls** (stats under half of an excellent roll).
 - An empty main slot shows **Wants most**, with the three stats your build wants most there, such as "Life, Fire res, Movement speed".
-- A card below lists the weapon swap, flasks, charms and jewels.
+- A card lists the weapon swap, flasks, charms and jewels. On a wide window it
+  sits beside the main gear rather than under it.
 
 To wear an item you have found, hover it in the game, press the check hotkey, then pick its slot under **Wear as** in the popup.
 
