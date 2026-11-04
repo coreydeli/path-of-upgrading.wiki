@@ -4,7 +4,7 @@ The popup appears next to the item when you press the check hotkey over it. This
 
 ## Hiding and moving
 
-The popup hides by itself after 12 seconds by default, as long as the mouse isn't over it. Move the mouse onto it to keep it open. Once the mouse leaves it, it hides a few seconds later. The time is set on the Popup and Hotkeys page, under "Seconds until it hides", from 2 to 120.
+The popup hides by itself after 60 seconds by default, as long as the mouse isn't over it. Move the mouse onto it to keep it open. Once the mouse leaves it, it hides a few seconds later. The time is set on the Popup and Hotkeys page, under "Popup Timeout", from 2 to 120.
 
 Press the check hotkey again while the popup is in the way of the item, and the popup closes first. The app then checks the item under the mouse again.
 

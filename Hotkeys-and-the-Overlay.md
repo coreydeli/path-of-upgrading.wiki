@@ -78,8 +78,8 @@ doesn't read the clipboard. Turn it off the same way to start again.
 
 ## The popup
 
-- The popup hides after a number of seconds, set by "Seconds until it hides".
-  It is 12 seconds by default, and you can set anything from 2 to 120.
+- The popup hides after a number of seconds, set by "Popup Timeout".
+  It is 60 seconds by default, and you can set anything from 2 to 120.
 - While the mouse is over the popup, it stays. It hides a few seconds after
   the mouse leaves it.
 - When it is next to the mouse and you move the mouse well away from it, it

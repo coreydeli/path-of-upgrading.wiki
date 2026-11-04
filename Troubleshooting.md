@@ -50,8 +50,9 @@ shows, then press the key again.
 
 ## The popup doesn't go away
 
-The popup hides after the number of seconds on the Popup and Hotkeys page, 12 by
-default. It stays while the mouse is over it. Choose "Close" to hide it at once.
+The popup hides after the number of seconds set by "Popup Timeout" on the
+Popup and Hotkeys page, 60 by default. It stays while the mouse is over it.
+Choose "Close" to hide it at once.
 
 ## The popup is in the wrong place
 
