@@ -61,7 +61,7 @@ it.
 
 - `release-tag.sh` works out the version, the tag, whether it's a pre-release,
   and the package versions. It warns when the tag already exists.
-- `release-notes.sh` writes the notes. GitHub's generated list of pull requests
+- `release-notes.sh` writes the notes. GitHub's own list of pull requests
   comes first, since the previous tag, then a list of every commit under
   "Every commit". The previous tag is the last beta when the release is a beta,
   and the last main release otherwise. `.github/release.yml` sorts GitHub's
@@ -80,7 +80,9 @@ them and doesn't release. The jobs run in this order:
    builds and tests it. When there is something to release, or on a pull
    request, each job also makes its package from the same build, so the
    packages are what the tests ran on. On Arch Linux, `makepkg` builds, tests
-   and packages in one go.
+   and packages in one go. A branch that changes nothing but Markdown files,
+   the `docs` folder or the issue forms skips these jobs, and they show as
+   skipped, which counts as a pass. Pushes to `main` and `beta` always build.
 3. Release makes the GitHub release with `gh release create`, and a
    `SHA256SUMS` file for every file in it. It runs only when every platform
    has passed.
