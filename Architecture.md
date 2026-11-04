@@ -16,7 +16,7 @@ static libraries.
 - `src/platform` is everything that depends on the operating system. That's
   the overlay windows, the global shortcuts, the secret store (the keyring),
   the tray, the notifier, autostart, opening links and copying text (`Opener`),
-and reading the game.
+  and reading the game.
 - `src/app` is the QML module `PathOfUpgrading` (the static library `pou_app`,
   and the plugin `pou_appplugin`). It has the item reader, the judge, the
   report, the popup, and the App object that ties it all together. Its QML is

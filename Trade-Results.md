@@ -6,10 +6,12 @@ as the popup.
 
 ## Open the window
 
-There are two ways to open it.
+There are three ways to open it.
 
 - Choose "Show Results" on the popup. This is there only after a search has
   listed something.
+- Choose "Show Results" under a slot on the gear page. This is there only after
+  its **Find an Upgrade** search has listed something.
 - Press the Results hotkey, Ctrl+Shift+D by default. It toggles the window, so
   press it again to close it. It does nothing while the hotkeys are paused.
 

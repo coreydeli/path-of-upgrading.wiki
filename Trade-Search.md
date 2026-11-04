@@ -55,6 +55,11 @@ The popup has four search buttons for gear. They appear when trade is on.
 - By My Weights. Looks for items that are better by the stat weights you set.
 - Bases to Craft On. Looks for base items to craft on, for the slot.
 
+The Gear page has one more. **Find an Upgrade** is on each slot with an item,
+while trade is on. It searches for upgrades to the item you wear there, and it
+doesn't change the popup. Its results open with **Show Results**, as described
+on [Trade Results](Trade-Results). See [Characters and Builds](Characters-and-Builds#the-gear-page).
+
 Each search reports what it's doing. You may see "Searching the trade site", or
 "Waiting N seconds for the trade site" when the site asks the app to slow down.
 

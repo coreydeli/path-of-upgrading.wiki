@@ -44,11 +44,11 @@ On the Gear page, each slot lists what would raise its score, as labelled lines.
 - **Not scored**: the stats on the item that the build profile doesn't rate. The gear score adds nothing for them. That doesn't mean your build has no use for them, only that the profile doesn't count them.
 - **Weak rolls**: up to three stats rolled under half of an excellent roll, the weakest first, such as "Life 40%, Cold res 35% of an excellent roll". Runes aren't rolls, so they are left out.
 
-The popup's gear notes give the missing and not scored stats as full sentences, such as "Missing what your build wants: Life, Fire res." and "Not in the gear score: #% increased Rarity of Items found." The **Start with** line on the Gear page uses the same sentences, weak rolls included.
+The popup's gear notes give the missing and not scored stats as full sentences, such as "Missing what your build wants: Life, Fire res." and "Not in the gear score: #% increased Rarity of Items found."
 
 An empty main slot shows **Wants most**, with the three stats the build wants most there, such as "Life, Fire res, Movement speed".
 
-The Gear page's **Upgrade first** line names the three weakest main slots. Under it, **Start with** names the weakest main slot that has something to fix, and the first thing to fix there, such as "Start with Gloves. Missing what your build wants: Life."
+The Gear page's **Recommended Upgrades** card names up to three main slots to upgrade, with the stats to look for in each. Empty slots come first, then the lowest gear scores. See [Characters and Builds](Characters-and-Builds#the-gear-page). Each stat to look for has a minimum of a little over half its top roll in that slot, or less for a resistance when that's all it takes to reach the cap.
 
 ## How much each stat counts
 
