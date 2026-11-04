@@ -33,7 +33,9 @@ It goes in `%APPDATA%\Path of Building Community (PoE2)`.
 
 The app comes with the LuaJIT that runs Path of Building, so you don't need to
 install that. A copy of Path of Building you unzipped somewhere else can be picked
-on the Path of Building page, with "Choose a Folder".
+on the Path of Building page, with "Choose a Folder". If the app can't find
+Path of Building, the page has an Open the Download Page button. Press Look
+Again once it's installed.
 
 ## Play in windowed fullscreen
 

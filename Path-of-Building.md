@@ -17,25 +17,56 @@ flatpak install flathub community.pathofbuilding.PathOfBuilding
 
 Open it once for Path of Exile 2, so it downloads what it needs.
 
+The Path of Building page has the same install options. Its buttons open
+Discover, open Flathub in your browser, or copy the install command. If Flatpak
+itself isn't installed, the page says so first, with a link to
+https://flatpak.org/setup/.
+
 On Windows, use the installer from
 [Path of Building Community (PoE2)](https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2/releases).
+The page has an Open the Download Page button that goes there.
 
-Other Linux installs work too, as long as LuaJIT is installed with them. You can
-point the app at the folder for those (see below).
+Other Linux installs work too, as long as LuaJIT is installed with them. Point
+the app at the folder for those (see below).
 
 ## Let the app find it
 
-The app looks for Path of Building when it starts. The Path of Building page
-shows what it found under "Where It Is".
+The app looks for Path of Building when it starts, and again when you press Look
+Again. The Path of Building page has a card called "Where It Is" that says what
+it found, or what to do.
 
-If it finds nothing, the page says "Path of Building wasn't found." After you
-install it, or after you open it for Path of Exile 2 the first time, choose
-"Look Again".
+When it finds Path of Building, the card says which one it is: the Flatpak from
+Flathub, the one in your data folder, the one in the folder you chose, or the
+one from the installer on Windows. It also shows the folder it runs from, as
+"Program files", and the folder where your builds are kept, as "Your builds".
 
-To point the app at a folder, choose "Choose a Folder" on the same page, or type
-the path into the Folder field. On Windows, pick the folder of a copy you
-unzipped somewhere else. When the Folder field is set, the app looks only
-there. Otherwise it looks for the Flatpak first, then the other usual places.
+When it doesn't find Path of Building, or finds it but can't use it, the card
+says what is wrong, with numbered steps to fix it. The most common cases:
+
+- Not installed: "Path of Building wasn't found." Install it, open it once for
+  Path of Exile 2, then press Look Again.
+- Installed, but not set up for Path of Exile 2 yet: open it once for that game,
+  then press Look Again.
+- LuaJIT missing: install the luajit package on Linux, or install Path of
+  Upgrading again on Windows.
+- It wouldn't start: the card gives the reason. Press Look Again. If it keeps
+  failing, open Path of Building yourself to see whether it works.
+
+Look Again looks again in the usual places, or in the folder you chose.
+"Show Where It Looks" lists every place the app checked, and whether Path of
+Building was there.
+
+## Choose a folder
+
+The Folder field, and "Choose a Folder", are only for a Path of Building you
+installed some other way, such as from its source, the AUR or a zip. On
+Windows, that means a copy you unzipped instead of using its installer. Pick the
+folder with HeadlessWrapper.lua in it, or the folder of its repository. Leave
+the field empty to use the one found.
+
+When the folder is set, the app looks only there. Press "Use the Usual Places"
+to clear it and go back to the usual places. If the folder is no good, the note
+under the field says why.
 
 ## Turn it on
 

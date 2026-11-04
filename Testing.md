@@ -24,8 +24,8 @@ build/tests/tst_parser
 ## The private session bus
 
 Window tests must not reach your real desktop. They must not touch the
-clipboard, map your windows, run XTest, register real global shortcuts or set
-off desktop prompts. So run them on a session bus with no services:
+clipboard, open a page in the browser, map your windows, run XTest, register
+real global shortcuts or set off desktop prompts. So run them on a session bus with no services:
 
 ```bash
 cd build && dbus-run-session --config-file=../tests/bus.conf -- ctest -j8
@@ -62,6 +62,8 @@ Tests use fakes rather than the real thing. They're in `tests/`:
 - `fakenetwork.h` for the network. `FakeAnswer::never` is a reply that never
   comes, for holding a request open.
 - `fakesecretstore.h` for the keyring
+- `fakeopener.h` for opening pages in the browser and copying text. It keeps
+  what it's asked to open and copy, and does neither.
 - `fakeglobalshortcuts.h`, `faketray.h` and `fakenotifier.h` for the desktop
 - `fakepob.cpp` and `fakepob.h`, a stand-in for Path of Building. It answers
   `eval`, `weigh` and `summary`, and tests read what it was asked with

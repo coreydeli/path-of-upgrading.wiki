@@ -15,7 +15,8 @@ static libraries.
   of Building engine (`pobengine`), which runs Path of Building headless.
 - `src/platform` is everything that depends on the operating system. That's
   the overlay windows, the global shortcuts, the secret store (the keyring),
-  the tray, the notifier, autostart, and reading the game.
+  the tray, the notifier, autostart, opening links and copying text (`Opener`),
+and reading the game.
 - `src/app` is the QML module `PathOfUpgrading` (the static library `pou_app`,
   and the plugin `pou_appplugin`). It has the item reader, the judge, the
   report, the popup, and the App object that ties it all together. Its QML is
@@ -65,10 +66,12 @@ takes commands such as `load`, `equip`, `eval`, and `weigh`, and answers each
 one. The engine has timeouts for start (90 seconds), load (120 seconds), and
 each request (30 seconds, plus 3 seconds per item).
 
-`src/core/pobinstall.cpp` finds Path of Building in this order: the folder
-you set, then the Windows AppData install, then the Flatpak
-(`community.pathofbuilding.PathOfBuilding`), then a folder that holds a
-LuaJIT. The Path of Building engine only starts when a check needs it.
+`src/core/pobinstall.cpp` finds Path of Building. A folder you set is the only
+place it looks. Otherwise it checks the Windows AppData install, then the Flatpak
+(`community.pathofbuilding.PathOfBuilding`), then the data folder of
+rusty-path-of-building, which needs `luajit` on the path. `src/core/pobguide.cpp`
+turns the result into what the Path of Building page shows. The Path of Building
+engine only starts when a check needs it.
 
 ## Settings and characters
 
@@ -89,8 +92,8 @@ side. Its constructor wires these together, and `followSettings`,
 `followKeys` and `followTrade` keep them in step with the settings.
 
 Tests build `App` with fakes in place of the platform and the network: a
-`FakeGameInput`, `FakeGlobalShortcuts`, `FakeNetwork`, and a fake Path of
-Building. See [Testing](Testing).
+`FakeGameInput`, `FakeGlobalShortcuts`, `FakeOpener`, `FakeNetwork`, and a fake
+Path of Building. See [Testing](Testing).
 
 ## Desktop integration
 

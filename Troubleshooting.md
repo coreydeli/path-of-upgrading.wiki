@@ -76,8 +76,33 @@ nothing to show it.
 
 ## Path of Building
 
-- "Path of Building wasn't found." Install it, then choose "Look Again" on the
-  Path of Building page. See [Path of Building](Path-of-Building).
+The "Where It Is" card on the Path of Building page says what is wrong and what
+to do. Press Look Again after you have fixed it.
+
+- "Path of Building wasn't found." Follow the steps on the page. On Linux,
+  install Path of Building from Flathub, with Open in Discover, Open Flathub in
+  the Browser, or Copy the Install Command. Open it once for Path of Exile 2,
+  then press Look Again. On Windows, press Open the Download Page, run the
+  installer, then press Look Again. See [Path of Building](Path-of-Building).
+- "Path of Building is installed, but not set up for Path of Exile 2 yet." Open
+  "Path of Building PoE 2" from your application menu, wait until its window
+  shows, then press Look Again.
+- "Path of Building was found, but LuaJIT is missing." On Linux, install the
+  luajit package with your package manager, then restart Path of Upgrading. On
+  Windows, install Path of Upgrading again to put LuaJIT back.
+- "Path of Building was found, but it wouldn't start." The card gives the
+  reason. Press Look Again. If it keeps failing, open Path of Building yourself
+  to see whether it works.
+- "There's no Path of Building in the folder you chose." or "The folder you
+  chose has Path of Building for Path of Exile 1." Pick the right folder, or
+  press Use the Usual Places to clear it.
+- "The Path of Building in the folder you chose needs LuaJIT." Install the
+  luajit package and restart Path of Upgrading, or press Use the Usual Places.
+- "Path of Building is there now." Press Look Again.
+
+These come up while Path of Building is running, and the popup falls back to
+the gear score or your stat weights when they do:
+
 - "Path of Building didn't start in time." It waited 90 seconds. Open
   Path of Building once by itself, to see whether it starts.
 - "Path of Building didn't answer in time." A request took too long. Try the
