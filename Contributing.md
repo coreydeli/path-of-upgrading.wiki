@@ -76,8 +76,18 @@ shows when you open one. Say what the change does, split into Features, Fixes
 and Other changes, and how you tested it. Keep the pull request to one piece
 of work.
 
-Label it `enhancement` for a feature, `bug` for a fix, or `documentation` for
-docs. The release notes group the pull requests by those labels.
+Start its title with its kind and a colon, then a short sentence, such as
+"Feature: Spread the settings pages across a wide window", and give it the
+label that matches:
+
+- `Feature:` with `enhancement`
+- `Bug:` with `bug`
+- `Docs:` with `documentation`
+- `CI:` with `ci`, for builds, tests and releases on GitHub Actions
+- `Maintenance:` with `maintenance`, for revision passes and tidying
+
+The release notes group the pull requests by those labels. Commit titles
+don't get the kind.
 
 The owner merges pull requests into `beta`, after CI passes. Merges into `main`
 make releases, and are the owner's decision alone. See

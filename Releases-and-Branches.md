@@ -65,8 +65,8 @@ it.
   comes first, since the previous tag, then a list of every commit under
   "Every commit". The previous tag is the last beta when the release is a beta,
   and the last main release otherwise. `.github/release.yml` sorts GitHub's
-  list into Features, Fixes, Documentation and Other changes, by each pull
-  request's label.
+  list into Features, Fixes, Documentation, CI, Maintenance and Other
+  changes, by each pull request's label.
 - `check-version.sh` checks the three version numbers.
 
 ## The release workflow
