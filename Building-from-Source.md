@@ -21,6 +21,8 @@ Debian 13 has.
 - Qt6Keychain
 - The xcb libraries: xcb, xcb-keysyms, xcb-randr, xcb-xfixes and xcb-xtest
 - zlib, which the build finds for Path of Building codes
+- The QML module `QtQuick.Shapes`, which the app loads when it runs. On Debian
+  13 it's `qml6-module-qtquick-shapes`.
 
 The scripts in
 [`.github/scripts`](https://github.com/coreydeli/path-of-upgrading/blob/beta/.github/scripts)
@@ -159,9 +161,9 @@ which installs what it depends on:
 sudo apt install ./path-of-upgrading_*_amd64.deb
 ```
 
-The package lists the QML modules the app loads at run time, which the
-libraries don't show. See `packaging/debian.cmake` in the repository for the
-details.
+The package lists the QML modules the app loads at run time, which the libraries
+don't show, such as `qml6-module-qtquick-shapes` for `QtQuick.Shapes`. See
+`packaging/debian.cmake` in the repository for the details.
 
 ## Building on Windows, in MSYS2
 

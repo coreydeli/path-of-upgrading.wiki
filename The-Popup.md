@@ -10,18 +10,20 @@ Press the check hotkey again while the popup is in the way of the item, and the 
 
 By default the popup goes next to the mouse, on its right, or on its left when there is no room. "Where it shows" on the Settings page can put it on the left, the right or the top of the screen instead. See [Hotkeys and the Overlay](Hotkeys-and-the-Overlay).
 
+The popup fades in and rises a little when it opens. It doesn't do that with Plain decorations, or when the desktop has animations off. Decorations is set on the [Appearance](Appearance) page.
+
 To move the popup, drag it by its title, the item's name at the top. It stays where you put it until you check another item. When you copy an item yourself with Ctrl+C, the popup goes by the mouse, as the mouse is where you copied it.
 
 ## The header
 
-- The item's name.
+- A title band across the top, with the item's name in the heading font and in its rarity color.
 - **Close** closes the popup.
 - A line under the name gives the base type, the item class and the item level.
 - With advanced copy on, a line says what is open for crafting, such as "Open affixes: 1 prefix, 2 suffixes" or "No open affixes".
 
 ## The verdict
 
-The verdict is the main word at the top, and the score sits beside it. The verdicts are:
+The verdict is the main word, in a banner under the title. The gear score sits beside it as a ring, or as text with Plain decorations. The verdicts are:
 
 | Verdict | What it means |
 | --- | --- |
@@ -80,6 +82,8 @@ The table is titled "If you equip it". Its columns are "Now", "With it", and the
 With Path of Building, the table has DPS and Effective HP before and after, and each resistance. A resistance note says whether it is under the cap, off the cap, or capped by the item.
 
 Without Path of Building, the table has the resistances, the totals that change, and the gear score. The totals are Life, Energy Shield, Armour, Evasion, Mana, Spirit, the three attributes, movement speed and minion skill levels, as far as the item changes them. A resistance note says "under the cap", "barely capped", or how many points it is over the cap.
+
+Each gain or loss has a bar behind it, sized against the biggest change in the table. A gain's bar grows to the right from the middle, and a loss's to the left.
 
 ## Show More
 

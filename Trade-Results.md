@@ -1,8 +1,8 @@
 # Trade Results
 
-The results window shows the listings from the last trade search. It sits
-over the game, on the side away from the popup, and it stays on the same screen
-as the popup.
+The results window shows the listings from the last trade search. It has a title
+band and the same frame as the popup. It sits over the game, on the side away
+from the popup, and it stays on the same screen as the popup.
 
 ## Open the window
 
@@ -20,18 +20,21 @@ itself.
 
 ## What each listing shows
 
-Each row shows:
+Each listing is a card in a frame. The card has a strip in the item's rarity
+color, and its name is in that color. The frame lights up when the mouse is over
+the card. Each card shows:
 
-- The item's name, and its price.
+- The item's name, and its price in a gold box.
 - The price in exalts or divines, when the prices are for the league you
   searched. For example, "about 3 div" or "about 40 ex".
-- The verdict for the character you play. It says whether the listing is an
-  upgrade, by how much, and what it changes, in the same way the popup does.
+- The verdict for the character you play, as a small tag. It says whether the
+  listing is an upgrade, by how much, and what it changes, in the same way the
+  popup does.
 - What the listing compares with, such as "vs Grim Crown".
 - Whether the seller is online or offline, or whether it's an instant buyout.
 - The item level, and the defences or DPS of the base.
-- Gear score, when Path of Building isn't used. It reads "Gear score 13 D, yours
-  5", for example.
+- Gear score, when Path of Building isn't used, as a small ring. With Plain
+  decorations it's text instead, such as "Gear score 13 D, yours 5".
 
 A listing that would drop one of your resistances under the cap says so, as
 "Caps your fire resistance".
