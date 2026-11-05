@@ -40,7 +40,8 @@ The app talks to these places, and only these.
 
 - The official trade site, for searches and listings. It sends your session ID
   to the trade site only, and only when you're signed in.
-- poe.ninja, for currency rates.
+- poe.ninja, for currency rates. While trade is on, the app asks for them every
+  10 minutes by default, and you can change that on the Trade page.
 - Path of Building, which runs on your computer with no network access. The
   Flatpak runs with `--unshare=network`, so it can't send anything out.
 
@@ -63,6 +64,9 @@ for what to include instead.
 Paste your session ID on the Trade page to sign in. The app saves it to the
 keyring, and it doesn't show it again. To sign out, use the Trade page's
 "Signed In" card, which removes it from the keyring.
+
+It's a cookie in your browser, from signing in to the Path of Exile website,
+and "Where Do I Find It?" on the Trade page has the steps.
 
 Your session ID is like a password for your account. Treat it that way.
 

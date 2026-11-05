@@ -32,8 +32,15 @@ Set the league you play in on the Trade page. Hardcore leagues are in the list,
 and so is Standard, which is last.
 
 The rates the app uses to price items come from poe.ninja, for the league you
-search. Rates are kept for an hour, one file per league. If poe.ninja can't be
-reached, the app waits five minutes before it tries again.
+search. Each league's rates are kept in a file. While trade searches are on,
+the app asks poe.ninja for them again every 10 minutes, so they stay current.
+"Update poe.ninja's rate every" on the Trade page sets the wait, from 1 to 60
+minutes, and it's off when "Go by poe.ninja's rate" is off.
+
+Under that row, the Trade page says when the rates were last updated, as in
+"Rates updated 5 minutes ago." If poe.ninja can't be reached, it says why and
+when they were last updated, and the app waits twice as long after each failure,
+up to an hour, until poe.ninja answers again.
 
 ## Sign in with your session ID
 
@@ -46,6 +53,11 @@ The app keeps it in the system keyring:
 
 - On Linux, the keyring is a secret service, such as KWallet.
 - On Windows, it is the Windows Credential Manager.
+
+The session ID is a cookie in your browser, from signing in to the Path of
+Exile website. "Where Do I Find It?" on the Trade page's "Signed In" card shows
+the steps for Firefox and Chrome, and "Open the Sign In Page" opens the website's
+sign in page in your browser.
 
 The app never writes the session ID to a file. To sign out, use the Trade page's
 "Signed In" card. Signed in, the searches can use your whole build, through
