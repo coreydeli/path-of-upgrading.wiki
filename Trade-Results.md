@@ -23,7 +23,7 @@ itself.
 Each row shows:
 
 - The item's name, and its price.
-- The price in exalts or divines, when the rates are for the league you
+- The price in exalts or divines, when the prices are for the league you
   searched. For example, "about 3 div" or "about 40 ex".
 - The verdict for the character you play. It says whether the listing is an
   upgrade, by how much, and what it changes, in the same way the popup does.

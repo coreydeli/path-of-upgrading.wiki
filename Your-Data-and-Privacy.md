@@ -11,7 +11,7 @@ On Linux:
 - `~/.local/share/path-of-upgrading` has your characters, in a `characters`
   folder, and your history of checked items, in `history.json`.
 - `~/.cache/path-of-upgrading` has what the app learned from the trade site and
-  poe.ninja, such as the trade data and the rates.
+  poe.ninja, such as the trade data and the currency prices.
 - `~/.config/autostart` has an entry for the app, written the first time it
   starts, unless you've turned off "Start with the desktop".
 
@@ -40,7 +40,7 @@ The app talks to these places, and only these.
 
 - The official trade site, for searches and listings. It sends your session ID
   to the trade site only, and only when you're signed in.
-- poe.ninja, for currency rates. While trade is on, the app asks for them every
+- poe.ninja, for currency prices. While trade is on, the app asks for them every
   10 minutes by default, and you can change that on the Trade page.
 - Path of Building, which runs on your computer with no network access. The
   Flatpak runs with `--unshare=network`, so it can't send anything out.

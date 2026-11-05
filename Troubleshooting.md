@@ -124,9 +124,9 @@ the gear score or your stat weights when they do:
   search. If it still fails, search on the trade site instead.
 - "Waiting N seconds for the trade site." The trade site asked the app to slow
   down. Wait for it to finish. See [Trade Search](Trade-Search).
-- "poe.ninja didn't answer in time." or "Couldn't reach poe.ninja", then when
-  the rates were last updated, on the Trade page. The app keeps the rates it
-  had and asks again later, waiting longer after each failure, up to an hour.
+- "poe.ninja didn't answer in time." or "Couldn't reach poe.ninja", then "Last
+  updated N minutes ago." on the Trade page. The app keeps the prices it had
+  and asks again later, waiting longer after each failure, up to an hour.
   Check your connection if it keeps happening.
 
 ## Signing in

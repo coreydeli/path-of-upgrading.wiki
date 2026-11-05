@@ -11,7 +11,7 @@ static libraries.
   gear score, resistances, trade query building, budgets, leagues, the Path of
   Building build import and verdicts, settings, and character storage.
 - `src/services` does the network and the processes. That's the trade client
-  and searcher, the trade data and currency rates from poe.ninja, and the Path
+  and searcher, the trade data and currency prices from poe.ninja, and the Path
   of Building engine (`pobengine`), which runs Path of Building headless.
 - `src/platform` is everything that depends on the operating system. That's
   the overlay windows, the global shortcuts, the secret store (the keyring),

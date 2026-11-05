@@ -31,16 +31,17 @@ Trade is off in these cases:
 Set the league you play in on the Trade page. Hardcore leagues are in the list,
 and so is Standard, which is last.
 
-The rates the app uses to price items come from poe.ninja, for the league you
-search. Each league's rates are kept in a file. While trade searches are on,
+The currency prices the app uses come from poe.ninja, for the league you
+search. Each league's prices are kept in a file. While trade searches are on,
 the app asks poe.ninja for them again every 10 minutes, so they stay current.
-"Update poe.ninja's rate every" on the Trade page sets the wait, from 1 to 60
-minutes, and it's off when "Go by poe.ninja's rate" is off.
+"Update poe.ninja's prices every" on the Trade page sets the wait, from 1 to 60
+minutes, and it's greyed out when "Use poe.ninja's currency prices" is off.
 
-Under that row, the Trade page says when the rates were last updated, as in
-"Rates updated 5 minutes ago." If poe.ninja can't be reached, it says why and
-when they were last updated, and the app waits twice as long after each failure,
-up to an hour, until poe.ninja answers again.
+Under that row, the Trade page says when the prices were last updated, as in
+"Prices updated 5 minutes ago." Before the first prices come in, it says "The
+prices haven't come in yet." If poe.ninja can't be reached, it says why, plus
+"Last updated 20 minutes ago.", and the app waits twice as long after each
+failure, up to an hour, until poe.ninja answers again.
 
 ## Sign in with your session ID
 
@@ -115,8 +116,10 @@ listings that cost more. Either one shows "Any" when it has no limit.
 "Currency" picks what both prices are counted in.
 
 Each search keeps to a budget, in the currency you pick. When poe.ninja has a
-divine rate and "Go by poe.ninja's rate" is on in the Budget card, the budget
-uses it. Otherwise it uses "Exalted Orbs to a Divine Orb", which you set.
+price for a Divine Orb and "Use poe.ninja's currency prices" is on in the Budget
+card, the budget uses that price, in Exalted Orbs. When that switch is off, or
+poe.ninja has no price yet, it uses "Exalted Orbs to a Divine Orb", which you
+set.
 
 ## Rate limits
 
