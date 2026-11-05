@@ -11,7 +11,7 @@ This page takes you from a fresh install to checking your first item. Install th
 | Ctrl+C in the game | Also checks gear you copy yourself, when "Also check gear you copy yourself" is on (it is on by default). |
 | Ctrl+Alt+C | The copy the app makes when "Use advanced copy" is on. It tells prefixes from suffixes, so the popup can show what is left to craft. |
 
-Both hotkeys are changed on the Popup and Hotkeys page. The full list is on [Hotkeys and the Overlay](Hotkeys-and-the-Overlay).
+Both hotkeys are changed on the Settings page. The full list is on [Hotkeys and the Overlay](Hotkeys-and-the-Overlay).
 
 ## 1. Install Path of Building (optional)
 
@@ -46,7 +46,7 @@ More on this is on [Characters and Builds](Characters-and-Builds).
 
 ## 4. Check the hotkey
 
-The check hotkey is F2 at first. To change it, go to the Popup and Hotkeys page. On KDE the key is also kept in the desktop's shortcut settings, and the app follows what the desktop has.
+The check hotkey is F2 at first. To change it, go to the Settings page. On KDE the key is also kept in the desktop's shortcut settings, and the app follows what the desktop has.
 
 ## 5. Check an item in the game
 
@@ -68,4 +68,4 @@ The tray icon has three items:
 - **Pause the Hotkeys** stops the hotkeys until you turn them back on.
 - **Quit** closes the app.
 
-Starting the app again shows the window that is already open, rather than a second copy. The app starts with your desktop from the first time it runs, hidden, with only the tray icon. To turn that off, use the "Start with the desktop" switch on the Popup and Hotkeys page.
+Starting the app again shows the window that is already open, rather than a second copy. The app starts with your desktop from the first time it runs, hidden, with only the tray icon. To turn that off, use the "Start with the desktop" switch on the Settings page.

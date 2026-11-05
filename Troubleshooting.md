@@ -13,13 +13,13 @@ Check these in order. The table lists each key and where it works.
 | --- | --- | --- |
 | F2 | Over an item in the game | Check the hotkeys aren't paused, and that no other program has the key |
 | Ctrl+Shift+D | Over the game | Check the hotkeys aren't paused. It shows the results, so run a search first |
-| Ctrl+C | In the game, when "Also check gear you copy yourself" is on | Turn that setting on, on the Popup and Hotkeys page |
+| Ctrl+C | In the game, when "Also check gear you copy yourself" is on | Turn that setting on, on the Settings page |
 | Ctrl+Alt+C | Sent by the app when "Use advanced copy" is on | Turn that setting on only if F2 copies nothing |
 
 Then check the rest.
 
 - The hotkeys are paused. Look at the tray icon, or at the Pause switch on the
-  Popup and Hotkeys page.
+  Settings page.
 - A key was still held down. The app says, "A key was still down after F2, so the
   game wasn't asked to copy. Let go of the other keys, then press F2 again."
 - On KDE, the desktop's shortcuts service isn't running. The app says, "KDE's
@@ -51,7 +51,7 @@ shows, then press the key again.
 ## The popup doesn't go away
 
 The popup hides after the number of seconds set by "Popup Timeout" on the
-Popup and Hotkeys page, 60 by default. It stays while the mouse is over it.
+Settings page, 60 by default. It stays while the mouse is over it.
 Choose "Close" to hide it at once.
 
 ## The popup is in the wrong place

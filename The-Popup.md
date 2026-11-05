@@ -4,11 +4,11 @@ The popup appears next to the item when you press the check hotkey over it. This
 
 ## Hiding and moving
 
-The popup hides by itself after 60 seconds by default, as long as the mouse isn't over it. Move the mouse onto it to keep it open. Once the mouse leaves it, it hides a few seconds later. The time is set on the Popup and Hotkeys page, under "Popup Timeout", from 2 to 120.
+The popup hides by itself after 60 seconds by default, as long as the mouse isn't over it. Move the mouse onto it to keep it open. Once the mouse leaves it, it hides a few seconds later. The time is set on the Settings page, under "Popup Timeout", from 2 to 120.
 
 Press the check hotkey again while the popup is in the way of the item, and the popup closes first. The app then checks the item under the mouse again.
 
-By default the popup goes next to the mouse, on its right, or on its left when there is no room. "Where it shows" on the Popup and Hotkeys page can put it on the left, the right or the top of the screen instead. See [Hotkeys and the Overlay](Hotkeys-and-the-Overlay).
+By default the popup goes next to the mouse, on its right, or on its left when there is no room. "Where it shows" on the Settings page can put it on the left, the right or the top of the screen instead. See [Hotkeys and the Overlay](Hotkeys-and-the-Overlay).
 
 To move the popup, drag it by its title, the item's name at the top. It stays where you put it until you check another item. When you copy an item yourself with Ctrl+C, the popup goes by the mouse, as the mouse is where you copied it.
 
@@ -37,7 +37,7 @@ The verdict is the main word at the top, and the score sits beside it. The verdi
 | Equipped | It is the item you wear |
 | Unique | A unique judged without Path of Building. Uniques have fixed mods, so they don't get a gear score. |
 
-Green is better and red is worse. "Colorblind friendly colors" on the Popup and Hotkeys page makes them blue and orange.
+Green is better and red is worse. "Colorblind friendly colors" on the Settings page makes them blue and orange.
 
 Under the score, a line says what it replaces, such as "vs Grim Crown", or "in your Helmet slot" for the item you wear.
 
