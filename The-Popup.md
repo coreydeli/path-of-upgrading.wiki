@@ -75,6 +75,20 @@ When Path of Building has judged the item, three figures sit under the verdict: 
 
 Up to four stat lines show the stats that change and count for you, such as "+30 to maximum Life". A range shows as its average.
 
+## If you wear it in
+
+A ring, charm or jewel can fit in more than one place. When you wear something in at least two of them, the popup shows "If you wear it in" under the verdict and the headline figures, above the changes table. It is always shown, not only under Show More. It has one row for each place:
+
+- **The place**, such as "Ring 1".
+- **What is worn there now**, by its name, or "Empty".
+- **What changes** if the item goes in that place instead. By gear score that is the change in gear score, such as "+12 gear score", and by your weights it reads like "+3 by your weights". With Path of Building it is the change in DPS and Effective HP in percent, such as "+12.5% DPS" or "-1.2% Effective HP", with "Minion DPS" for a minion build. If Path of Building has nothing to measure damage or Effective HP by, it shows the change "for your build".
+
+The place the verdict is for has a small "Best" tag. By gear score that is the weakest item you wear there, and with Path of Building the place it says is best, so the row and the verdict agree.
+
+The "Wear as" buttons work as before. Each one wears the item in the place on the button.
+
+Nothing shows for gear that fits in one slot, or when only one of the places has something in it. By gear score only rings, charms and jewels are compared, not weapon sets.
+
 ## The changes table
 
 The table is titled "If you equip it". Its columns are "Now", "With it", and the change.
