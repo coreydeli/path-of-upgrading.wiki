@@ -41,11 +41,20 @@ counts up from 1 for each beta of the same version. The workflow
 - the Windows setup exe and the zip
 - the source tarball
 
+The beta jobs build with `-DPOU_BETA=ON`, so trade searches start on in a beta.
+`release-tag.sh` prints `beta=true` or `beta=false`, and `release.yml` passes
+that to the `beta` input of `ci.yml`. `ci.yml` adds `-DPOU_BETA=ON` to the
+Debian and Windows configure steps, and `packaging/arch/PKGBUILD` turns the
+option on when `pkgver` contains `beta`.
+
 ## What a main release is
 
 Each push to `main` makes the latest release, named `v<version>`. It goes out
 once, as `.github/scripts/release-tag.sh` only tags a version that doesn't
 exist yet. The release shows as the latest, not as a pre-release.
+
+The release is built without `POU_BETA`, so trade searches start off in it
+until the user turns them on.
 
 After a main release, raise the version before the next beta. The version
 lives in three places, and they must agree:
@@ -60,7 +69,8 @@ it.
 ## The scripts
 
 - `release-tag.sh` works out the version, the tag, whether it's a pre-release,
-  and the package versions. It warns when the tag already exists.
+  whether it's a beta, and the package versions. It prints `beta=true` or
+  `beta=false`, and it warns when the tag already exists.
 - `release-notes.sh` writes the notes. GitHub's own list of pull requests
   comes first, since the previous tag, then a list of every commit under
   "Every commit". The previous tag is the last beta when the release is a beta,

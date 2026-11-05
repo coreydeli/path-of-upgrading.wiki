@@ -73,6 +73,19 @@ cmake --build build
 Pass `-DBUILD_TESTING=OFF` to leave out the tests. The Windows release does
 that.
 
+## A beta build
+
+A beta is built with one more option:
+
+```bash
+cmake -B build -G Ninja -DCMAKE_BUILD_TYPE=Release -DPOU_BETA=ON
+cmake --build build
+```
+
+`-DPOU_BETA=ON` makes the build a beta, which starts with trade searches on. The
+option is off by default, so a build without it starts with trade searches off
+until you turn them on. The beta releases are built with it.
+
 ## Running it from the build folder
 
 The program is in the build folder, so you can run it without installing:
@@ -124,7 +137,8 @@ makepkg -s
 
 Use the version in `CMakeLists.txt` and the PKGBUILD in place of `0.1.0`.
 The release builds set the version this way, and check that the three say
-the same. See [Releases and Branches](Releases-and-Branches).
+the same. The PKGBUILD also turns on `POU_BETA` when `pkgver` contains `beta`,
+as the beta packages do. See [Releases and Branches](Releases-and-Branches).
 
 ## The Debian package
 

@@ -10,11 +10,19 @@ https://www.pathofexile.com/trade2
 ## Turn trade on or off
 
 On the Trade page, turn trade searches on or off. When they are off, the popup
-doesn't offer the search buttons, and it says why.
+doesn't offer the search buttons, and the Trade page and the popup say why.
+
+Betas start with trade searches on, and releases start with them off while
+they're still being tested. Once you change that on the Trade page, your choice
+is kept.
 
 Trade is off in these cases:
 
-- You turned it off. The app says "Trade searches are turned off in the settings."
+- You turned it off. The app says "Trade searches are turned off. Turn them on
+  with Search the trade site, on the Trade page."
+- It's a release, and you haven't turned them on. The app says "Trade searches
+  are off in this release while they're still being tested." and how to turn
+  them on.
 - You play solo self-found. There's no trading in it, so the app says "There's
   no trading in solo self-found, so trade searches are off."
 
@@ -83,6 +91,9 @@ search starts there.
 If the site says "The trade site says the search has too many filters.", the
 app will still try a smaller search. You can also run a search by hand on the
 trade site.
+
+Other errors, such as a search the site couldn't take, end with a message in the
+popup that says why, and you can search again from it.
 
 ## Budget
 

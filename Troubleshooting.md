@@ -115,8 +115,9 @@ the gear score or your stat weights when they do:
 
 ## Trade
 
-- "Trade searches are turned off in the settings." Turn them on, on the Trade
-  page.
+- "Trade searches are turned off." or "Trade searches are off in this release
+  while they're still being tested." Turn them on with Search the trade site,
+  on the Trade page.
 - "There's no trading in solo self-found, so trade searches are off." Trade
   doesn't work in solo self-found, so use a league that allows trading.
 - "The trade site says the search has too many filters." The app tries a smaller

@@ -110,6 +110,11 @@ These show for gear, when trade searches are on. They are:
 - **By My Weights**: better by your stat weights.
 - **Bases to Craft On**: rare bases with your build's key stats, and an open prefix or suffix.
 
+When trade searches are off, a small note takes the place of the search buttons
+and says why: they're turned off, they're off in this release while they're
+still being tested, or there's no trading in solo self-found. It says how to
+turn them on, on the Trade page.
+
 While a search runs, the status reads "Searching the trade site". When the site is busy, it reads "Waiting N seconds for the trade site". A note under it says the site takes only a few searches at a time. When the search is done, it reads something like "3 listed in Standard" or "None listed in Standard right now". Then:
 
 - **Show Results** opens the results window. It shows only when there are listings.
