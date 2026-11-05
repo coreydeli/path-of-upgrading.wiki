@@ -52,15 +52,20 @@ The message says which profile it chose. If you change the profile on the Gear S
 
 **Your Gear** shows what the character you play wears.
 
-- Each main slot is listed, with the item's name and base, and the gear score of the item in that slot with its grade.
-- Items that came with the build say "from Path of Building".
-- **Take Off** removes an item.
 - **Overall gear score** is the average of the main slots, with its grade.
 - **Recommended Upgrades** sits at the top. It lists up to three main slots to upgrade: empty slots first, then the ones with the lowest gear scores. Each shows the slot, the item worn there with its gear score, and **Look for**, with a minimum for each stat, such as "Life 60 or more, Cold res 25 or more, Movement speed 15 or more". Stats the worn item already meets are left out.
-- **Find an Upgrade** is on each slot with an item, while trade searches are on. It searches the trade site for upgrades to that item. The status reads "Searching the trade site", or "Waiting N seconds for the trade site" while it waits, and then "3 listed in Standard", or why the search failed. **Show Results** opens the results window when there are listings. The search doesn't change the popup.
-- Each slot's notes sit beside its item on a wide window, or under it on a narrow one, as labelled lines: **Missing** (stats the item lacks that your build wants), **Not scored** (stats on the item that the build profile doesn't rate) and **Weak rolls** (stats under half of an excellent roll).
-- An empty main slot shows **Wants most**, with the three stats your build wants most there, such as "Life, Fire res, Movement speed".
-- A card lists the weapon swap, flasks, charms and jewels. On a wide window it sits beside the main gear rather than under it.
+- Items that came with the build say "from Path of Building".
+
+On a wide window the main slots are laid out like the equipment screen in the game. The helmet is at the top with the amulet beside it, the weapon and offhand are either side of the body armour, then the gloves, belt and first ring, and the boots and second ring under them. Each slot is a tile with its name, the item's name in its rarity color, and its gear score. An empty slot is a dashed frame that says "Empty". The other worn slots, weapon swap, flasks, charms and jewels, sit in a row underneath.
+
+- Click a tile to pick it. Tab moves between the tiles in the order the screen reads, and Enter or Space picks the one you're on.
+- A panel beside the tiles shows the slot you picked: its item, base type, gear score, the notes, the stats to look for, and its buttons. Until you pick a slot, it says "Pick a slot to see what would improve it." Any slot can be picked, not only the ones under Recommended Upgrades.
+- **Find an Upgrade** searches the trade site for an upgrade to the item in that slot. It's there while trade searches are on, and only when something is worn there. The status reads "Searching the trade site", or "Waiting N seconds for the trade site" while it waits, and then "3 listed in Standard", or why the search failed. **Show Results** opens the results window once a search has listed something. The search doesn't change the popup.
+- **Take Off** removes the item from the slot.
+
+On a narrower window the slots are a plain list instead. Each one shows its item, its gear score and its **Take Off** button, with its notes beside the item or under it. The other worn slots have their own card further down the page. The list has the same notes as the panel.
+
+Each slot's notes are labelled lines: **Missing** (stats the item lacks that your build wants), **Not scored** (stats on the item that the build profile doesn't rate) and **Weak rolls** (stats under half of an excellent roll). An empty main slot shows **Wants most**, with the three stats your build wants most there, such as "Life, Fire res, Movement speed".
 
 To wear an item you have found, hover it in the game, press the check hotkey, then pick its slot under **Wear as** in the popup.
 

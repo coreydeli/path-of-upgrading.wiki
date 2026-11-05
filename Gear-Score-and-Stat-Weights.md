@@ -38,7 +38,7 @@ Under **Show More** on the [popup](The-Popup), **Gear score points** shows the p
 
 ## What the gear score tells you
 
-On the Gear page, each slot lists what would raise its score, as labelled lines. On a wide window they sit beside the item. On a narrow one they go under it.
+On the Gear page, each slot lists what would raise its score, as labelled lines. On a wide window, pick a slot on the equipment screen to see them in the panel beside it. In the list on a narrower window they sit beside the item, or under it when there's no room.
 
 - **Missing**: the most important stats the item doesn't have, such as "Life, Fire res".
 - **Not scored**: the stats on the item that the build profile doesn't rate. The gear score adds nothing for them. That doesn't mean your build has no use for them, only that the profile doesn't count them.

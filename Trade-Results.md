@@ -10,8 +10,9 @@ There are three ways to open it.
 
 - Choose "Show Results" on the popup. This is there only after a search has
   listed something.
-- Choose "Show Results" under a slot on the gear page. This is there only after
-  its **Find an Upgrade** search has listed something.
+- Choose "Show Results" on the gear page, in the panel for a slot or on its
+  Recommended Upgrades row. This is there only after that slot's **Find an
+  Upgrade** search has listed something.
 - Press the Results hotkey, Ctrl+Shift+D by default. It toggles the window, so
   press it again to close it. It does nothing while the hotkeys are paused.
 
