@@ -4,6 +4,8 @@ Path of Building judges items with your build. The app runs Path of Building
 without its window, loads your build, and asks it what an item does for your
 character. That's the most accurate verdict the app gives.
 
+Its settings are on the Build Analysis page, in the sidebar.
+
 Path of Building is a separate program. Path of Upgrading doesn't include it,
 and doesn't change it.
 
@@ -17,7 +19,7 @@ flatpak install flathub community.pathofbuilding.PathOfBuilding
 
 Open it once for Path of Exile 2, so it downloads what it needs.
 
-The Path of Building page has the same install options. Its buttons open
+The Build Analysis page has the same install options. Its buttons open
 Discover, open Flathub in your browser, or copy the install command. If Flatpak
 itself isn't installed, the page says so first, with a link to
 https://flatpak.org/setup/.
@@ -32,7 +34,7 @@ the app at the folder for those (see below).
 ## Let the app find it
 
 The app looks for Path of Building when it starts, and again when you press Look
-Again. The Path of Building page has a card called "Where It Is" that says what
+Again. The Build Analysis page has a card called "Where It Is" that says what
 it found, or what to do.
 
 When it finds Path of Building, the card says which one it is: the Flatpak from
@@ -136,5 +138,5 @@ without sending your build anywhere.
 - [Trade Search](Trade-Search) uses your build's weights for "By My Weights" and
   for upgrade searches when you're signed in.
 - [Troubleshooting](Troubleshooting) has the messages you may see.
-- Source for the Path of Building settings page: https://github.com/coreydeli/path-of-upgrading/blob/main/src/app/qml/PobPage.qml
+- Source for the Build Analysis page: https://github.com/coreydeli/path-of-upgrading/blob/main/src/app/qml/PobPage.qml
 - Source for the Path of Building engine: https://github.com/coreydeli/path-of-upgrading/blob/main/src/services/pobengine.cpp

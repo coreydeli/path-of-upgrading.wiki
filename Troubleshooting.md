@@ -77,7 +77,7 @@ nothing to show it.
 
 ## Path of Building
 
-The "Where It Is" card on the Path of Building page says what is wrong and what
+The "Where It Is" card on the Build Analysis page says what is wrong and what
 to do. Press Look Again after you have fixed it.
 
 - "Path of Building wasn't found." Follow the steps on the page. On Linux,
@@ -111,7 +111,7 @@ the gear score or your stat weights when they do:
 - "Path of Building stopped while starting." Check that Path of Building opens
   for Path of Exile 2.
 - "Couldn't run Path of Building: " followed by the reason. Read the reason, and
-  check the folder on the Path of Building page.
+  check the folder on the Build Analysis page.
 
 ## Trade
 

@@ -57,7 +57,7 @@ The losses are listed biggest first, and the biggest one gives the verdict. They
 - A defence loss: "Effective HP drops 8%", when it drops 5% or more. Life or Energy Shield can drop too, as "Life drops 300 (8%)", with how much of your Life that is in brackets. That shows when the drop is 5% or more of your Life and Energy Shield together.
 - A resistance loss: "Fire res drops below the cap (70% of 75%)", or "Fire res goes further under the cap (from 60% to 50%)".
 
-With "Never lose damage" or "Never lose defences" on, a loss of that kind means the item is never an upgrade. Both are on the Path of Building page.
+With "Never lose damage" or "Never lose defences" on, a loss of that kind means the item is never an upgrade. Both are on the Build Analysis page.
 
 When the item brings a resistance up to its cap, a line reads "Caps your fire resistance", with the resistance named.
 
