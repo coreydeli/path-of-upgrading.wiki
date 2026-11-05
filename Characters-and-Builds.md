@@ -46,7 +46,7 @@ Each import chooses a gear score profile for the build, unless you picked one yo
 - Energy Shield spellcaster, when the build's Energy Shield is over twice its Life and its main skill doesn't attack.
 - Life and resistances, otherwise.
 
-The message says which profile it chose. If you change the profile on the Gear Score page, a later import leaves it alone. See [Gear Score and Stat Weights](Gear-Score-and-Stat-Weights) for what each profile wants.
+The message says which profile it chose. If you change the profile on the Gear Grade page, under Gear in the sidebar, a later import leaves it alone. See [Gear Score and Stat Weights](Gear-Score-and-Stat-Weights) for what each profile wants.
 
 ## The Gear page
 

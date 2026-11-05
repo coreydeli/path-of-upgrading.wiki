@@ -8,7 +8,7 @@ The app judges an item in one of three ways. Which one it uses depends on your c
 
 ## Build profiles
 
-A build profile says what a kind of character wants from its gear. The Gear Score page lists these profiles:
+A build profile says what a kind of character wants from its gear. The Gear Grade page, under Gear in the sidebar, lists these profiles:
 
 - **Life and resistances**: the default. It is a safe all-rounder for any build: life, resistances, Armour or Evasion and movement speed. Weapons are rated by damage per second. It also rates stun threshold, and life regeneration and flask life recovery in the slots that roll them.
 - **Energy Shield spellcaster**: spell skill levels, spell and elemental damage, cast speed and critical hits on weapons. Energy Shield and resistances on armour. It also rates Energy Shield recharge, mana regeneration and stun threshold.
@@ -16,7 +16,7 @@ A build profile says what a kind of character wants from its gear. The Gear Scor
 - **Minion summoner on Energy Shield**: minion skill levels and Spirit first, then ally and minion damage, Energy Shield and resistances. Movement speed on boots. It also rates Energy Shield recharge, mana regeneration, life regeneration and stun threshold.
 - **None, by my stat weights alone**: no gear score. Items are judged by your stat weights.
 
-Pick a profile on the Gear Score page, under **Build profile**. The page shows what the chosen one wants.
+Pick a profile under **Build profile** on the Gear Grade page. The page shows what the chosen one wants.
 
 Importing a build chooses a profile for it. See [Characters and Builds](Characters-and-Builds#build-profile-on-import) for the rule.
 
@@ -52,7 +52,7 @@ The Gear page's **Recommended Upgrades** card names up to three main slots to up
 
 ## Affix Impact
 
-The Gear Score page lists each stat the profile wants, with where it counts. Under **Affix Impact**, each has a box with six levels, from lowest to highest:
+The Gear Grade page lists each stat the profile wants, with where it counts. Under **Affix Impact**, each has a box with six levels, from lowest to highest:
 
 1. Not at all (0x)
 2. Half (0.5x)
@@ -87,7 +87,7 @@ The defaults are:
 - Spirit (base): 1
 - Total DPS of a weapon: 1
 
-On the Stat Weights page, you can:
+On the Stat Weights page, under Gear in the sidebar, you can:
 
 - **Edit a weight** in its box. A weight can be from -1000 to 1000, to three decimals. A negative weight counts against the item.
 - **Remove** a stat with its button, so it no longer counts.
@@ -110,7 +110,7 @@ After **Back to the Defaults**, or after using suggestions, a banner at the top 
 
 ## Ignored stats
 
-The Ignored Stats page lists the stats your character doesn't want counted.
+The Ignored Stats page, under Gear in the sidebar, lists the stats your character doesn't want counted.
 
 - An **ignored** stat counts for nothing in the gear score and your weights. Trade searches leave it out.
 - An **excluded** stat is ignored too, and trade searches also skip every listing that has it.
