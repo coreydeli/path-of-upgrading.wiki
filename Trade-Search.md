@@ -109,6 +109,11 @@ popup that says why, and you can search again from it.
 
 ## Budget
 
+The Budget card on the Trade page has a lowest and a highest price. "Lowest
+price" leaves out listings cheaper than it, and "Highest price" leaves out
+listings that cost more. Either one shows "Any" when it has no limit.
+"Currency" picks what both prices are counted in.
+
 Each search keeps to a budget, in the currency you pick. When poe.ninja has a
 divine rate and "Go by poe.ninja's rate" is on in the Budget card, the budget
 uses it. Otherwise it uses "Exalted Orbs to a Divine Orb", which you set.
