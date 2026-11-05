@@ -11,6 +11,7 @@ Your characters are listed under **Your Characters**. Each row shows the name an
 - Pick the radio button on a row to play that character.
 - **Rename** changes the name.
 - **Remove** deletes the character, with its gear, weights and imported build. The app asks first.
+- **View Gear** makes it the character you play and opens **Your Gear**, which shows what it wears.
 
 To add one, type a name under **Add a Character** and press **Add**. The new character is the one you play.
 
