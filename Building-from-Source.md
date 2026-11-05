@@ -100,6 +100,7 @@ It takes these options:
 
 - `--background` starts with only the tray icon, without the window
 - `--help` lists the options
+- `--setup` shows the setup guide again
 - `--version` prints the version
 
 Starting it while it's already running shows the window that is open, rather

@@ -100,7 +100,9 @@ Path of Building. See [Testing](Testing).
 `Desktop` (`src/app/desktop.h`) joins the tray, the notifier, the overlay
 options and the hotkeys. The app runs one instance through `KDBusService`
 on Linux, and through a local socket on Windows. Starting it again shows the
-window, unless the new start says `--background`.
+window, unless the new start says `--background`. A start with `--setup` brings
+the setup guide up in the window, and with `--background` as well the guide waits
+until the window opens.
 
 The tray is a KStatusNotifierItem on Linux and a Windows tray icon on
 Windows. Notifications use KNotification on Linux, with the events in

@@ -33,6 +33,19 @@ path-of-upgrading
 
 The main window opens on the Characters page. Closing the window doesn't quit the app. The tray icon keeps it running.
 
+## The setup guide
+
+The first time the window opens, a setup guide goes through the first things to set. Press **Set It Up** to go through it, or **Skip** to leave it.
+
+- **Your League** picks the league, with switches for Hardcore and Solo self-found. Solo self-found turns trade searches off, so the Trade Searches step is left out.
+- **Trade Searches** turns trade searches on or off. You can paste your session ID here and press **Save**, or leave it for later. It's kept in your system keyring.
+- **Your Character** adds a character or imports a build, as step 3 below does.
+- **You're All Set** shows the key that checks an item. Press **Finish** to end the guide.
+
+Skip, Escape and Finish all count as done, so the guide doesn't open again. It doesn't open at all for anyone who already has a character or has changed a setting.
+
+To see the guide again, start the program with `--setup`. If the program is already running, the guide opens in its window. With `--background` as well, it opens the next time the window does.
+
 ## 3. Add a character, or import a build
 
 You play one character at a time, and the app judges items for that character. You don't need a build to start.
