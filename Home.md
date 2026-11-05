@@ -20,7 +20,7 @@ It is made for Linux first, with KDE Plasma on Wayland as the first desktop, and
 - [Installing](Installing): the release files for each system, and how to install, check and remove them.
 - [Getting Started](Getting-Started): the first run, from installing Path of Building to checking your first item.
 - [The Popup](The-Popup): what the popup shows, line by line.
-- [Characters and Builds](Characters-and-Builds): your characters, importing builds, and the Gear and Checked Items pages.
+- [Characters and Builds](Characters-and-Builds): your characters, importing builds, and the Gear and Item History pages.
 - [Gear Score and Stat Weights](Gear-Score-and-Stat-Weights): how items are scored, and the weights and ignored stats you can set.
 - [Path of Building](Path-of-Building): installing it, where the app finds it, and setting its folder by hand.
 - [Trade Search](Trade-Search): the four searches on the popup, and what signing in changes.

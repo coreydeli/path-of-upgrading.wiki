@@ -77,9 +77,9 @@ Two more settings sit under them:
 
 The popup uses these to warn when an item drops a resistance below the cap.
 
-## Checked Items
+## Item History
 
-**Checked Items** lists the items you checked lately, newest first.
+**Item History** keeps the items you check, the newest first, up to the last 30: those you check with the hotkey, and gear you copy yourself while the app watches the clipboard. When the list is full, the oldest drops off. The page says this at the top.
 
 - **Check Again** shows the popup for that item again. It is judged for the character you play now.
 - **Forget Them** empties the list, after a confirmation. Forgetting the items doesn't forget their stats, which the stat picker still offers.
