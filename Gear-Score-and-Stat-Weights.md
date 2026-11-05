@@ -50,22 +50,22 @@ An empty main slot shows **Wants most**, with the three stats the build wants mo
 
 The Gear page's **Recommended Upgrades** card names up to three main slots to upgrade, with the stats to look for in each. Empty slots come first, then the lowest gear scores. See [Characters and Builds](Characters-and-Builds#the-gear-page). Each stat to look for has a minimum of a little over half its top roll in that slot, or less for a resistance when that's all it takes to reach the cap.
 
-## How much each stat counts
+## Affix Impact
 
-The Gear Score page lists each stat the profile wants, with where it counts. Each has a box with six levels, from lowest to highest:
+The Gear Score page lists each stat the profile wants, with where it counts. Under **Affix Impact**, each has a box with six levels, from lowest to highest:
 
-1. Not at all
-2. Half as much
-3. As usual
-4. One and a half times as much
-5. Twice as much
-6. Three times as much
+1. Not at all (0x)
+2. Half (0.5x)
+3. Normal (1x)
+4. One and a half (1.5x)
+5. Double (2x)
+6. Three times (3x)
 
-"As usual" is the profile's own setting. Changes are saved for this character only. **Back to the Profile's Own** undoes all of them, and is greyed out until you change one.
+The number is what the stat's points are multiplied by. "Normal (1x)" is the profile's own setting. Changes are saved for this character only. **Back to the Profile's Own** undoes all of them, and is greyed out until you change one.
 
 ## Chaos Inoculation
 
-When Path of Building says the build has Chaos Inoculation, chaos resistance starts at "Not at all" in the gear score. You can still set it to another level. The app keeps this for the character, so it still applies when Path of Building isn't running.
+When Path of Building says the build has Chaos Inoculation, chaos resistance starts at "Not at all (0x)" in the gear score. You can still set it to another level. The app keeps this for the character, so it still applies when Path of Building isn't running.
 
 ## Stat weights
 
