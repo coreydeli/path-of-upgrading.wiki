@@ -133,12 +133,12 @@ run `makepkg` in the folder. `makepkg` won't run as root, and `-s` installs
 what the package needs with pacman:
 
 ```bash
-git archive --prefix=path-of-upgrading-0.1.0/ -o packaging/arch/path-of-upgrading-0.1.0.tar.gz HEAD
+git archive --prefix=path-of-upgrading-0.5.0/ -o packaging/arch/path-of-upgrading-0.5.0.tar.gz HEAD
 cd packaging/arch
 makepkg -s
 ```
 
-Use the version in `CMakeLists.txt` and the PKGBUILD in place of `0.1.0`.
+Use the version in `CMakeLists.txt` and the PKGBUILD in place of `0.5.0`.
 The release builds set the version this way, and check that the three say
 the same. The PKGBUILD also turns on `POU_BETA` when `pkgver` contains `beta`,
 as the beta packages do. See [Releases and Branches](Releases-and-Branches).
@@ -193,11 +193,11 @@ the version, and the label the files are named with:
 ```bash
 mkdir dist
 cd dist
-sh ../.github/scripts/package-windows.sh ../build 0.1.0 0.1.0-local
+sh ../.github/scripts/package-windows.sh ../build 0.5.0 0.5.0-local
 ```
 
-That makes `path-of-upgrading-0.1.0-local-setup.exe` and
-`path-of-upgrading-0.1.0-local-windows.zip` in `dist`. The script copies in
+That makes `path-of-upgrading-0.5.0-local-setup.exe` and
+`path-of-upgrading-0.5.0-local-windows.zip` in `dist`. The script copies in
 the libraries the program loads from MSYS2, the QML modules, the icons, and
 LuaJIT for Path of Building. The installer is built with NSIS, which the
 install script installs.
