@@ -1,12 +1,13 @@
 # Installing
 
-Each [release](https://github.com/coreydeli/path-of-upgrading/releases) has the files for each system. Betas are marked as pre-releases. Their files are named with `<version>betaN` for Arch, `<version>.beta.N` for Debian and Fedora, and `<version>-beta.N` for Windows.
+Each [release](https://github.com/coreydeli/path-of-upgrading/releases) has the files for each system. Betas are marked as pre-releases. Their files are named with `<version>betaN` for Arch, `<version>.beta.N` for Debian and Fedora, and `<version>-beta.N` for Windows and the AppImage.
 
 | System | File |
 | --- | --- |
 | Arch Linux, and distros built from it | `path-of-upgrading-*-x86_64.pkg.tar.zst` |
 | Debian 13 | `path-of-upgrading_*_amd64.deb` |
 | Fedora, with KDE Frameworks 6 | `path-of-upgrading-<version>-1.fc<N>.x86_64.rpm` |
+| Most current distros, as an AppImage | `PathOfUpgrading-<version>-x86_64.AppImage` |
 | Windows, installed | the setup exe, `path-of-upgrading-<version>-setup.exe` |
 | Windows, no install | the zip, `path-of-upgrading-<version>-windows.zip` |
 | Any other Linux, to build yourself | `path-of-upgrading-<version>.tar.gz` |
@@ -48,6 +49,28 @@ sudo dnf install ./path-of-upgrading-*.rpm
 ```
 
 dnf installs what the app needs with it. It needs Fedora with KDE Frameworks 6, so CentOS Stream and RHEL aren't covered. There is no package repository yet, so download each new file by hand.
+
+## AppImage
+
+The AppImage runs on most current distros, with nothing installed first. It needs glibc 2.41
+or newer. Debian 13, Fedora 42, Ubuntu 25.04 and current Arch Linux have it. Ubuntu 24.04
+and Debian 12 are too old, so build from source there.
+
+Make the file executable, then run it.
+
+```bash
+chmod +x PathOfUpgrading-*-x86_64.AppImage
+./PathOfUpgrading-*-x86_64.AppImage
+```
+
+An AppImage mounts itself with FUSE. If it won't start because FUSE is missing, as in a container, start it with `--appimage-extract-and-run`.
+
+```bash
+./PathOfUpgrading-*-x86_64.AppImage --appimage-extract-and-run
+```
+
+It doesn't update itself, so download each new release by hand. "Start with the desktop"
+starts the AppImage file itself, so if you move the file, turn that switch off and on again.
 
 ## Other Linux distros
 
@@ -142,6 +165,8 @@ Built from source, run this in the source folder, with `sudo` if you installed i
 ```bash
 xargs rm < build/install_manifest.txt
 ```
+
+For the AppImage, turn off "Start with the desktop" first, then delete the file.
 
 On Windows, open Settings, then Apps, then Path of Upgrading, and uninstall it. If you used the zip, delete its folder.
 

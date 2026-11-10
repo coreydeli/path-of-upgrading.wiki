@@ -7,28 +7,34 @@ each kind of search does. For the listings, see [Trade Results](Trade-Results).
 Searches use the official Path of Exile trade site:
 https://www.pathofexile.com/trade2
 
+## Betas only
+
+Trade searches are only in the betas. A release has no trade at all: no Trade
+page, no search buttons on the popup, no Find an Upgrade or Show Results on the
+gear page, no results window and no results hotkey. A release doesn't contact
+the trade site or poe.ninja, and it doesn't read the keyring. The league is still set, on the Settings page under
+League, with the Hardcore and Solo self-found switches. The rest of this
+page is about a beta.
+
 ## Turn trade on or off
 
 On the Trade page, turn trade searches on or off. When they are off, the popup
 doesn't offer the search buttons, and the Trade page and the popup say why.
 
-Betas start with trade searches on, and releases start with them off while
-they're still being tested. Once you change that on the Trade page, your choice
-is kept.
+Betas start with trade searches on. Once you change that on the Trade page, your
+choice is kept.
 
 Trade is off in these cases:
 
 - You turned it off. The app says "Trade searches are turned off. Turn them on
   with Search the trade site, on the Trade page."
-- It's a release, and you haven't turned them on. The app says "Trade searches
-  are off in this release while they're still being tested." and how to turn
-  them on.
 - You play solo self-found. There's no trading in it, so the app says "There's
   no trading in solo self-found, so trade searches are off."
 
 ## Choose the league
 
-Set the league you play in on the Trade page. Hardcore leagues are in the list,
+Set the league you play in on the Trade page. In a release, which has no Trade page, it's
+on the Settings page, under League. Hardcore leagues are in the list,
 and so is Standard, which is last.
 
 The currency prices the app uses come from poe.ninja, for the league you

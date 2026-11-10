@@ -40,6 +40,7 @@ counts up from 1 for each beta of the same version. The workflow
 - the Debian package as `<version>~beta.N`, which sorts before the release
 - the Fedora package as `<version>~beta.N`, the same way
 - the Windows setup exe and the zip
+- the AppImage, named `PathOfUpgrading-<version>-x86_64.AppImage`, made on Debian 13
 - the source tarball
 
 The beta jobs build with `-DPOU_BETA=ON`, so trade searches start on in a beta.
@@ -55,8 +56,8 @@ Each push to `main` makes the latest release, named `v<version>`. It goes out
 once, as `.github/scripts/release-tag.sh` only tags a version that doesn't
 exist yet. The release shows as the latest, not as a pre-release.
 
-The release is built without `POU_BETA`, so trade searches start off in it
-until the user turns them on.
+The release is built without `POU_BETA`, so it has no trade at all: no trade
+searches, no Trade page and no results window. The league stays, on the Settings page.
 
 After a main release, raise the version before the next beta. The version
 lives in four places, and they must agree:
@@ -138,5 +139,6 @@ Before a main release, check that:
 - the four version numbers agree
 - the release notes list the changes you expect
 - the packages install and run, at least on Arch, Debian 13 and Fedora
+- the AppImage starts on a clean Fedora and a clean Arch Linux
 
 The owner decides when a main release goes out.

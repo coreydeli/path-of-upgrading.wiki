@@ -17,12 +17,17 @@ XWayland. Nothing needs to be set for that.
 
 The popup is drawn with layer shell, which needs a compositor that supports it,
 like KWin. On a layer shell surface, the popup sits above the game and doesn't
-take the keyboard.
+take the keyboard. The overlay needs LayerShellQt's Wayland plugin, `layer-shell-qt`.
+The Arch, Debian and Fedora packages install it, and so does the AppImage.
 
 ## The hotkeys
 
 The hotkeys are KDE global shortcuts. Plasma keeps them, so you can change them
 in System Settings, under Keyboard, then Shortcuts, as well as in the app.
+
+They're only taken while the game runs. While it's closed, they aren't in that list, so
+change them in the app. Where the app can't see the game's windows, they stay on all
+the time.
 
 If the desktop's shortcuts service isn't running, the app says "KDE's global
 shortcuts service isn't running, so the hotkeys won't work. It comes with
@@ -44,10 +49,12 @@ keep working.
 The app starts with your desktop from the first time it runs. It writes an
 entry to `~/.config/autostart`, and the app starts with only the tray icon, as
 `path-of-upgrading --background` does. The switch for it is "Start with the
-desktop" on the Settings page. Once you've set the switch, it stays as
+desktop" on the Settings page, under Settings in the sidebar. Once you've set the switch, it stays as
 you left it, and removing the entry by hand also keeps it off. If the entry
 can't be written the first time, the page says why, and the app tries again at
-the next start. You can also turn it off in System Settings, under autostart.
+the next start. You can also turn it off in System Settings, under autostart. If you run the app from
+an AppImage, the entry starts that file, so if you move the file, turn the switch off
+and on again.
 
 ## Remote control permission
 
@@ -77,7 +84,7 @@ it again brings the window back.
 ## What to check if something is wrong
 
 - The hotkeys don't work. Check the shortcuts service, and check whether the
-  hotkeys are paused.
+  hotkeys are paused, and that the game is running.
 - The popup doesn't show over the game. Check the desktop. GNOME's Wayland
   session can't show it.
 - The copy doesn't work. Check the remote control prompt, and check that the

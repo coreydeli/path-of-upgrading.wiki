@@ -87,8 +87,9 @@ cmake --build build
 ```
 
 `-DPOU_BETA=ON` makes the build a beta, which starts with trade searches on. The
-option is off by default, so a build without it starts with trade searches off
-until you turn them on. The beta releases are built with it.
+option is off by default, so a build without it has no trade at all: no Trade
+page and no results window. The beta releases are built with it. A build without it still has the league, on the
+Settings page.
 
 ## Running it from the build folder
 
@@ -166,7 +167,8 @@ sudo apt install ./path-of-upgrading_*_amd64.deb
 ```
 
 The package lists the QML modules the app loads at run time, which the libraries
-don't show, such as `qml6-module-qtquick-shapes` for `QtQuick.Shapes`. See
+don't show, such as `qml6-module-qtquick-shapes` for `QtQuick.Shapes`. It also lists `layer-shell-qt`, the Wayland plugin the overlay
+uses, which Debian keeps apart from the library the app links. See
 `packaging/debian.cmake` in the repository for the details.
 
 ## The Fedora package
@@ -192,6 +194,23 @@ Use the version in `CMakeLists.txt` in place of `0.6.0`. Add `--with werror`
 to fail the build on a warning, as CI does, and `--without check` to skip the
 tests, which need an X server and a bus. The package is in
 `~/rpmbuild/RPMS/x86_64`.
+
+## The AppImage
+
+On Debian 13, `package-appimage.sh` makes the AppImage from a release build, as the
+release does. The script is made for Debian 13, where CI runs it in a container with the
+tools it needs installed: curl, binutils, file, qt6-wayland, qt6-svg-plugins and
+layer-shell-qt. Give it the build folder and the version, from an empty folder:
+
+```bash
+mkdir dist
+cd dist
+sh ../.github/scripts/package-appimage.sh ../build 0.6.0
+```
+
+That makes `PathOfUpgrading-0.6.0-x86_64.AppImage` in `dist`. The script downloads two
+tools, linuxdeploy and its Qt plugin, and checks each one's SHA-256 checksum before it
+runs it.
 
 ## Building on Windows, in MSYS2
 

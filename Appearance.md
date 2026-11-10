@@ -1,6 +1,6 @@
 # Appearance
 
-The Appearance page is in the sidebar. It sets the colors, the decorations and
+The Appearance page is under Settings in the sidebar, beside the Settings page. It sets the colors, the decorations and
 the fonts of the app. Each change is saved as soon as you make it.
 
 ## Theme

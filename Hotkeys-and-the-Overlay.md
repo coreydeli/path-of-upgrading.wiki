@@ -9,7 +9,7 @@ This page lists the keys, how to change them, and how the popup behaves.
 | Key | Where | What it does |
 | --- | --- | --- |
 | F2 | Anywhere over the game | Check an item (the default) |
-| Ctrl+Shift+D | Anywhere over the game | Show the trade results (the default). Does nothing while paused. |
+| Ctrl+Shift+D | Anywhere over the game | Show the trade results (the default, betas only). Does nothing while paused. |
 | Ctrl+C | In the game | Checks the gear you copy yourself, when "Also check gear you copy yourself" is on (the default) |
 | Ctrl+Alt+C | Sent by the app, not pressed by you | The copy key the app presses in place of Ctrl+C when "Use advanced copy" is on (off by default) |
 | Enter | Dialogs and text fields | Confirms what you typed, such as a new character's name |
@@ -37,14 +37,14 @@ and back to get the copy started. You don't need to move the mouse yourself.
 This opens or closes the results window. The window shows the listings from the
 last trade search. It doesn't search anything by itself. Run a search from the
 popup first. See [Trade Results](Trade-Results). The key does nothing while the
-hotkeys are paused.
+hotkeys are paused. It is only in the betas.
 
 ## Copy gear yourself (Ctrl+C)
 
 With "Also check gear you copy yourself" on, the app also checks an item when
 you copy it with Ctrl+C in the game. It doesn't need F2 for that. This is on by
-default. Turn it off on the Settings page if the popup gets in the way
-of your own copying.
+default. Turn it off on the Settings page, under Settings in the sidebar, if the
+popup gets in the way of your own copying.
 
 ## Advanced copy (Ctrl+Alt+C)
 
@@ -65,10 +65,21 @@ want. Then the key is set.
 
 On KDE, the hotkeys are global shortcuts. You can also change them in System
 Settings, under Keyboard, then Shortcuts, then Path of Upgrading. They are
-named "Check the item under the mouse" and "Show the trade results for it". The
-app follows what you set there.
+named "Check the item under the mouse" and, in a beta, "Show the trade results for it". The
+app follows what you set there. While the game isn't running, the keys aren't in that
+list, so set them in the app then.
 
 On Windows, the hotkeys are changed in the app only.
+
+## Only while the game runs
+
+The keys are only taken while Path of Exile 2 is running. The rest of the time other
+programs get them, so you can type them as usual.
+
+On KDE, the keys are taken off the desktop while the game is closed. They aren't in
+System Settings' shortcut list then, so change them in the app, on the Settings page. Where
+the app can't see the game's windows, such as Wayland without Xwayland, the keys
+stay on all the time.
 
 ## Pausing the hotkeys
 
@@ -114,12 +125,13 @@ ignored stats. Type words in the search field to narrow the list.
 
 If a key does nothing, check these first.
 
-- The hotkeys are paused. Look at the tray icon, or the switch on the Settings
-  page.
+- The hotkeys are paused. Look at the tray icon, or the Pause switch on the
+  Settings page.
 - The key is used by something else. Pick another key on the Settings
   page.
 - A key was still held down. The app says, "A key was still down after F2, so the
   game wasn't asked to copy. Let go of the other keys, then press F2 again."
+- The game isn't running. The keys only work while Path of Exile 2 is running.
 - The game isn't running where the app can read it. On Linux, the game must run
   under XWayland. See [Linux Desktops](Linux-Desktops).
 

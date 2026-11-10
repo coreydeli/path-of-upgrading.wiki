@@ -1,4 +1,4 @@
-Keys: F2 checks an item, Ctrl+Shift+D shows the trade results ([Hotkeys and the Overlay](Hotkeys-and-the-Overlay)). These are the defaults, and you can change them in the app.
+Keys: F2 checks an item, Ctrl+Shift+D shows the trade results in a beta ([Hotkeys and the Overlay](Hotkeys-and-the-Overlay)). These are the defaults, and you can change them in the app.
 
 **Using it**
 

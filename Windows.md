@@ -33,7 +33,7 @@ It goes in `%APPDATA%\Path of Building Community (PoE2)`.
 
 The app comes with the LuaJIT that runs Path of Building, so you don't need to
 install that. A copy of Path of Building you unzipped somewhere else can be picked
-on the Build Analysis page, with "Choose a Folder". If the app can't find
+on the Build Review page, with "Choose a Folder". If the app can't find
 Path of Building, the page has an Open the Download Page button. Press Look
 Again once it's installed.
 
@@ -44,9 +44,11 @@ set Path of Exile 2 to windowed fullscreen.
 
 ## Hotkeys
 
-On Windows, the hotkeys are set in the app only. Change them on the Settings
-page. The same rules apply as on Linux: one key or one combination, no
-sequences, and "That key is already taken." when a key is in use.
+On Windows, the hotkeys are set in the app only. Change them on the Settings page, under Settings in the sidebar. They only work while the
+game is running, and the rest of the time other programs get them. The same rules apply
+as on Linux: one key or one combination, no
+sequences, and "That key is already taken." when a key is in use. The results key,
+Ctrl+Shift+D, is only in the betas.
 
 The app starts when you sign in, from the first time it runs. That writes an
 entry to the Run key for your account, so no administrator rights are needed.
@@ -65,7 +67,7 @@ of the other keys, then press the hotkey again.
 
 ## Session IDs
 
-Your session ID (POESESSID) is kept in the Windows Credential Manager. The app
+Your session ID (POESESSID) is kept in the Windows Credential Manager in a beta. The app
 never writes it to a file. See [Your Data and Privacy](Your-Data-and-Privacy).
 
 ## Your settings and characters

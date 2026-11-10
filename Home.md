@@ -1,6 +1,6 @@
 # Path of Upgrading
 
-Path of Upgrading is an item overlay for Path of Exile 2. Press a hotkey over an item in the game, and a popup next to it says whether the item is an upgrade for your build. It judges by a gear score, by your own stat weights, or by Path of Building once you have imported a build. It can also search the official trade site for upgrades, for items like the one you checked, for items better by your weights, and for bases to craft on.
+Path of Upgrading is an item overlay for Path of Exile 2. Press a hotkey over an item in the game, and a popup next to it says whether the item is an upgrade for your build. It judges by a gear score, by your own stat weights, or by Path of Building once you have imported a build. In a beta, it can also search the official trade site for upgrades, for items like the one you checked, for items better by your weights, and for bases to craft on.
 
 Press F2 over an item to check it. [Getting Started](Getting-Started) has the other keys.
 
@@ -26,6 +26,7 @@ It is made for Linux first, with KDE Plasma on Wayland as the first desktop, and
 - [Trade Search](Trade-Search): the four searches on the popup, and what signing in changes.
 - [Trade Results](Trade-Results): the results window and how it judges each listing.
 - [Hotkeys and the Overlay](Hotkeys-and-the-Overlay): the hotkeys, where the popup goes, and the tray icon.
+- [Appearance](Appearance): the colors, decorations and fonts, under Settings in the sidebar.
 - [Linux Desktops](Linux-Desktops): KDE Plasma, and what other desktops can and can't do.
 - [Windows](Windows): the installer, the zip, and running the app on Windows.
 - [Your Data and Privacy](Your-Data-and-Privacy): where settings, characters and the session ID are kept.

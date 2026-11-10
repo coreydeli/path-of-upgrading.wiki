@@ -7,11 +7,11 @@ This page takes you from a fresh install to checking your first item. Install th
 | Key | What it does |
 | --- | --- |
 | F2 (default) | Checks the item under the mouse, and shows the popup for it. |
-| Ctrl+Shift+D (default) | Shows or hides the trade results of your last search. |
+| Ctrl+Shift+D (default) | Shows or hides the trade results of your last search. Betas only. |
 | Ctrl+C in the game | Also checks gear you copy yourself, when "Also check gear you copy yourself" is on (it is on by default). |
 | Ctrl+Alt+C | The copy the app makes when "Use advanced copy" is on. It tells prefixes from suffixes, so the popup can show what is left to craft. |
 
-Both hotkeys are changed on the Settings page. The full list is on [Hotkeys and the Overlay](Hotkeys-and-the-Overlay).
+The keys are changed on the Settings page, under Settings in the sidebar. The full list is on [Hotkeys and the Overlay](Hotkeys-and-the-Overlay).
 
 ## 1. Install Path of Building (optional)
 
@@ -35,9 +35,9 @@ The main window opens on the Characters page. Closing the window doesn't quit th
 
 ## The setup guide
 
-The first time the window opens, a setup guide goes through the first things to set. Press **Set It Up** to go through it, or **Skip** to leave it.
+The first time the window opens, a setup guide goes through the first things to set. Press **Set It Up** to go through it, or **Skip** to leave it. In a release there's no trade, so the guide has no **Trade Searches** step. It still asks for your league.
 
-- **Your League** picks the league, with switches for Hardcore and Solo self-found. Solo self-found turns trade searches off, so the Trade Searches step is left out.
+- **Your League** picks the league, with switches for Hardcore and Solo self-found. In a beta, Solo self-found turns trade searches off, so the Trade Searches step is left out. A release has no trade, so there the league is all it sets.
 - **Trade Searches** turns trade searches on or off. You can paste your session ID here and press **Save**, or leave it for later. It's kept in your system keyring.
 - **Your Character** adds a character or imports a build, as step 3 below does.
 - **You're All Set** shows the key that checks an item. Press **Finish** to end the guide.
@@ -59,7 +59,7 @@ More on this is on [Characters and Builds](Characters-and-Builds).
 
 ## 4. Check the hotkey
 
-The check hotkey is F2 at first. To change it, go to the Settings page. On KDE the key is also kept in the desktop's shortcut settings, and the app follows what the desktop has.
+The check hotkey is F2 at first. To change it, go to the Settings page. On KDE the key is also kept in the desktop's shortcut settings, and the app follows what the desktop has. The keys only work while Path of Exile 2 is running, and other programs get them the rest of the time.
 
 ## 5. Check an item in the game
 
@@ -81,4 +81,4 @@ The tray icon has three items:
 - **Pause the Hotkeys** stops the hotkeys until you turn them back on.
 - **Quit** closes the app.
 
-Starting the app again shows the window that is already open, rather than a second copy. The app starts with your desktop from the first time it runs, hidden, with only the tray icon. To turn that off, use the "Start with the desktop" switch on the Settings page.
+Starting the app again shows the window that is already open, rather than a second copy. The app starts with your desktop from the first time it runs, hidden, with only the tray icon. To turn that off, use the "Start with the desktop" switch on the Settings page, under Settings in the sidebar.

@@ -38,14 +38,18 @@ keep your session ID, and it says so.
 
 The app talks to these places, and only these.
 
-- The official trade site, for searches and listings. It sends your session ID
+- The official trade site, for searches and listings, in a beta. It sends your
+  session ID
   to the trade site only, and only when you're signed in.
-- poe.ninja, for currency prices. While trade is on, the app asks for them every
+- poe.ninja, for currency prices, in a beta. While trade is on, the app asks for
+  them every
   10 minutes by default, and you can change that on the Trade page.
 - Path of Building, which runs on your computer with no network access. The
   Flatpak runs with `--unshare=network`, so it can't send anything out.
 
 The app doesn't send your settings, your characters or your history anywhere.
+A release doesn't contact the trade site or poe.ninja, and it doesn't read the
+keyring.
 
 ## Keep private
 
@@ -61,7 +65,7 @@ for what to include instead.
 
 ## Session ID
 
-Paste your session ID on the Trade page to sign in. The app saves it to the
+In a beta, paste your session ID on the Trade page to sign in. The app saves it to the
 keyring, and it doesn't show it again. To sign out, use the Trade page's
 "Signed In" card, which removes it from the keyring.
 

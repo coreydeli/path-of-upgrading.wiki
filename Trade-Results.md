@@ -4,6 +4,8 @@ The results window shows the listings from the last trade search. It has a title
 band and the same frame as the popup. It sits over the game, on the side away
 from the popup, and it stays on the same screen as the popup.
 
+Betas only. A release has no trade, so it has no results window.
+
 ## Open the window
 
 There are three ways to open it.

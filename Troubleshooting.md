@@ -11,13 +11,14 @@ Check these in order. The table lists each key and where it works.
 
 | Key | Where it works | If it does nothing |
 | --- | --- | --- |
-| F2 | Over an item in the game | Check the hotkeys aren't paused, and that no other program has the key |
-| Ctrl+Shift+D | Over the game | Check the hotkeys aren't paused. It shows the results, so run a search first |
-| Ctrl+C | In the game, when "Also check gear you copy yourself" is on | Turn that setting on, on the Settings page |
+| F2 | Over an item in the game, while the game runs | Check the hotkeys aren't paused, and that no other program has the key |
+| Ctrl+Shift+D | Over the game | Betas only. Check the hotkeys aren't paused. It shows the results, so run a search first |
+| Ctrl+C | In the game, when "Also check gear you copy yourself" is on | Turn that setting on, on the Settings page, under Settings in the sidebar |
 | Ctrl+Alt+C | Sent by the app when "Use advanced copy" is on | Turn that setting on only if F2 copies nothing |
 
 Then check the rest.
 
+- The game isn't running. The keys only work while Path of Exile 2 is running.
 - The hotkeys are paused. Look at the tray icon, or at the Pause switch on the
   Settings page.
 - A key was still held down. The app says, "A key was still down after F2, so the
@@ -71,13 +72,15 @@ ID and your builds if you send them in a report.
 
 ## The tray icon is missing
 
+On Windows, see [On Windows](#on-windows).
+
 The tray needs a StatusNotifierItem host, which Plasma has. On GNOME, install a
 tray extension. Without one, closing the window leaves the app running with
 nothing to show it.
 
 ## Path of Building
 
-The "Where It Is" card on the Build Analysis page says what is wrong and what
+The "Where It Is" card on the Build Review page says what is wrong and what
 to do. Press Look Again after you have fixed it.
 
 - "Path of Building wasn't found." Follow the steps on the page. On Linux,
@@ -111,13 +114,12 @@ the gear score or your stat weights when they do:
 - "Path of Building stopped while starting." Check that Path of Building opens
   for Path of Exile 2.
 - "Couldn't run Path of Building: " followed by the reason. Read the reason, and
-  check the folder on the Build Analysis page.
+  check the folder on the Build Review page.
 
 ## Trade
 
-- "Trade searches are turned off." or "Trade searches are off in this release
-  while they're still being tested." Turn them on with Search the trade site,
-  on the Trade page.
+- "Trade searches are turned off." Turn them on with Search the trade site, on
+  the Trade page. Only betas have trade searches, so a release has none.
 - "There's no trading in solo self-found, so trade searches are off." Trade
   doesn't work in solo self-found, so use a league that allows trading.
 - "The trade site says the search has too many filters." The app tries a smaller
@@ -131,6 +133,8 @@ the gear score or your stat weights when they do:
 
 ## Signing in
 
+Only a beta signs in. A release doesn't read the keyring.
+
 - "The system keyring wouldn't let Path of Upgrading in." Allow the app in your
   keyring.
 - "There's no system keyring running." Start a secret service, such as KWallet,
@@ -140,6 +144,19 @@ the gear score or your stat weights when they do:
 
 Your session ID is never written to a file, so a failure here can't leave it
 behind.
+
+## On Windows
+
+- SmartScreen says it doesn't know the app. The setup exe and the zip aren't
+  signed yet. Choose More info, then Run anyway. See [Windows](Windows).
+- The tray icon is in the notification area by the clock. Windows can hide it
+  under the arrow there. Drag it out to keep it in view.
+- Messages from the app, such as "The Hotkeys Aren't Working", show as tray
+  messages from the app's icon.
+- The app doesn't start when you sign in. Check the "Start with the desktop"
+  switch on the Settings page. It is a value
+  named Path of Upgrading in the Run key for your account. Removing that value
+  by hand also keeps the app from starting.
 
 ## The app starts twice
 

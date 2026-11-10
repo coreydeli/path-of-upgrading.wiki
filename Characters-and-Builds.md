@@ -60,7 +60,7 @@ On a wide window the main slots are laid out like the equipment screen in the ga
 
 - Click a tile to pick it. Tab moves between the tiles in the order the screen reads, and Enter or Space picks the one you're on.
 - A panel beside the tiles shows the slot you picked: its item, base type, gear score, the notes, the stats to look for, and its buttons. Until you pick a slot, it says "Pick a slot to see what would improve it." Any slot can be picked, not only the ones under Recommended Upgrades.
-- **Find an Upgrade** searches the trade site for an upgrade to the item in that slot. It's there while trade searches are on, and only when something is worn there. The status reads "Searching the trade site", or "Waiting N seconds for the trade site" while it waits, and then "3 listed in Standard", or why the search failed. **Show Results** opens the results window once a search has listed something. The search doesn't change the popup.
+- **Find an Upgrade** searches the trade site for an upgrade to the item in that slot. It's there in a beta while trade searches are on, and only when something is worn there. The status reads "Searching the trade site", or "Waiting N seconds for the trade site" while it waits, and then "3 listed in Standard", or why the search failed. **Show Results** opens the results window once a search has listed something. The search doesn't change the popup.
 - **Take Off** removes the item from the slot.
 
 On a narrower window the slots are a plain list instead. Each one shows its item, its gear score and its **Take Off** button, with its notes beside the item or under it. The other worn slots have their own card further down the page. The list has the same notes as the panel.

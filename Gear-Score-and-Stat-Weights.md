@@ -71,7 +71,7 @@ When Path of Building says the build has Chaos Inoculation, chaos resistance sta
 
 Stat weights say what each stat is worth to you, in points. With Life at 1 and Fire Resistance at 1.5, 10% fire resistance counts as much as 15 life.
 
-Weights judge items when the profile is "None, by my stat weights alone". The "By My Weights" trade search uses them too.
+Weights judge items when the profile is "None, by my stat weights alone". The "By My Weights" trade search uses them too, in a beta.
 
 The defaults are:
 

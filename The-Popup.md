@@ -4,7 +4,8 @@ The popup appears next to the item when you press the check hotkey over it. This
 
 ## Hiding and moving
 
-The popup hides by itself after 60 seconds by default, as long as the mouse isn't over it. Move the mouse onto it to keep it open. Once the mouse leaves it, it hides a few seconds later. The time is set on the Settings page, under "Popup Timeout", from 2 to 120.
+The popup hides by itself after 60 seconds by default, as long as the mouse isn't over it. Move the mouse onto it to keep it open. Once the mouse leaves it, it hides a few seconds later. The time is set on the Settings page, under Settings in the sidebar, as "Popup
+Timeout", from 2 to 120.
 
 Press the check hotkey again while the popup is in the way of the item, and the popup closes first. The app then checks the item under the mouse again.
 
@@ -59,7 +60,7 @@ The losses are listed biggest first, and the biggest one gives the verdict. They
 - A defence loss: "Effective HP drops 8%", when it drops 5% or more. Life or Energy Shield can drop too, as "Life drops 300 (8%)", with how much of your Life that is in brackets. That shows when the drop is 5% or more of your Life and Energy Shield together.
 - A resistance loss: "Fire res drops below the cap (70% of 75%)", or "Fire res goes further under the cap (from 60% to 50%)".
 
-With "Never lose damage" or "Never lose defences" on, a loss of that kind means the item is never an upgrade. Both are on the Build Analysis page.
+With "Never lose damage" or "Never lose defences" on, a loss of that kind means the item is never an upgrade. Both are on the Build Review page.
 
 When the item brings a resistance up to its cap, a line reads "Caps your fire resistance", with the resistance named.
 
@@ -121,17 +122,17 @@ When the item isn't the one you wear, the popup shows **Wear as** with a button 
 
 ## Trade buttons
 
-These show for gear, when trade searches are on. They are:
+These show for gear in a beta, when trade searches are on. They are:
 
 - **Find Upgrades**: better for your build. Signed in, with a build loaded in Path of Building, Path of Building weighs the stats. Otherwise it goes by the gear score.
 - **Same or Better**: the same stats or better.
 - **By My Weights**: better by your stat weights.
 - **Bases to Craft On**: rare bases with your build's key stats, and an open prefix or suffix.
 
-When trade searches are off, a small note takes the place of the search buttons
-and says why: they're turned off, they're off in this release while they're
-still being tested, or there's no trading in solo self-found. It says how to
-turn them on, on the Trade page.
+In a beta, when trade searches are off, a small note takes the place of the
+search buttons and says why: they're turned off, or there's no trading in solo
+self-found. It says how to turn them on, on the Trade page. A release shows no
+search buttons and no note.
 
 While a search runs, the status reads "Searching the trade site". When the site is busy, it reads "Waiting N seconds for the trade site". A note under it says the site takes only a few searches at a time. When the search is done, it reads something like "3 listed in Standard" or "None listed in Standard right now". Then:
 
