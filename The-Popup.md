@@ -120,6 +120,56 @@ Notes say why there is no verdict, or add a fact about the item.
 
 When the item isn't the one you wear, the popup shows **Wear as** with a button for each slot it can go in, such as "Ring 1" and "Ring 2". Pressing one saves the item as what you wear. If the save fails, the reason shows in red under the buttons.
 
+## Waystones and tablets
+
+Press the check hotkey over a waystone or a precursor tablet, and the popup rates its mods instead of judging the item for your gear. This is experimental, and it is in the betas only. A release shows a waystone as it did before.
+
+A small line in the popup says so: "Experimental: checking maps is still being tested, and is only in beta versions."
+
+**The verdict.** The banner reads "Good waystone", "Fine waystone" or "Bad waystone", or "Good tablet", "Fine tablet" or "Bad tablet". One line under it sums up the mods:
+
+| Verdict | When | Line under it |
+| --- | --- | --- |
+| Good | No mod is rated Risky or Can end the run | "Nothing on it is dangerous." |
+| Fine | Exactly one mod is rated Risky, and none can end the run | "One mod to watch." |
+| Bad | A mod can end the run, or two or more are Risky | "N of its mods are bad." |
+
+N counts the Risky and Can end the run mods together. An item with no mods on it reads "There are no mods on it to rate." and is Fine.
+
+**The mods.** Each mod shows its lines as the game wrote them, without the roll ranges. Under the lines are:
+
+- **Gives**: what the mod adds, such as "Gives 15% more Waystones found, 8% more pack size". The gains the popup names are more Waystones found, item rarity, item quantity, pack size, magic and rare monsters, the chance of rare monster mods, gold and experience.
+- **The danger and what it costs**, such as "Mild: Monsters add extra elemental damage to every hit". The danger is Mild, Risky or Can end the run. A harmless mod has no label. The mod's lines are red when it's Risky or Can end the run, in the warning color when it's Mild, and green otherwise.
+
+The danger comes from the number on the mod. "Monsters deal 10% of Damage as Extra Fire" is Mild below 10, Risky from 10 and Can end the run from 20. "maximum Player Resistances" is Mild below 6, Risky from 6 and Can end the run from 9, so the size of the number counts, whatever its sign.
+
+**Your character.** When the character you play has resistances or an imported build, the mods are checked against it. The resistances are the ones on the gear page, with what you wear now. Life and energy shield come from the imported build. A mod your build makes worse goes up one level: Mild becomes Risky, and Risky becomes Can end the run. Its line says why:
+
+- Extra fire, cold or lightning damage, when that resistance is under the cap: "Your fire resistance is 70%, under the cap." On a waystone with an area level that takes resistance off, it goes on: "The area level takes 60% off it there, leaving 10%."
+- Monster hits that ignore part of your elemental resistances, when any of the three is under the cap: "Your fire, cold resistance is under the cap."
+- Extra chaos damage, when chaos resistance is under the cap: "Your chaos resistance is 20%, under the cap."
+- Monster damage, speed, critical hits and projectiles, when an imported build has life and energy shield under 3,000: "Your life and energy shield come to 2,500, which is low for this."
+
+The popup says whether it counted your character. It reads "Counted against your character: the mods marked below are worse for it." when a mod changed, or "Checked against your character. Nothing here is worse for it." when none did. With no build and no resistances, it says nothing about your character.
+
+On a waystone the area level comes from its Area Level line, or else from its tier: 64 plus the tier, so tier 1 is area level 65 and tier 16 is 80. From area level 65, which every waystone is at, the area takes 60% off your elemental resistances, as poe2db's Level Resist Penalty tab has it.
+
+**What to do.** Under "What to do", the popup suggests one of these:
+
+- With no bad mod: "Run it as it is. Nothing on it is bad enough to be worth removing."
+- Corrupted: "It's corrupted, so its mods can't be changed. Run it as it is if you can take the bad mods, or leave it."
+- Every mod bad: "Every mod on it is bad, so an Orb of Annulment takes off a bad one whichever it picks. Or leave it."
+- Otherwise, the odds of an Orb of Annulment, such as "An Orb of Annulment takes off one mod at random: a 1 in 4 chance it takes off a bad one, otherwise it takes off a good one and the bad ones stay."
+- With an advanced copy, which says which mods are prefixes and which are suffixes, and when one side has more of the bad mods, an omen: "With an Omen of Sinistral Annulment it only takes off a prefix: 1 in 2 chance it is a bad one." Dextral Annulment does the same for suffixes.
+- A Chaos Orb: "A Chaos Orb takes off a random mod and puts on a new random one: the same 1 in 4 chance to take off a bad one, but the new mod can be bad too."
+- Last, "Or run it as it is if you can take the risky mods.", or, when a mod can end the run, "Don't run it as it is unless you are sure you can take the mods that can end the run."
+
+A corrupted item gets its own line and no Orb odds, as its mods can't be changed.
+
+**Where the mods come from.** The mods follow poe2db.tw's Waystones page: its Waystones Mods and Desecrated Waystone Mods tabs, and for tablets the Precursor Towers mods on its Tablet page. They were checked in November 2026. The danger of each mod is the app's own, read from what the mod does, so it can differ from what poe2db says. A mod the app doesn't know is marked "This mod isn't one the app knows yet, so it isn't rated.", and it doesn't count as bad.
+
+It works offline. The popup reads the item's text and the app's own tables, and doesn't ask poe2db or the trade site. It's experimental, so treat the ratings as a guide.
+
 ## Trade buttons
 
 These show for gear in a beta, when trade searches are on. They are:
