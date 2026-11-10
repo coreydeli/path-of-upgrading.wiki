@@ -38,6 +38,7 @@ counts up from 1 for each beta of the same version. The workflow
 
 - the Arch package as `<version>betaN`, the form pacman needs
 - the Debian package as `<version>~beta.N`, which sorts before the release
+- the Fedora package as `<version>~beta.N`, the same way
 - the Windows setup exe and the zip
 - the source tarball
 
@@ -45,7 +46,8 @@ The beta jobs build with `-DPOU_BETA=ON`, so trade searches start on in a beta.
 `release-tag.sh` prints `beta=true` or `beta=false`, and `release.yml` passes
 that to the `beta` input of `ci.yml`. `ci.yml` adds `-DPOU_BETA=ON` to the
 Debian and Windows configure steps, and `packaging/arch/PKGBUILD` turns the
-option on when `pkgver` contains `beta`.
+option on when `pkgver` contains `beta`. `packaging/rpm/path-of-upgrading.spec`
+turns it on when the version has a `~` part, as a beta's does.
 
 ## What a main release is
 
@@ -57,11 +59,12 @@ The release is built without `POU_BETA`, so trade searches start off in it
 until the user turns them on.
 
 After a main release, raise the version before the next beta. The version
-lives in three places, and they must agree:
+lives in four places, and they must agree:
 
 - `CMakeLists.txt`, on the `project(... VERSION ...)` line
 - the newest `<release version>` entry in the AppStream metainfo
 - `pkgver` in `packaging/arch/PKGBUILD`
+- `Version:` in `packaging/rpm/path-of-upgrading.spec`
 
 `.github/scripts/check-version.sh` checks that they say the same, and CI runs
 it.
@@ -77,7 +80,7 @@ it.
   and the last main release otherwise. `.github/release.yml` sorts GitHub's
   list into Features, Fixes, Documentation, CI, Maintenance and Other
   changes, by each pull request's label.
-- `check-version.sh` checks the three version numbers.
+- `check-version.sh` checks the four version numbers.
 
 ## The release workflow
 
@@ -90,9 +93,9 @@ them and doesn't release. The jobs run in this order:
    builds and tests it. When there is something to release, or on a pull
    request, each job also makes its package from the same build, so the
    packages are what the tests ran on. On Arch Linux, `makepkg` builds, tests
-   and packages in one go. A branch that changes nothing but Markdown files,
-   the `docs` folder or the issue forms skips these jobs, and they show as
-   skipped, which counts as a pass. Pushes to `main` and `beta` always build.
+   and packages in one go, and on Fedora `rpmbuild` does the same. A branch
+   that changes nothing but Markdown files, the `docs` folder or the issue
+   forms skips these jobs, and they show as skipped, which counts as a pass. Pushes to `main` and `beta` always build.
 3. Release makes the GitHub release with `gh release create`, and a
    `SHA256SUMS` file for every file in it. It runs only when every platform
    has passed.
@@ -119,6 +122,11 @@ gh pr merge <number> --merge
 git checkout beta && git pull --ff-only
 ```
 
+A pull request into `beta` can merge once the check named CI passes, and its
+branch is up to date with `beta`. The CI check is the last job in `ci.yml`,
+and passes once every other job has passed or been skipped, as they are for
+a change to the docs only.
+
 After it's merged, check that `beta` builds with no warnings and that
 `ctest -j8` passes on it. See [Testing](Testing).
 
@@ -126,9 +134,9 @@ After it's merged, check that `beta` builds with no warnings and that
 
 Before a main release, check that:
 
-- the release run is green on `beta`, on Arch Linux, Debian 13 and Windows
-- the three version numbers agree
+- the release run is green on `beta`, on Arch Linux, Debian 13, Fedora and Windows
+- the four version numbers agree
 - the release notes list the changes you expect
-- the packages install and run, at least on Arch and Debian 13
+- the packages install and run, at least on Arch, Debian 13 and Fedora
 
 The owner decides when a main release goes out.

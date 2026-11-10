@@ -89,8 +89,9 @@ label that matches:
 The release notes group the pull requests by those labels. Commit titles
 don't get the kind.
 
-The owner merges pull requests into `beta`, after CI passes. Merges into `main`
-make releases, and are the owner's decision alone. See
+The owner merges pull requests into `beta`, after the check named CI passes and
+the branch is up to date with `beta`. Merges into `main` make releases, and are
+the owner's decision alone. See
 [Releases and Branches](Releases-and-Branches) for how the branches and the
 releases fit together.
 

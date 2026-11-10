@@ -8,7 +8,7 @@ The popup hides by itself after 60 seconds by default, as long as the mouse isn'
 
 Press the check hotkey again while the popup is in the way of the item, and the popup closes first. The app then checks the item under the mouse again.
 
-By default the popup goes next to the mouse, on its right, or on its left when there is no room. "Where it shows" on the Settings page can put it on the left, the right or the top of the screen instead. See [Hotkeys and the Overlay](Hotkeys-and-the-Overlay).
+By default the popup goes next to the mouse, on its left, with its top level with the pointer. When there is no room on the left, it goes on the right. "Where it shows" on the Settings page can put it on the left of the screen, the right of the screen or at the top of the screen instead. See [Hotkeys and the Overlay](Hotkeys-and-the-Overlay).
 
 The popup fades in and rises a little when it opens. It doesn't do that with Plain decorations, or when the desktop has animations off. Decorations is set on the [Appearance](Appearance) page.
 

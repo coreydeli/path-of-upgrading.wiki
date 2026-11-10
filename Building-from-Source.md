@@ -30,7 +30,9 @@ list the package names on Arch Linux and Debian 13:
 [install-arch.sh](https://github.com/coreydeli/path-of-upgrading/blob/beta/.github/scripts/install-arch.sh)
 and
 [install-debian.sh](https://github.com/coreydeli/path-of-upgrading/blob/beta/.github/scripts/install-debian.sh).
-Other distros call the packages by close names.
+[install-fedora.sh](https://github.com/coreydeli/path-of-upgrading/blob/beta/.github/scripts/install-fedora.sh)
+installs what the RPM spec needs on Fedora. Other distros call the packages by
+close names.
 
 To run it, you need a secret service for the keyring (KWallet on Plasma), a
 system tray that shows StatusNotifierItem icons, and Path of Building if you
@@ -139,9 +141,10 @@ makepkg -s
 ```
 
 Use the version in `CMakeLists.txt` and the PKGBUILD in place of `0.5.0`.
-The release builds set the version this way, and check that the three say
-the same. The PKGBUILD also turns on `POU_BETA` when `pkgver` contains `beta`,
-as the beta packages do. See [Releases and Branches](Releases-and-Branches).
+The release builds set the version this way, and check that the four say
+the same, the RPM spec's `Version` included. The PKGBUILD also turns on
+`POU_BETA` when `pkgver` contains `beta`, as the beta packages do. See
+[Releases and Branches](Releases-and-Branches).
 
 ## The Debian package
 
@@ -165,6 +168,30 @@ sudo apt install ./path-of-upgrading_*_amd64.deb
 The package lists the QML modules the app loads at run time, which the libraries
 don't show, such as `qml6-module-qtquick-shapes` for `QtQuick.Shapes`. See
 `packaging/debian.cmake` in the repository for the details.
+
+## The Fedora package
+
+On Fedora, `install-fedora.sh` installs what the RPM needs. It runs `dnf`, so
+run it as root:
+
+```bash
+sudo sh .github/scripts/install-fedora.sh
+```
+
+`rpmbuild` builds the package from `packaging/rpm/path-of-upgrading.spec`. It
+reads the source from `~/rpmbuild/SOURCES`, so make the tarball there first,
+from the repository, as CI does:
+
+```bash
+mkdir -p ~/rpmbuild/SOURCES
+git archive --prefix=path-of-upgrading-0.6.0/ -o ~/rpmbuild/SOURCES/path-of-upgrading-0.6.0.tar.gz HEAD
+rpmbuild -bb packaging/rpm/path-of-upgrading.spec
+```
+
+Use the version in `CMakeLists.txt` in place of `0.6.0`. Add `--with werror`
+to fail the build on a warning, as CI does, and `--without check` to skip the
+tests, which need an X server and a bus. The package is in
+`~/rpmbuild/RPMS/x86_64`.
 
 ## Building on Windows, in MSYS2
 

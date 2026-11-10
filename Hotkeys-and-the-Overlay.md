@@ -85,10 +85,13 @@ doesn't read the clipboard. Turn it off the same way to start again.
 - When it is next to the mouse and you move the mouse well away from it, it
   hides after about a second.
 - "Where it shows" on the Settings page sets where it goes. Next to
-  the mouse (the default), it goes on the right of the mouse, or on the left
-  when there is no room, with the mouse about a third of the way down it. When
-  the app doesn't know where the mouse is, it goes at the top of the screen.
-  The other choices put it on the left, the right or the top of the screen.
+  the mouse (the default), it goes on the left of the mouse, 20 pixels away,
+  with its top level with the pointer. When there is no room on the left, it
+  goes on the right. When there is no room on either side, it goes on the side
+  with more room. It stays 4 pixels in from the edges of the screen, so near
+  the bottom it moves up. When the app doesn't know where the mouse is, it goes
+  at the top of the screen. The other choices are "On the left of the screen",
+  "On the right of the screen" and "At the top of the screen".
 - "Size" makes it bigger or smaller, from 50% to 200%. "Compact" puts what
   hardly matters behind Show More.
 - "Show More" under the verdict shows the stat changes and the gear score

@@ -1,11 +1,12 @@
 # Installing
 
-Each [release](https://github.com/coreydeli/path-of-upgrading/releases) has the files for each system. Betas are marked as pre-releases. Their packages are named `<version>betaN` for Arch and `<version>~beta.N` for Debian and Windows.
+Each [release](https://github.com/coreydeli/path-of-upgrading/releases) has the files for each system. Betas are marked as pre-releases. Their files are named with `<version>betaN` for Arch, `<version>.beta.N` for Debian and Fedora, and `<version>-beta.N` for Windows.
 
 | System | File |
 | --- | --- |
 | Arch Linux, and distros built from it | `path-of-upgrading-*-x86_64.pkg.tar.zst` |
 | Debian 13 | `path-of-upgrading_*_amd64.deb` |
+| Fedora, with KDE Frameworks 6 | `path-of-upgrading-<version>-1.fc<N>.x86_64.rpm` |
 | Windows, installed | the setup exe, `path-of-upgrading-<version>-setup.exe` |
 | Windows, no install | the zip, `path-of-upgrading-<version>-windows.zip` |
 | Any other Linux, to build yourself | `path-of-upgrading-<version>.tar.gz` |
@@ -33,6 +34,20 @@ sudo apt install ./path-of-upgrading_*_amd64.deb
 ```
 
 If apt can't find what the app depends on, build it from source instead.
+
+## Fedora
+
+The package is built on the newest Fedora, so update first, then install the file you downloaded.
+
+```bash
+sudo dnf upgrade
+```
+
+```bash
+sudo dnf install ./path-of-upgrading-*.rpm
+```
+
+dnf installs what the app needs with it. It needs Fedora with KDE Frameworks 6, so CentOS Stream and RHEL aren't covered. There is no package repository yet, so download each new file by hand.
 
 ## Other Linux distros
 
@@ -114,6 +129,12 @@ Debian:
 
 ```bash
 sudo apt remove path-of-upgrading
+```
+
+Fedora:
+
+```bash
+sudo dnf remove path-of-upgrading
 ```
 
 Built from source, run this in the source folder, with `sudo` if you installed it for everyone.
