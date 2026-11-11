@@ -64,11 +64,13 @@ The message says which profile it chose. If you change the profile on the Gear G
 On a wide window the main slots are laid out like the equipment screen in the game. The helmet is at the top with the amulet beside it, the weapon and offhand are either side of the body armour, then the gloves, belt and first ring, and the boots and second ring under them. Each slot is a tile with its name, the item's name in its rarity color, and its gear score. An empty slot is a dashed frame that says "Empty". The other worn slots, weapon swap, flasks, charms and jewels, sit in a row underneath.
 
 - Click a tile to pick it. Tab moves between the tiles in the order the screen reads, and Enter or Space picks the one you're on.
-- A panel beside the tiles shows the slot you picked: its item, base type, gear score, the notes, the stats to look for, and its buttons. Until you pick a slot, it says "Pick a slot to see what would improve it." Any slot can be picked, not only the ones under Recommended Upgrades.
+- A panel beside the tiles shows the slot you picked: its item, base type, gear score, the notes, the stats to look for, the Can roll line, and its buttons. Can roll lists up to six
+  stats the build wants most there, with the top tier's range and its item level, such as "Life
+  100 to 149, item level 82". It's left out for weapons, off hands, jewels, flasks and charms. Until you pick a slot, it says "Pick a slot to see what would improve it." Any slot can be picked, not only the ones under Recommended Upgrades.
 - **Find an Upgrade** searches the trade site for an upgrade to the item in that slot. It's there in a beta while trade searches are on, and only when something is worn there. The status reads "Searching the trade site", or "Waiting N seconds for the trade site" while it waits, and then "3 listed in Standard", or why the search failed. **Show Results** opens the results window once a search has listed something. The search doesn't change the popup.
 - **Take Off** removes the item from the slot.
 
-On a narrower window the slots are a plain list instead. Each one shows its item, its gear score and its **Take Off** button, with its notes beside the item or under it. The other worn slots have their own card further down the page. The list has the same notes as the panel.
+On a narrower window the slots are a plain list instead. Each one shows its item, its gear score and its **Take Off** button, with its notes beside the item or under it. The other worn slots have their own card further down the page. The list has the same notes as the panel, but no Can roll line.
 
 Each slot's notes are labelled lines: **Missing** (stats the item lacks that your build wants, with the most the slot can roll in brackets, such as "Life (up to 149)"), **Not scored** (stats on the item that the build profile doesn't rate) and **Weak rolls** (stats under half of an excellent roll, such as "Life 62 of up to 149, Cold res 35% of an excellent roll"). An empty main slot shows **Wants most**, with the three stats your build wants most there and the most each can roll, such as "Life up to 149".
 
