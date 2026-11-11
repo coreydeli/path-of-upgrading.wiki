@@ -136,12 +136,12 @@ run `makepkg` in the folder. `makepkg` won't run as root, and `-s` installs
 what the package needs with pacman:
 
 ```bash
-git archive --prefix=path-of-upgrading-0.6.0/ -o packaging/arch/path-of-upgrading-0.6.0.tar.gz HEAD
+git archive --prefix=path-of-upgrading-0.7.0/ -o packaging/arch/path-of-upgrading-0.7.0.tar.gz HEAD
 cd packaging/arch
 makepkg -s
 ```
 
-Use the version in `CMakeLists.txt` and the PKGBUILD in place of `0.6.0`.
+Use the version in `CMakeLists.txt` and the PKGBUILD in place of `0.7.0`.
 The release builds set the version this way, and check that the four say
 the same, the RPM spec's `Version` included. The PKGBUILD also turns on
 `POU_BETA` when `pkgver` contains `beta`, as the beta packages do. See
@@ -186,11 +186,11 @@ from the repository, as CI does:
 
 ```bash
 mkdir -p ~/rpmbuild/SOURCES
-git archive --prefix=path-of-upgrading-0.6.0/ -o ~/rpmbuild/SOURCES/path-of-upgrading-0.6.0.tar.gz HEAD
+git archive --prefix=path-of-upgrading-0.7.0/ -o ~/rpmbuild/SOURCES/path-of-upgrading-0.7.0.tar.gz HEAD
 rpmbuild -bb packaging/rpm/path-of-upgrading.spec
 ```
 
-Use the version in `CMakeLists.txt` in place of `0.6.0`. Add `--with werror`
+Use the version in `CMakeLists.txt` in place of `0.7.0`. Add `--with werror`
 to fail the build on a warning, as CI does, and `--without check` to skip the
 tests, which need an X server and a bus. The package is in
 `~/rpmbuild/RPMS/x86_64`.
@@ -205,10 +205,10 @@ layer-shell-qt. Give it the build folder and the version, from an empty folder:
 ```bash
 mkdir dist
 cd dist
-sh ../.github/scripts/package-appimage.sh ../build 0.6.0
+sh ../.github/scripts/package-appimage.sh ../build 0.7.0
 ```
 
-That makes `PathOfUpgrading-0.6.0-x86_64.AppImage` in `dist`. The script downloads two
+That makes `PathOfUpgrading-0.7.0-x86_64.AppImage` in `dist`. The script downloads two
 tools, linuxdeploy and its Qt plugin, and checks each one's SHA-256 checksum before it
 runs it.
 
@@ -239,11 +239,11 @@ the version, and the label the files are named with:
 ```bash
 mkdir dist
 cd dist
-sh ../.github/scripts/package-windows.sh ../build 0.6.0 0.6.0-local
+sh ../.github/scripts/package-windows.sh ../build 0.7.0 0.7.0-local
 ```
 
-That makes `path-of-upgrading-0.6.0-local-setup.exe` and
-`path-of-upgrading-0.6.0-local-windows.zip` in `dist`. The script copies in
+That makes `path-of-upgrading-0.7.0-local-setup.exe` and
+`path-of-upgrading-0.7.0-local-windows.zip` in `dist`. The script copies in
 the libraries the program loads from MSYS2, the QML modules, the icons, and
 LuaJIT for Path of Building. The installer is built with NSIS, which the
 install script installs.

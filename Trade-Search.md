@@ -39,9 +39,10 @@ and so is Standard, which is last.
 
 The currency prices the app uses come from poe.ninja, for the league you
 search. Each league's prices are kept in a file. While trade searches are on,
-the app asks poe.ninja for them again every 10 minutes, so they stay current.
-"Update poe.ninja's prices every" on the Trade page sets the wait, from 1 to 60
-minutes, and it's greyed out when "Use poe.ninja's currency prices" is off.
+the app asks poe.ninja for them again automatically, every 10 minutes unless
+you set another wait. "Update poe.ninja's prices automatically" on the Trade page
+sets the wait, from 1 to 60 minutes, with the unit beside the number. It's greyed
+out when "Use poe.ninja's currency prices" is off.
 
 Under that row, the Trade page says when the prices were last updated, as in
 "Prices updated 5 minutes ago." Before the first prices come in, it says "The

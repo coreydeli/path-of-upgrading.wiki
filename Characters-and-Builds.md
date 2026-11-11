@@ -53,7 +53,7 @@ The message says which profile it chose. If you change the profile on the Gear G
 **Your Gear** shows what the character you play wears.
 
 - **Overall gear score** is the average of the main slots, with its grade.
-- **Recommended Upgrades** sits at the top. It lists up to three main slots to upgrade: empty slots first, then the ones with the lowest gear scores. Each shows the slot, the item worn there with its gear score, and **Look for**, with a minimum for each stat, such as "Life 60 or more, Cold res 25 or more, Movement speed 15 or more". Stats the worn item already meets are left out.
+- **Recommended Upgrades** sits at the top. It lists up to three main slots to upgrade: empty slots first, then the ones with the lowest gear scores. Each shows the slot, the item worn there with its gear score, and **Look for**, with a minimum for each stat and the most the slot can roll in brackets, such as "Life 55 or more (up to 149)". Stats the worn item already meets are left out.
 - Items that came with the build say "from Path of Building".
 
 On a wide window the main slots are laid out like the equipment screen in the game. The helmet is at the top with the amulet beside it, the weapon and offhand are either side of the body armour, then the gloves, belt and first ring, and the boots and second ring under them. Each slot is a tile with its name, the item's name in its rarity color, and its gear score. An empty slot is a dashed frame that says "Empty". The other worn slots, weapon swap, flasks, charms and jewels, sit in a row underneath.
@@ -65,21 +65,24 @@ On a wide window the main slots are laid out like the equipment screen in the ga
 
 On a narrower window the slots are a plain list instead. Each one shows its item, its gear score and its **Take Off** button, with its notes beside the item or under it. The other worn slots have their own card further down the page. The list has the same notes as the panel.
 
-Each slot's notes are labelled lines: **Missing** (stats the item lacks that your build wants), **Not scored** (stats on the item that the build profile doesn't rate) and **Weak rolls** (stats under half of an excellent roll). An empty main slot shows **Wants most**, with the three stats your build wants most there, such as "Life, Fire res, Movement speed".
+Each slot's notes are labelled lines: **Missing** (stats the item lacks that your build wants, with the most the slot can roll in brackets, such as "Life (up to 149)"), **Not scored** (stats on the item that the build profile doesn't rate) and **Weak rolls** (stats under half of an excellent roll, such as "Life 62 of up to 149, Cold res 35% of an excellent roll"). An empty main slot shows **Wants most**, with the three stats your build wants most there and the most each can roll, such as "Life up to 149".
 
 To wear an item you have found, hover it in the game, press the check hotkey, then pick its slot under **Wear as** in the popup.
 
 ## Your Resistances
 
-The resistances card shows what the character resists now. They come from one of two places:
+The **Resistances** card shows what the character resists now. A line under its heading says where the numbers come from. It reads one of these:
 
-- Your build in Path of Building, with what you wear now. This is used once a build is imported.
-- Numbers you type in off your character sheet. Turn on **Typed in off your character sheet** to do this. Type Fire, Cold, Lightning and Chaos in. Each takes a number from -200 to 500.
+- "From your build in Path of Building, with what you wear now."
+- "Typed in from your character sheet, with what you wear now."
+- "Not known yet. Import a build, or type them in from your character sheet."
 
-Two more settings sit under them:
+Turn on **Type them in from your character sheet** to type them in yourself. That shows a box each for Fire, Cold, Lightning and Chaos, from -200 to 500, with the numbers the game's character sheet shows, over the maximum too. They follow your gear from then on. Turn the switch off to go back to your build's numbers, or to none when there's no build.
 
-- **Maximum resistance** is the cap. It is 75 unless your passive tree raises it.
-- **Margin over the maximum** is the buffer above the cap that you want to keep.
+Once they're known, these sit under them:
+
+- **Fire maximum**, **Cold maximum**, **Lightning maximum** and **Chaos maximum** are the most each resistance can be, from 1 to 100. The Fire one says 75 unless your passive tree raises it, and what your gear adds is counted for you. An imported build's maximums are used until you change one. A single maximum saved by an earlier version counts for all four.
+- **Safety buffer** is how far over the maximum you want each resistance to stay. Some of what counts towards them, like a charm, isn't always on, so an item that leaves you closer than this gets a warning.
 
 The popup uses these to warn when an item drops a resistance below the cap.
 

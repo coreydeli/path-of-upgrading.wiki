@@ -32,8 +32,11 @@ git push origin --delete <branch>
 
 ## What a beta release is
 
-Each push to `beta` makes a pre-release, named `v<version>-beta.N`, where `N`
-counts up from 1 for each beta of the same version. The workflow
+A beta is only made when it's asked for: by hand, with Run workflow on the
+Release workflow, or each night when `beta` has new code that the last release
+or beta didn't. Changes to the docs alone don't count, and a merge into `beta`
+doesn't make one. A beta is named `v<version>-beta.N`, where `N` counts up from
+1 for each beta of the same version. The workflow
 `.github/workflows/release.yml` builds the packages for it:
 
 - the Arch package as `<version>betaN`, the form pacman needs
@@ -85,8 +88,9 @@ it.
 
 ## The release workflow
 
-`release.yml` runs on pushes to `main` and `beta`, and on pull requests that
-change how releases are made, `ci.yml` among them. A pull request only checks
+`release.yml` runs on pushes to `main`, each night at 06:00 UTC (where a beta
+is made only when there's new code), by hand, and on pull requests that change
+how releases are made, `ci.yml` among them. A pull request only checks
 them and doesn't release. The jobs run in this order:
 
 1. Source works out the version and the tag, and makes the source tarball.
@@ -96,7 +100,8 @@ them and doesn't release. The jobs run in this order:
    packages are what the tests ran on. On Arch Linux, `makepkg` builds, tests
    and packages in one go, and on Fedora `rpmbuild` does the same. A branch
    that changes nothing but Markdown files, the `docs` folder or the issue
-   forms skips these jobs, and they show as skipped, which counts as a pass. Pushes to `main` and `beta` always build.
+   forms skips these jobs, and they show as skipped, which counts as a pass. Pushes to `main` always build. A merge into `beta` isn't built again, as its
+   pull request was.
 3. Release makes the GitHub release with `gh release create`, and a
    `SHA256SUMS` file for every file in it. It runs only when every platform
    has passed.
@@ -135,7 +140,7 @@ After it's merged, check that `beta` builds with no warnings and that
 
 Before a main release, check that:
 
-- the release run is green on `beta`, on Arch Linux, Debian 13, Fedora and Windows
+- the newest beta's release run is green, on Arch Linux, Debian 13, Fedora and Windows
 - the four version numbers agree
 - the release notes list the changes you expect
 - the packages install and run, at least on Arch, Debian 13 and Fedora

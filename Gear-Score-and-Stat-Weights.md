@@ -40,13 +40,13 @@ Under **Show More** on the [popup](The-Popup), **Gear score points** shows the p
 
 On the Gear page, each slot lists what would raise its score, as labelled lines. On a wide window, pick a slot on the equipment screen to see them in the panel beside it. In the list on a narrower window they sit beside the item, or under it when there's no room.
 
-- **Missing**: the most important stats the item doesn't have, such as "Life, Fire res".
+- **Missing**: the most important stats the item doesn't have, each with the most the slot can roll in brackets, such as "Life (up to 149), Fire res (up to 45)".
 - **Not scored**: the stats on the item that the build profile doesn't rate. The gear score adds nothing for them. That doesn't mean your build has no use for them, only that the profile doesn't count them.
-- **Weak rolls**: up to three stats rolled under half of an excellent roll, the weakest first, such as "Life 40%, Cold res 35% of an excellent roll". Runes aren't rolls, so they are left out.
+- **Weak rolls**: up to three stats rolled under half of an excellent roll, the weakest first, such as "Life 62 of up to 149, Cold res 35% of an excellent roll". Runes aren't rolls, so they are left out.
 
-The popup's gear notes give the missing and not scored stats as full sentences, such as "Missing what your build wants: Life, Fire res." and "Not in the gear score: #% increased Rarity of Items found."
+The popup's gear notes give the missing and not scored stats as full sentences, such as "Missing what your build wants: Life (up to 149), Fire res (up to 45)." and "Not in the gear score: #% increased Rarity of Items found."
 
-An empty main slot shows **Wants most**, with the three stats the build wants most there, such as "Life, Fire res, Movement speed".
+An empty main slot shows **Wants most**, with the three stats the build wants most there, such as "Life up to 149".
 
 The Gear page's **Recommended Upgrades** card names up to three main slots to upgrade, with the stats to look for in each. Empty slots come first, then the lowest gear scores. See [Characters and Builds](Characters-and-Builds#the-gear-page). Each stat to look for has a minimum of a little over half its top roll in that slot, or less for a resistance when that's all it takes to reach the cap.
 
