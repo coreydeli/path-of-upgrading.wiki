@@ -74,11 +74,13 @@ under the field says why.
 
 The first switch on the page is "Judge items with Path of Building". It is on
 once you have imported a build, and it does nothing without one. Turn it off to
-have items judged by the gear score or your stat weights instead.
+have items judged by the gear score or your stat weights instead. Turning it on
+also has Path of Building weigh your build for the gear score.
 
 Path of Building starts only when the app needs it, so the first item you check
 after starting may take a moment. Until it has loaded your build, the app judges
-by the gear score.
+by the gear score. The weighing runs one slot at a time, and waits while you check
+an item. See [Gear Score and Stat Weights](Gear-Score-and-Stat-Weights#where-the-gear-score-comes-from).
 
 ## Import a build
 
@@ -90,9 +92,9 @@ Import your build on the Import Character page, in the Gear Settings group of th
 - a file, or
 - a build you saved in Path of Building's own Builds folder.
 
-The character takes the name of the build. When you import a build, the app sets
-the build profile that fits it, and says which one it chose. You can change the
-profile on the Gear Score page, under Gear Settings in the sidebar.
+The character takes the name of the build. When you import a build, the app picks
+the start profile that fits it, and the gear score uses it until Path of Building
+has weighed the build. Then the gear score comes from the build itself. See [Characters and Builds](Characters-and-Builds#start-profile-on-import).
 
 ## What matters most
 

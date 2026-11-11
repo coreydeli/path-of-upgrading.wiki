@@ -23,7 +23,7 @@ also reads what you copy with Ctrl+C, and because some windows take Enter.
 Hover over an item in the game and press F2. The app copies the item, reads
 it, and shows the popup next to it. The popup says whether the item is an
 upgrade, and why. The verdict comes from Path of Building if you have a build
-loaded, from your stat weights if your build profile is none, and from the gear
+loaded, from your stat weights if you judge by them alone, and from the gear
 score otherwise. See [Path of Building](Path-of-Building) for how the build
 judges items.
 

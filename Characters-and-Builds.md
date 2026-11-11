@@ -1,6 +1,6 @@
 # Characters and Builds
 
-You can keep several characters. Each has its own gear, build, stat weights, ignored stats, gear score profile and resistances. You play one at a time, and the app judges items for that character.
+You can keep several characters. Each has its own gear, build, stat weights, ignored stats, gear score and resistances. You play one at a time, and the app judges items for that character.
 
 Your Gear is shown first when the app opens. You add characters and import builds on the
 Import Character page, in the Gear Settings group of the sidebar.
@@ -9,7 +9,7 @@ Import Character page, in the Gear Settings group of the sidebar.
 
 The page is called **Import Character** in the sidebar, under **Gear Settings**.
 
-Your characters are listed under **Your Characters**. Each row shows the name and the build, or "No build imported".
+Your characters are listed under **Your Characters**. Each row shows the name and the build, or "No build imported", and where its gear score comes from: weighed by Path of Building for your build, a general start until Path of Building weighs it, or your stat weights alone.
 
 - Pick the radio button on a row to play that character.
 - **Rename** changes the name.
@@ -40,16 +40,16 @@ After an import, a message says what happened, or why the import failed. Some li
 - "That isn't a Path of Building code or a link to one."
 - "That link doesn't give a Path of Building code."
 
-## Build profile on import
+## Start profile on import
 
-Each import chooses a gear score profile for the build, unless you picked one yourself:
+Each import picks the start profile that fits the build:
 
 - Minions, when the build has minion damage.
 - Energy Shield attacker, when the build's Energy Shield is over twice its Life and its main skill attacks.
 - Energy Shield spellcaster, when the build's Energy Shield is over twice its Life and its main skill doesn't attack.
 - Life and resistances, otherwise.
 
-The message says which profile it chose. If you change the profile on the Gear Score page, under Gear Settings in the sidebar, a later import leaves it alone. See [Gear Score and Stat Weights](Gear-Score-and-Stat-Weights) for what each profile wants.
+The start profile is used until Path of Building has weighed the build, and for jewels, which it doesn't weigh. Once it has, the gear score comes from your build. Until then, the import message says the gear score is a general start. See [Gear Score and Stat Weights](Gear-Score-and-Stat-Weights#where-the-gear-score-comes-from) for how the gear score is made.
 
 ## The Gear page
 
@@ -72,7 +72,7 @@ On a wide window the main slots are laid out like the equipment screen in the ga
 
 On a narrower window the slots are a plain list instead. Each one shows its item, its gear score and its **Unequip** button, with its notes beside the item or under it. The other equipped slots have their own card further down the page. The list has the same notes as the panel, but no Can roll line.
 
-Each slot's notes are labelled lines: **Missing** (stats the item lacks that your build wants, with the most the slot can roll in brackets, such as "Life (up to 149)"), **Not scored** (stats on the item that the build profile doesn't rate) and **Weak rolls** (stats under half of an excellent roll, such as "Life 62 of up to 149, Cold Resistance 35% of an excellent roll"). An empty main slot shows **Wants most**, with the three stats your build wants most there and the most each can roll, such as "Life up to 149".
+Each slot's notes are labelled lines: **Missing** (stats the item lacks that your build wants, with the most the slot can roll in brackets, such as "Life (up to 149)"), **Not scored** (stats on the item that the gear score doesn't rate) and **Weak rolls** (stats under half of an excellent roll, such as "Life 62 of up to 149, Cold Resistance 35% of an excellent roll"). An empty main slot shows **Wants most**, with the three stats your build wants most there and the most each can roll, such as "Life up to 149".
 
 To equip an item you have found, hover it in the game, press the check hotkey, then pick its slot under **Equip as** in the popup.
 

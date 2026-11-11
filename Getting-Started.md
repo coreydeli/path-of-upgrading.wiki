@@ -39,7 +39,7 @@ The first time the window opens, a setup guide goes through the first things to 
 
 - **Your League** picks the league, with switches for Hardcore and Solo self-found. In a beta, Solo self-found turns trade searches off, so the Trade Searches step is left out. A release has no trade, so there the league is all it sets.
 - **Trade Searches** turns trade searches on or off. You can paste your session ID here and press **Save**, or leave it for later. It's kept in your system keyring.
-- **Your Character** adds a character or imports a build, as step 3 below does.
+- **Your Character** adds a character or imports a build, as step 3 below does. Once Path of Building is set up, the gear score comes from your build.
 - **You're All Set** shows the key that checks an item. Press **Finish** to end the guide.
 
 Skip, Escape and Finish all count as done, so the guide doesn't open again. It doesn't open at all for anyone who already has a character or has changed a setting.
@@ -52,7 +52,7 @@ You play one character at a time, and the app judges items for that character. Y
 page, in the Gear Settings group of the sidebar.
 
 - To start from nothing, type a name under **Add a Character** and press **Add**. The new character is the one you play.
-- To start from your build, copy its code or link from Path of Building, paste it under **Import a Build**, and press **Import**. The gear, the build and the gear score profile come with it. If you have no character yet, one is made for the build.
+- To start from your build, copy its code or link from Path of Building, paste it under **Import a Build**, and press **Import**. The gear and the build come with it, and the gear score starts from the build's start profile until Path of Building has weighed it. If you have no character yet, one is made for the build.
 - You can also choose a `.xml` file with **From a File**, or pick a build saved in Path of Building's Builds folder under **Saved in Path of Building**.
 - If you equip gear or set stat weights before adding a character, the app makes one called **My character** and plays it. Rename it on the Import Character page.
 

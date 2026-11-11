@@ -48,7 +48,7 @@ The score is judged one of three ways, depending on what is in use:
 
 - **Path of Building**: the change to your build in percent, "for your build". This is the most exact.
 - **Gear score**: the change in gear score, when Path of Building isn't judging it.
-- **Stat weights**: the change "by your weights", when your build profile is none.
+- **Stat weights**: the change "by your weights", when you judge by your stat weights alone.
 
 ## Losses and risks
 
@@ -66,7 +66,7 @@ When the item brings a resistance up to its cap, a line reads "Caps your fire re
 
 ## The gear score line
 
-When the gear score is in use, a line shows the item's grade and the profile it was judged for. It reads like "gear score for Life and resistances, yours 41", where 41 is the score of what you have equipped in that slot. This line is not shown when Path of Building judged the item.
+When the gear score is in use, the item's score and grade show with a line under them that reads like "gear score, yours 41", where 41 is the score of what you have equipped in that slot. This line is not shown when Path of Building judged the item.
 
 ## Path of Building's figures
 
