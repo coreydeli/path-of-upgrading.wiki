@@ -11,7 +11,8 @@ On Linux:
 - `~/.local/share/path-of-upgrading` has your characters, in a `characters`
   folder, and your history of checked items, in `history.json`.
 - `~/.cache/path-of-upgrading` has what the app learned from the trade site and
-  poe.ninja, such as the trade data and the currency prices.
+  poe.ninja, such as the trade data and the currency prices. Updates it downloads go in the
+  `updates` folder there, and are kept until the next download.
 - `~/.config/autostart` has an entry for the app, written the first time it
   starts, unless you've turned off "Start with your desktop".
 
@@ -20,7 +21,7 @@ On Windows:
 - `AppData\Local\path-of-upgradingrc` has the settings.
 - `AppData\Roaming\path-of-upgrading` has your characters and history.
 - `AppData\Local\path-of-upgrading\cache` has what the app learned from the
-  trade site and poe.ninja.
+  trade site and poe.ninja. Updates it downloads go in `updates` in that folder.
 - "Start with your desktop" adds a Path of Upgrading entry to the Run key for
   your account.
 
@@ -38,6 +39,12 @@ keep your session ID, and it says so.
 
 The app talks to these places, and only these.
 
+- GitHub, for the list of releases, when the app starts and about once a day
+  while it runs. When you press Update Now, it also downloads the release's
+  file and its `SHA256SUMS` from GitHub. The requests carry the app's version in
+  their User-Agent. Like any web request, GitHub sees your IP address. Nothing
+  else about you is sent. Turn off "Check for updates when the app starts" on
+  the Settings page to stop the checks. Check Now still asks.
 - The official trade site, for searches and listings, in a beta. It sends your
   session ID
   to the trade site only, and only when you're signed in.
@@ -50,7 +57,7 @@ The app talks to these places, and only these.
 The app doesn't send your settings, your characters or your history anywhere.
 The About and Help pages open a link in your browser only when you press it.
 A release doesn't contact the trade site or poe.ninja, and it doesn't read the
-keyring.
+keyring. The update check runs in a release and in a beta alike.
 
 ## Keep private
 

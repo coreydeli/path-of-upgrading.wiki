@@ -69,8 +69,7 @@ An AppImage mounts itself with FUSE. If it won't start because FUSE is missing, 
 ./PathOfUpgrading-*-x86_64.AppImage --appimage-extract-and-run
 ```
 
-It doesn't update itself, so download each new release by hand. "Start with your desktop"
-starts the AppImage file itself, so if you move the file, turn that switch off and on again.
+It updates itself. When a newer release is out, Update Now downloads it, checks it, puts it in place of the file you started and restarts the app. The folder the AppImage is in must be writable, as the new file is written next to it. "Start with your desktop" starts the AppImage file itself, so if you move the file, turn that switch off and on again.
 
 ## Other Linux distros
 
@@ -129,6 +128,36 @@ On Windows, in PowerShell, compare the output with the line for the file in `SHA
 ```powershell
 Get-FileHash path-of-upgrading-<version>-setup.exe
 ```
+
+## Updates
+
+The app looks for a newer release when it starts, and about once a day while it runs. It asks GitHub for the list of releases. When a newer one is out, a dialog called "A New Version Is Out" shows what's new, with three buttons:
+
+- Update Now downloads the file for how you installed the app, checks it, and installs it.
+- Later leaves it until the next time the app starts.
+- Skip This Version doesn't offer that version again. A newer one is still offered.
+
+Nothing is installed unless you press Update Now. The dialog waits until the setup guide is finished.
+
+With the window hidden, a notification says a new version is out instead. On KDE, its Update button opens the window, where the dialog is. Windows tray messages have no button, so open the window from the tray icon's menu.
+
+The Updates card on the Settings page has these:
+
+- "Check for updates when the app starts", on by default. Turn it off and the app doesn't ask GitHub on its own, daily check included. Check Now still asks.
+- "Include beta builds", on in a beta and off in a release.
+- "You have version" followed by your version, with what the last check found. Check Now asks again straight away. It also brings back a version you skipped or left for later.
+
+What Update Now does depends on how you installed the app:
+
+- AppImage: replaces the file you started with the new one, in the same folder, and restarts the app.
+- Windows: runs the new setup quietly. The setup installs the new version and starts it. A copy you unzipped gets the setup too, so the new version goes into `AppData\Local\Programs\Path of Upgrading`, and the unzipped copy stays as it was.
+- Debian 13 and Fedora packages: asks PackageKit to install the file, with your desktop's password prompt. PackageKit may also say the file isn't from a repository. When the package is in, the dialog offers Restart Now.
+- Arch Linux: downloads the package and shows the `sudo pacman -U` command for it. Run that command yourself.
+- Built from source: opens the release page on GitHub.
+
+If PackageKit isn't there, fails, or you cancel its prompt, the dialog shows the command to run in a terminal, with Copy the Command and Open the Folder.
+
+Every download is checked against the release's `SHA256SUMS` before it's used. A file that doesn't match is deleted. The download is kept in the cache folder, as [Your Data and Privacy](Your-Data-and-Privacy) says.
 
 ## Path of Building
 

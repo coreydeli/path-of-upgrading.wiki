@@ -146,6 +146,21 @@ Only a beta signs in. A release doesn't read the keyring.
 Your session ID is never written to a file, so a failure here can't leave it
 behind.
 
+## Updates
+
+The app doesn't look for updates on its own while "Check for updates when the app starts" is off. Press Check Now on the Settings page to look. Each message below is what the Updates card or the update dialog says.
+
+- "GitHub didn't answer in time." Or "Couldn't reach GitHub: " followed by the reason. The check didn't get through. Check your connection, then press Check Now.
+- "GitHub says it has been asked too often. Try again in a while." GitHub limits how often a computer can ask. Wait a while, then press Check Now.
+- "GitHub's answer couldn't be read (HTTP " followed by a number and ")." The number is the HTTP status GitHub sent. Press Check Now again, and report it if it keeps happening.
+- "GitHub didn't send the checksums (HTTP " or "GitHub didn't send the file (HTTP " followed by a number and ")." The download didn't get what it asked for. Press Update Now again.
+- "The download didn't match its checksum, so it was thrown away." The file was damaged on the way, or the release's file doesn't match its checksums. Press Update Now again. If it happens every time, report it.
+- "Couldn't copy the update next to" followed by the AppImage's name, then "Is the folder writable?" The AppImage's folder can't be written to. Move the AppImage to a folder you own, then start it again.
+- "Couldn't replace" followed by the AppImage's name and the reason. The old AppImage is still there and still works.
+- "PackageKit isn't available here: " followed by the reason. PackageKit, the desktop's software service, isn't running. The dialog shows the install command to run in a terminal.
+- "PackageKit couldn't install it.", "The install was cancelled.", or "PackageKit said: " followed by the reason. The install didn't finish. The dialog shows the install command, so you can run it yourself.
+- "Couldn't start the setup program." Windows couldn't run the new setup. Run the downloaded setup exe yourself. The app keeps the download in its cache folder.
+
 ## On Windows
 
 - SmartScreen says it doesn't know the app. The setup exe and the zip aren't
