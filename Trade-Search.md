@@ -78,14 +78,14 @@ Never post your session ID in an issue or a chat.
 The popup has four search buttons for gear. They appear when trade is on.
 
 - Find Upgrades. Looks for items in the same slot that score higher than the one
-  you wear.
+  you have equipped.
 - Same or Better. Looks for items with the same stats or better.
 - By My Weights. Looks for items that are better by the stat weights you set.
 - Bases to Craft On. Looks for base items to craft on, for the slot.
 
 The Gear page has one more. **Find an Upgrade** is on the panel for a slot you
 pick on the equipment screen, and on the Recommended Upgrades rows, while trade
-is on. It searches for upgrades to the item you wear there, and it doesn't
+is on. It searches for upgrades to the item you have equipped there, and it doesn't
 change the popup. Its results open with **Show Results**, as described on
 [Trade Results](Trade-Results). See
 [Characters and Builds](Characters-and-Builds#the-gear-page).
@@ -98,7 +98,7 @@ Each search reports what it's doing. You may see "Searching the trade site", or
 When you're signed in, Path of Building has the build loaded, and it's on, an
 upgrade search asks Path of Building what each mod is worth in that slot. It
 then searches for the mods that matter most to your build. Path of Building
-weighs damage and survivability by the slider on its page.
+weighs damage and defences by the slider on its page.
 
 Without a weighing, the search goes by the gear score. Flasks and charms are
 never weighed, so they always go by the gear score.

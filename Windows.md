@@ -52,7 +52,7 @@ Ctrl+Shift+D, is only in the betas.
 
 The app starts when you sign in, from the first time it runs. That writes an
 entry to the Run key for your account, so no administrator rights are needed.
-The entry is named Path of Upgrading. To turn it off, use the "Start with the
+The entry is named Path of Upgrading. To turn it off, use the "Start with your
 desktop" switch on the same page. Once you've set the switch, it stays as you
 left it, and removing the entry by hand also keeps it off.
 

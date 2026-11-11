@@ -9,9 +9,9 @@ The Theme card has two settings:
 
 - **Colors**: Path of Upgrading's own dark colors, the default, or your
   desktop's.
-- **Decorations**: Full, the default, or Plain. Plain leaves out the glow behind
-  the pages, the corner pieces, and the popup's fade and rise, and it shows the
-  gear scores as text rather than in rings.
+- **Decorations**: Full, the default, or Plain. Plain squares off the cut
+  corners, leaves out the popup's fade and rise, and shows a listing's gear
+  score as text rather than in a ring.
 
 They're saved as `appearance/theme` and `appearance/decorations`.
 
@@ -19,11 +19,11 @@ They're saved as `appearance/theme` and `appearance/decorations`.
 
 The Fonts card has three settings:
 
-- **Heading font**: Cinzel by default, which is the font the app ships with.
+- **Heading font**: Big Shoulders Display by default, which is the font the app ships with.
   You can pick the same font as the text, or any font installed on your
   computer.
-- **Text font**: your desktop's font by default. You can pick any font
-  installed on your computer.
+- **Text font**: Spectral by default, which is the font the app ships with. You
+  can pick any font installed on your computer.
 - **Text size**: your desktop's size by default. Turn off "Use your desktop's
   text size" to set your own size, from 6 to 32 points. The controls and the
   spacing follow it.

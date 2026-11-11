@@ -54,7 +54,7 @@ page, in the Gear Settings group of the sidebar.
 - To start from nothing, type a name under **Add a Character** and press **Add**. The new character is the one you play.
 - To start from your build, copy its code or link from Path of Building, paste it under **Import a Build**, and press **Import**. The gear, the build and the gear score profile come with it. If you have no character yet, one is made for the build.
 - You can also choose a `.xml` file with **From a File**, or pick a build saved in Path of Building's Builds folder under **Saved in Path of Building**.
-- If you wear gear or set stat weights before adding a character, the app makes one called **My character** and plays it. Rename it on the Import Character page.
+- If you equip gear or set stat weights before adding a character, the app makes one called **My character** and plays it. Rename it on the Import Character page.
 
 More on this is on [Characters and Builds](Characters-and-Builds).
 
@@ -72,7 +72,7 @@ If the app can't read the item, the popup says why. For example, "No item under 
 
 The popup shows the item's name, a verdict and a score, then the changes it would make. The rest is on [The Popup](The-Popup).
 
-To keep the item, press **Wear as** and pick its slot. The item then takes the place of what you had there.
+To keep the item, press **Equip as** and pick its slot. The item then takes the place of what you had there.
 
 ## Help
 
@@ -87,4 +87,4 @@ The tray icon has three items:
 - **Pause the Hotkeys** stops the hotkeys until you turn them back on.
 - **Quit** closes the app.
 
-Starting the app again shows the window that is already open, rather than a second copy. The app starts with your desktop from the first time it runs, hidden, with only the tray icon. To turn that off, use the "Start with the desktop" switch on the Settings page, under Settings in the sidebar.
+Starting the app again shows the window that is already open, rather than a second copy. The app starts with your desktop from the first time it runs, hidden, with only the tray icon. To turn that off, use the "Start with your desktop" switch on the Settings page, under Settings in the sidebar.

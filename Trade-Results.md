@@ -1,7 +1,7 @@
 # Trade Results
 
-The results window shows the listings from the last trade search. It has a title
-band and the same frame as the popup. It sits over the game, on the side away
+The results window shows the listings from the last trade search. It has a title,
+and each listing is a card with cut corners. It sits over the game, on the side away
 from the popup, and it stays on the same screen as the popup.
 
 Betas only. A release has no trade, so it has no results window.
@@ -27,9 +27,11 @@ Each listing is a card in a frame. The card has a strip in the item's rarity
 color, and its name is in that color. The frame lights up when the mouse is over
 the card. Each card shows:
 
-- The item's name, and its price in a gold box.
-- The price in exalts or divines, when the prices are for the league you
-  searched. For example, "about 3 div" or "about 40 ex".
+- The item's name, and its price in a box in the accent color.
+- What the price comes to in Divine Orbs or Exalted Orbs, under the listed
+  price, when the prices are for the league you searched. For example,
+  "about 3 Divine Orbs" or "about 5 Exalted Orbs". The listed price stays
+  as it is, such as "3 div".
 - The verdict for the character you play, as a small tag. It says whether the
   listing is an upgrade, by how much, and what it changes, in the same way the
   popup does.
@@ -47,9 +49,10 @@ A listing that would drop one of your resistances under the cap says so, as
 The window asks the trade site for ten listings at a time. Choose "Load More"
 at the bottom to get the next ten.
 
-The trade site lists only the first part of a large search. When that happens,
-the window says "The trade site lists only the first %1. Open it to see the
-rest." Use "Open on the Trade Site" to see the rest on the trade site itself.
+The trade site lists only the first hundred of a large search. When you've
+loaded them all, the window says so, as in "The trade site lists only the first
+100. Open it to see the rest." Use "Open on the Trade Site" to see the rest on
+the trade site itself.
 
 ## How the verdicts are made
 

@@ -24,25 +24,25 @@ To move the popup, drag it by its title, the item's name at the top. It stays wh
 
 ## The verdict
 
-The verdict is the main word, in a banner under the title. The gear score sits beside it as a ring, or as text with Plain decorations. The verdicts are:
+The verdict is the main word, in a banner under the title. The gear score sits in the banner as a ring. When there is no verdict, the gear score is shown as text instead. The verdicts are:
 
 | Verdict | What it means |
 | --- | --- |
 | Upgrade | Better for you |
 | Small upgrade | Better, but not by much |
-| Sidegrade | About the same as what you wear |
-| Downgrade | Worse than what you wear |
+| Sidegrade | About the same as what you have equipped |
+| Downgrade | Worse than what you have equipped |
 | Risky upgrade | Better, but it breaks something, such as running out of Spirit or not having the attributes for your gear |
 | Loses resistance | A resistance drops off its cap, or further under it |
 | Loses damage | It costs a good part of your damage |
 | Loses defences | It costs a good part of your Effective HP, Life or Energy Shield |
-| Empty slot | You wear nothing in that slot to compare it with |
-| Equipped | It is the item you wear |
+| Empty slot | You have nothing equipped in that slot to compare it with |
+| Equipped | It is the item you have equipped |
 | Unique | A unique judged without Path of Building. Uniques have fixed mods, so they don't get a gear score. |
 
-Green is better and red is worse. "Colorblind friendly colors" on the Settings page makes them blue and orange.
+Green is better and red is worse. "Colorblind-friendly colors" on the Settings page makes them blue and orange.
 
-Under the score, a line says what it replaces, such as "vs Grim Crown", or "in your Helmet slot" for the item you wear.
+Under the score, a line says what it replaces, such as "vs Grim Crown", or "in your Helmet slot" for the item you have equipped.
 
 The score is judged one of three ways, depending on what is in use:
 
@@ -58,7 +58,7 @@ The losses are listed biggest first, and the biggest one gives the verdict. They
 
 - A damage loss: "DPS drops 12%", or "Minion DPS drops 12%" for a minion build. It shows when the drop is 5% or more.
 - A defence loss: "Effective HP drops 8%", when it drops 5% or more. Life or Energy Shield can drop too, as "Life drops 300 (8%)", with how much of your Life that is in brackets. That shows when the drop is 5% or more of your Life and Energy Shield together.
-- A resistance loss: "Fire res drops below the cap (70% of 75%)", or "Fire res goes further under the cap (from 60% to 50%)".
+- A resistance loss: "Fire Resistance drops below the cap (70% of 75%)", or "Fire Resistance goes further under the cap (from 60% to 50%)".
 
 With "Never lose damage" or "Never lose defences" on, a loss of that kind means the item is never an upgrade. Both are on the Build Review page.
 
@@ -66,7 +66,7 @@ When the item brings a resistance up to its cap, a line reads "Caps your fire re
 
 ## The gear score line
 
-When the gear score is in use, a line shows the item's grade and the profile it was judged for. It reads like "gear score for Life and resistances, yours 41", where 41 is the score of what you wear in that slot. This line is not shown when Path of Building judged the item.
+When the gear score is in use, a line shows the item's grade and the profile it was judged for. It reads like "gear score for Life and resistances, yours 41", where 41 is the score of what you have equipped in that slot. This line is not shown when Path of Building judged the item.
 
 ## Path of Building's figures
 
@@ -76,17 +76,17 @@ When Path of Building has judged the item, three figures sit under the verdict: 
 
 Up to four stat lines show the stats that change and count for you, such as "+30 to maximum Life". A range shows as its average.
 
-## If you wear it in
+## If you equip it in
 
-A ring, charm or jewel can fit in more than one place. When you wear something in at least two of them, the popup shows "If you wear it in" under the verdict and the headline figures, above the changes table. It is always shown, not only under Show More. It has one row for each place:
+A ring, charm or jewel can fit in more than one place. When you equip something in at least two of them, the popup shows "If you equip it in" under the verdict and the headline figures, above the changes table. It is always shown, not only under Show More. It has one row for each place:
 
 - **The place**, such as "Ring 1".
-- **What is worn there now**, by its name, or "Empty".
+- **What is equipped there now**, by its name, or "Empty".
 - **What changes** if the item goes in that place instead. By gear score that is the change in gear score, such as "+12 gear score", and by your weights it reads like "+3 by your weights". With Path of Building it is the change in DPS and Effective HP in percent, such as "+12.5% DPS" or "-1.2% Effective HP", with "Minion DPS" for a minion build. If Path of Building has nothing to measure damage or Effective HP by, it shows the change "for your build".
 
-The place the verdict is for has a small "Best" tag. By gear score that is the weakest item you wear there, and with Path of Building the place it says is best, so the row and the verdict agree.
+The place the verdict is for has a small "Best" tag. By gear score that is the weakest item you have equipped there, and with Path of Building the place it says is best, so the row and the verdict agree.
 
-The "Wear as" buttons work as before. Each one wears the item in the place on the button.
+The "Equip as" buttons work as before. Each one equips the item in the place on the button.
 
 Nothing shows for gear that fits in one slot, or when only one of the places has something in it. By gear score only rings, charms and jewels are compared, not weapon sets.
 
@@ -98,7 +98,7 @@ With Path of Building, the table has DPS and Effective HP before and after, and 
 
 Without Path of Building, the table has the resistances, the totals that change, and the gear score. The totals are Life, Energy Shield, Armour, Evasion, Mana, Spirit, the three attributes, movement speed and minion skill levels, as far as the item changes them. A resistance note says "under the cap", "barely capped", or how many points it is over the cap.
 
-Each gain or loss has a bar behind it, sized against the biggest change in the table. A gain's bar grows to the right from the middle, and a loss's to the left.
+Each gain or loss has a thin bar under its figure, in its color, longer for a bigger change, measured against the biggest change in the table.
 
 ## Show More
 
@@ -116,9 +116,9 @@ While Path of Building is judging the item, the popup says "Checking with Path o
 
 Notes say why there is no verdict, or add a fact about the item.
 
-## Wear as
+## Equip as
 
-When the item isn't the one you wear, the popup shows **Wear as** with a button for each slot it can go in, such as "Ring 1" and "Ring 2". Pressing one saves the item as what you wear. If the save fails, the reason shows in red under the buttons.
+When the item isn't the one you have equipped, the popup shows **Equip as** with a button for each slot it can go in, such as "Ring 1" and "Ring 2". Pressing one saves the item as what you have equipped. If the save fails, the reason shows in red under the buttons.
 
 ## Waystones and tablets
 
@@ -143,7 +143,7 @@ N counts the Risky and Can end the run mods together. An item with no mods on it
 
 The danger comes from the number on the mod. "Monsters deal 10% of Damage as Extra Fire" is Mild below 10, Risky from 10 and Can end the run from 20. "maximum Player Resistances" is Mild below 6, Risky from 6 and Can end the run from 9, so the size of the number counts, whatever its sign.
 
-**Your character.** When the character you play has resistances or an imported build, the mods are checked against it. The resistances are the ones on the gear page, with what you wear now. Life and energy shield come from the imported build. A mod your build makes worse goes up one level: Mild becomes Risky, and Risky becomes Can end the run. Its line says why:
+**Your character.** When the character you play has resistances or an imported build, the mods are checked against it. The resistances are the ones on the gear page, with what you have equipped now. Life and energy shield come from the imported build. A mod your build makes worse goes up one level: Mild becomes Risky, and Risky becomes Can end the run. Its line says why:
 
 - Extra fire, cold or lightning damage, when that resistance is under the cap: "Your fire resistance is 70%, under the cap." On a waystone with an area level that takes resistance off, it goes on: "The area level takes 60% off it there, leaving 10%."
 - Monster hits that ignore part of your elemental resistances, when any of the three is under the cap: "Your fire, cold resistance is under the cap."

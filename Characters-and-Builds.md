@@ -14,13 +14,13 @@ Your characters are listed under **Your Characters**. Each row shows the name an
 - Pick the radio button on a row to play that character.
 - **Rename** changes the name.
 - **Remove** deletes the character, with its gear, weights and imported build. The app asks first.
-- **View Gear** makes it the character you play and opens **Your Gear**, which shows what it wears.
+- **View Gear** makes it the character you play and opens **Your Gear**, which shows what it has equipped.
 
 To add one, type a name under **Add a Character** and press **Add**. The new character is the one you play.
 
 ## My character
 
-You don't need to add a character before you use the app. If you wear gear or set stat weights with no character yet, the app makes one called **My character** and plays it. Rename it on the Import Character page.
+You don't need to add a character before you use the app. If you equip gear or set stat weights with no character yet, the app makes one called **My character** and plays it. Rename it on the Import Character page.
 
 ## Importing a build
 
@@ -49,46 +49,47 @@ Each import chooses a gear score profile for the build, unless you picked one yo
 - Energy Shield spellcaster, when the build's Energy Shield is over twice its Life and its main skill doesn't attack.
 - Life and resistances, otherwise.
 
-The message says which profile it chose. If you change the profile on the Gear Grade page, under Gear Settings in the sidebar, a later import leaves it alone. See [Gear Score and Stat Weights](Gear-Score-and-Stat-Weights) for what each profile wants.
+The message says which profile it chose. If you change the profile on the Gear Score page, under Gear Settings in the sidebar, a later import leaves it alone. See [Gear Score and Stat Weights](Gear-Score-and-Stat-Weights) for what each profile wants.
 
 ## The Gear page
 
-**Your Gear** shows what the character you play wears.
+**Your Gear** shows what the character you play has equipped.
 
 - The **Character** box at the top of the card picks the character you play. Under it is the
   build, or "No build imported". The box is there once you have a character.
 - **Overall gear score** is the average of the main slots, with its grade.
-- **Recommended Upgrades** sits at the top. It lists up to three main slots to upgrade: empty slots first, then the ones with the lowest gear scores. Each shows the slot, the item worn there with its gear score, and **Look for**, with a minimum for each stat and the most the slot can roll in brackets, such as "Life 55 or more (up to 149)". Stats the worn item already meets are left out.
+- **Recommended Upgrades** sits at the top. It lists up to three main slots to upgrade: empty slots first, then the ones with the lowest gear scores. Each shows the slot, the item equipped there with its gear score, and **Look for**, with a minimum for each stat and the most the slot can roll in brackets, such as "Life 55 or more (up to 149)". Stats the equipped item already meets are left out.
 - Items that came with the build say "from Path of Building".
 
-On a wide window the main slots are laid out like the equipment screen in the game. The helmet is at the top with the amulet beside it, the weapon and offhand are either side of the body armour, then the gloves, belt and first ring, and the boots and second ring under them. Each slot is a tile with its name, the item's name in its rarity color, and its gear score. An empty slot is a dashed frame that says "Empty". The other worn slots, weapon swap, flasks, charms and jewels, sit in a row underneath.
+On a wide window the main slots are laid out like the equipment screen in the game. The helmet is at the top with the amulet beside it, the weapon and off hand are either side of the body armour, then the gloves, belt and first ring, and the boots and second ring under them. Each slot is a tile with its name, the item's name in its rarity color, and its gear score. An empty slot is a dashed frame that says "Empty". The other equipped slots, weapon swap, flasks, charms and jewels, sit in a row underneath.
 
 - Click a tile to pick it. Tab moves between the tiles in the order the screen reads, and Enter or Space picks the one you're on.
 - A panel beside the tiles shows the slot you picked: its item, base type, gear score, the notes, the stats to look for, the Can roll line, and its buttons. Can roll lists up to six
   stats the build wants most there, with the top tier's range and its item level, such as "Life
   100 to 149, item level 82". It's left out for weapons, off hands, jewels, flasks and charms. Until you pick a slot, it says "Pick a slot to see what would improve it." Any slot can be picked, not only the ones under Recommended Upgrades.
-- **Find an Upgrade** searches the trade site for an upgrade to the item in that slot. It's there in a beta while trade searches are on, and only when something is worn there. The status reads "Searching the trade site", or "Waiting N seconds for the trade site" while it waits, and then "3 listed in Standard", or why the search failed. **Show Results** opens the results window once a search has listed something. The search doesn't change the popup.
-- **Take Off** removes the item from the slot.
+- **Find an Upgrade** searches the trade site for an upgrade to the item in that slot. It's there in a beta while trade searches are on, and only when something is equipped there. The status reads "Searching the trade site", or "Waiting N seconds for the trade site" while it waits, and then "3 listed in Standard", or why the search failed. **Show Results** opens the results window once a search has listed something. The search doesn't change the popup.
+- **Unequip** removes the item from the slot.
 
-On a narrower window the slots are a plain list instead. Each one shows its item, its gear score and its **Take Off** button, with its notes beside the item or under it. The other worn slots have their own card further down the page. The list has the same notes as the panel, but no Can roll line.
+On a narrower window the slots are a plain list instead. Each one shows its item, its gear score and its **Unequip** button, with its notes beside the item or under it. The other equipped slots have their own card further down the page. The list has the same notes as the panel, but no Can roll line.
 
-Each slot's notes are labelled lines: **Missing** (stats the item lacks that your build wants, with the most the slot can roll in brackets, such as "Life (up to 149)"), **Not scored** (stats on the item that the build profile doesn't rate) and **Weak rolls** (stats under half of an excellent roll, such as "Life 62 of up to 149, Cold res 35% of an excellent roll"). An empty main slot shows **Wants most**, with the three stats your build wants most there and the most each can roll, such as "Life up to 149".
+Each slot's notes are labelled lines: **Missing** (stats the item lacks that your build wants, with the most the slot can roll in brackets, such as "Life (up to 149)"), **Not scored** (stats on the item that the build profile doesn't rate) and **Weak rolls** (stats under half of an excellent roll, such as "Life 62 of up to 149, Cold Resistance 35% of an excellent roll"). An empty main slot shows **Wants most**, with the three stats your build wants most there and the most each can roll, such as "Life up to 149".
 
-To wear an item you have found, hover it in the game, press the check hotkey, then pick its slot under **Wear as** in the popup.
+To equip an item you have found, hover it in the game, press the check hotkey, then pick its slot under **Equip as** in the popup.
 
-## Your Resistances
+## Resistances
 
 The **Resistances** card shows what the character resists now. A line under its heading says where the numbers come from. It reads one of these:
 
-- "From your build in Path of Building, with what you wear now."
-- "Typed in from your character sheet, with what you wear now."
+- "From your build in Path of Building, with what you have equipped now."
+- "Typed in from your character sheet, with what you have equipped now."
+- "Typed in by hand, with what you have equipped now."
 - "Not known yet. Import a build, or type them in from your character sheet."
 
 Turn on **Type them in from your character sheet** to type them in yourself. That shows a box each for Fire, Cold, Lightning and Chaos, from -200 to 500, with the numbers the game's character sheet shows, over the maximum too. They follow your gear from then on. Turn the switch off to go back to your build's numbers, or to none when there's no build.
 
 Once they're known, these sit under them:
 
-- **Fire maximum**, **Cold maximum**, **Lightning maximum** and **Chaos maximum** are the most each resistance can be, from 1 to 100. The Fire one says 75 unless your passive tree raises it, and what your gear adds is counted for you. An imported build's maximums are used until you change one. A single maximum saved by an earlier version counts for all four.
+- **Maximum Fire Resistance**, **Maximum Cold Resistance**, **Maximum Lightning Resistance** and **Maximum Chaos Resistance** are the most each resistance can be, from 1 to 100. The Fire one says 75% unless your passive skill tree raises it, and what your gear adds is counted for you. An imported build's maximums are used until you change one. A single maximum saved by an earlier version counts for all four.
 - **Safety buffer** is how far over the maximum you want each resistance to stay. Some of what counts towards them, like a charm, isn't always on, so an item that leaves you closer than this gets a warning.
 
 The popup uses these to warn when an item drops a resistance below the cap.

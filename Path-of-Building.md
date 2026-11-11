@@ -92,16 +92,16 @@ Import your build on the Import Character page, in the Gear Settings group of th
 
 The character takes the name of the build. When you import a build, the app sets
 the build profile that fits it, and says which one it chose. You can change the
-profile on the Gear Grade page, under Gear Settings in the sidebar.
+profile on the Gear Score page, under Gear Settings in the sidebar.
 
 ## What matters most
 
 These settings tell Path of Building how to weigh an item. They only apply while
 Path of Building judges items, so they are greyed out until it is on.
 
-- Damage against survivability. The slider runs from Survivability at 0 to
+- Damage against survivability. The slider runs from Defences at 0 to
   Damage at 1, in steps of 0.1. Move it toward Damage to favour more damage,
-  and toward Survivability to favour defences.
+  and toward Defences to favour defences.
 - Cap my resistances first. While a resistance is under the cap, items that fill
   it score much higher.
 - Count chaos resistance too. Only when "Cap my resistances first" is on.

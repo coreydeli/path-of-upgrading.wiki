@@ -154,7 +154,7 @@ behind.
   under the arrow there. Drag it out to keep it in view.
 - Messages from the app, such as "The Hotkeys Aren't Working", show as tray
   messages from the app's icon.
-- The app doesn't start when you sign in. Check the "Start with the desktop"
+- The app doesn't start when you sign in. Check the "Start with your desktop"
   switch on the Settings page. It is a value
   named Path of Upgrading in the Run key for your account. Removing that value
   by hand also keeps the app from starting.

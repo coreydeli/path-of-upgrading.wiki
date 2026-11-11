@@ -44,11 +44,11 @@ tooltip says "The hotkeys are paused."
 Closing the window doesn't quit the app. It stays in the tray, so the hotkeys
 keep working.
 
-## Start with the desktop
+## Start with your desktop
 
 The app starts with your desktop from the first time it runs. It writes an
 entry to `~/.config/autostart`, and the app starts with only the tray icon, as
-`path-of-upgrading --background` does. The switch for it is "Start with the
+`path-of-upgrading --background` does. The switch for it is "Start with your
 desktop" on the Settings page, under Settings in the sidebar. Once you've set the switch, it stays as
 you left it, and removing the entry by hand also keeps it off. If the entry
 can't be written the first time, the page says why, and the app tries again at

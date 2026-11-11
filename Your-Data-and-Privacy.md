@@ -13,7 +13,7 @@ On Linux:
 - `~/.cache/path-of-upgrading` has what the app learned from the trade site and
   poe.ninja, such as the trade data and the currency prices.
 - `~/.config/autostart` has an entry for the app, written the first time it
-  starts, unless you've turned off "Start with the desktop".
+  starts, unless you've turned off "Start with your desktop".
 
 On Windows:
 
@@ -21,7 +21,7 @@ On Windows:
 - `AppData\Roaming\path-of-upgrading` has your characters and history.
 - `AppData\Local\path-of-upgrading\cache` has what the app learned from the
   trade site and poe.ninja.
-- "Start with the desktop" adds a Path of Upgrading entry to the Run key for
+- "Start with your desktop" adds a Path of Upgrading entry to the Run key for
   your account.
 
 ## What is not in those folders
@@ -82,7 +82,7 @@ Remove the autostart entry as well if it's there. The session ID stays in
 the keyring until you sign out, or remove it with your keyring tool.
 
 On Linux, removing the package doesn't remove these folders or the autostart
-entry, so turn off "Start with the desktop" before you uninstall. See
+entry, so turn off "Start with your desktop" before you uninstall. See
 [Installing](https://github.com/coreydeli/path-of-upgrading#uninstalling) in the
 README.
 

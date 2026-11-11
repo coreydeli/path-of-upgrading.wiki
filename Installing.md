@@ -69,7 +69,7 @@ An AppImage mounts itself with FUSE. If it won't start because FUSE is missing, 
 ./PathOfUpgrading-*-x86_64.AppImage --appimage-extract-and-run
 ```
 
-It doesn't update itself, so download each new release by hand. "Start with the desktop"
+It doesn't update itself, so download each new release by hand. "Start with your desktop"
 starts the AppImage file itself, so if you move the file, turn that switch off and on again.
 
 ## Other Linux distros
@@ -166,8 +166,8 @@ Built from source, run this in the source folder, with `sudo` if you installed i
 xargs rm < build/install_manifest.txt
 ```
 
-For the AppImage, turn off "Start with the desktop" first, then delete the file.
+For the AppImage, turn off "Start with your desktop" first, then delete the file.
 
 On Windows, open Settings, then Apps, then Path of Upgrading, and uninstall it. If you used the zip, delete its folder.
 
-Settings and characters stay after uninstalling, and on Linux so does the autostart entry, so turn off "Start with the desktop" before you uninstall. [Your Data and Privacy](Your-Data-and-Privacy) says where they are kept.
+Settings and characters stay after uninstalling, and on Linux so does the autostart entry, so turn off "Start with your desktop" before you uninstall. [Your Data and Privacy](Your-Data-and-Privacy) says where they are kept.
