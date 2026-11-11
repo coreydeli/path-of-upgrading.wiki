@@ -48,6 +48,7 @@ The app talks to these places, and only these.
   Flatpak runs with `--unshare=network`, so it can't send anything out.
 
 The app doesn't send your settings, your characters or your history anywhere.
+The About and Help pages open a link in your browser only when you press it.
 A release doesn't contact the trade site or poe.ninja, and it doesn't read the
 keyring.
 

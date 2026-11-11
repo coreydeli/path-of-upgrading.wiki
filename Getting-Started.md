@@ -31,7 +31,7 @@ Start it from the app menu, or run this in a terminal.
 path-of-upgrading
 ```
 
-The main window opens on the Characters page. Closing the window doesn't quit the app. The tray icon keeps it running.
+The main window opens on Your Gear. Closing the window doesn't quit the app. The tray icon keeps it running.
 
 ## The setup guide
 
@@ -48,12 +48,13 @@ To see the guide again, start the program with `--setup`. If the program is alre
 
 ## 3. Add a character, or import a build
 
-You play one character at a time, and the app judges items for that character. You don't need a build to start.
+You play one character at a time, and the app judges items for that character. You don't need a build to start. Add a character or import a build on the Import Character
+page, in the Gear Settings group of the sidebar.
 
 - To start from nothing, type a name under **Add a Character** and press **Add**. The new character is the one you play.
 - To start from your build, copy its code or link from Path of Building, paste it under **Import a Build**, and press **Import**. The gear, the build and the gear score profile come with it. If you have no character yet, one is made for the build.
 - You can also choose a `.xml` file with **From a File**, or pick a build saved in Path of Building's Builds folder under **Saved in Path of Building**.
-- If you wear gear or set stat weights before adding a character, the app makes one called **My character** and plays it. Rename it on the Characters page.
+- If you wear gear or set stat weights before adding a character, the app makes one called **My character** and plays it. Rename it on the Import Character page.
 
 More on this is on [Characters and Builds](Characters-and-Builds).
 
@@ -72,6 +73,11 @@ If the app can't read the item, the popup says why. For example, "No item under 
 The popup shows the item's name, a verdict and a score, then the changes it would make. The rest is on [The Popup](The-Popup).
 
 To keep the item, press **Wear as** and pick its slot. The item then takes the place of what you had there.
+
+## Help
+
+The Help page, in the Settings group of the sidebar, opens this wiki in your browser. It
+also has a link to each page here.
 
 ## The tray icon
 

@@ -2,9 +2,12 @@
 
 You can keep several characters. Each has its own gear, build, stat weights, ignored stats, gear score profile and resistances. You play one at a time, and the app judges items for that character.
 
-The Characters page is shown first when the app opens.
+Your Gear is shown first when the app opens. You add characters and import builds on the
+Import Character page, in the Gear Settings group of the sidebar.
 
-## The Characters page
+## The Import Character page
+
+The page is called **Import Character** in the sidebar, under **Gear Settings**.
 
 Your characters are listed under **Your Characters**. Each row shows the name and the build, or "No build imported".
 
@@ -17,7 +20,7 @@ To add one, type a name under **Add a Character** and press **Add**. The new cha
 
 ## My character
 
-You don't need to add a character before you use the app. If you wear gear or set stat weights with no character yet, the app makes one called **My character** and plays it. Rename it on this page.
+You don't need to add a character before you use the app. If you wear gear or set stat weights with no character yet, the app makes one called **My character** and plays it. Rename it on the Import Character page.
 
 ## Importing a build
 
@@ -46,12 +49,14 @@ Each import chooses a gear score profile for the build, unless you picked one yo
 - Energy Shield spellcaster, when the build's Energy Shield is over twice its Life and its main skill doesn't attack.
 - Life and resistances, otherwise.
 
-The message says which profile it chose. If you change the profile on the Gear Grade page, under Gear in the sidebar, a later import leaves it alone. See [Gear Score and Stat Weights](Gear-Score-and-Stat-Weights) for what each profile wants.
+The message says which profile it chose. If you change the profile on the Gear Grade page, under Gear Settings in the sidebar, a later import leaves it alone. See [Gear Score and Stat Weights](Gear-Score-and-Stat-Weights) for what each profile wants.
 
 ## The Gear page
 
 **Your Gear** shows what the character you play wears.
 
+- The **Character** box at the top of the card picks the character you play. Under it is the
+  build, or "No build imported". The box is there once you have a character.
 - **Overall gear score** is the average of the main slots, with its grade.
 - **Recommended Upgrades** sits at the top. It lists up to three main slots to upgrade: empty slots first, then the ones with the lowest gear scores. Each shows the slot, the item worn there with its gear score, and **Look for**, with a minimum for each stat and the most the slot can roll in brackets, such as "Life 55 or more (up to 149)". Stats the worn item already meets are left out.
 - Items that came with the build say "from Path of Building".

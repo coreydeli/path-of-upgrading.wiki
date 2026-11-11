@@ -8,7 +8,7 @@ The app judges an item in one of three ways. Which one it uses depends on your c
 
 ## Build profiles
 
-A build profile says what a kind of character wants from its gear. The Gear Grade page, under Gear in the sidebar, lists these profiles:
+A build profile says what a kind of character wants from its gear. The Gear Grade page, under Gear Settings in the sidebar, lists these profiles:
 
 - **Life and resistances**: the default. It is a safe all-rounder for any build: life, resistances, Armour or Evasion and movement speed. Weapons are rated by damage per second. It also rates stun threshold, and life regeneration and flask life recovery in the slots that roll them.
 - **Energy Shield spellcaster**: spell skill levels, spell and elemental damage, cast speed and critical hits on weapons. Energy Shield and resistances on armour. It also rates Energy Shield recharge, mana regeneration and stun threshold.
@@ -87,7 +87,7 @@ The defaults are:
 - Spirit (base): 1
 - Total DPS of a weapon: 1
 
-On the Stat Weights page, under Gear in the sidebar, you can:
+On the Stat Weights page, under Gear Settings in the sidebar, you can:
 
 - **Edit a weight** in its box. A weight can be from -1000 to 1000, to three decimals. A negative weight counts against the item.
 - **Remove** a stat with its button, so it no longer counts.
@@ -110,7 +110,7 @@ After **Back to the Defaults**, or after using suggestions, a banner at the top 
 
 ## Ignored stats
 
-The Ignored Stats page, under Gear in the sidebar, lists the stats your character doesn't want counted.
+The Ignored Stats page, under Gear Settings in the sidebar, lists the stats your character doesn't want counted.
 
 - An **ignored** stat counts for nothing in the gear score and your weights. Trade searches leave it out.
 - An **excluded** stat is ignored too, and trade searches also skip every listing that has it.

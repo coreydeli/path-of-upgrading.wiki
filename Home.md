@@ -9,6 +9,7 @@ Press F2 over an item to check it. [Getting Started](Getting-Started) has the ot
 - New to the app? Install it from [Installing](Installing), then follow [Getting Started](Getting-Started).
 - Want to know what the popup is telling you? Read [The Popup](The-Popup).
 - Setting up your characters? [Characters and Builds](Characters-and-Builds) covers importing a build and the gear page.
+- Want to read a wiki page from inside the app? The Help page, in the sidebar's Settings group, opens this wiki and each of its pages.
 - Want exact verdicts for your build? Install Path of Building, as [Path of Building](Path-of-Building) explains.
 - Tuning what counts as an upgrade? See [Gear Score and Stat Weights](Gear-Score-and-Stat-Weights).
 

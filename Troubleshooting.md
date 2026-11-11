@@ -1,6 +1,7 @@
 # Troubleshooting
 
-Find the problem below, then follow the steps. If nothing here fits, report it
+Find the problem below, then follow the steps. The Help page, in the sidebar's Settings group,
+opens this wiki. If nothing here fits, report it
 with the form on the
 [issues page](https://github.com/coreydeli/path-of-upgrading/issues/new/choose).
 Don't include your session ID, your settings or your builds.

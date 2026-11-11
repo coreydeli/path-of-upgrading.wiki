@@ -82,7 +82,7 @@ by the gear score.
 
 ## Import a build
 
-Import your build on the Characters page. You can use:
+Import your build on the Import Character page, in the Gear Settings group of the sidebar. You can use:
 
 - a Path of Building code,
 - the XML of a build,
@@ -92,7 +92,7 @@ Import your build on the Characters page. You can use:
 
 The character takes the name of the build. When you import a build, the app sets
 the build profile that fits it, and says which one it chose. You can change the
-profile on the Gear Grade page, under Gear in the sidebar.
+profile on the Gear Grade page, under Gear Settings in the sidebar.
 
 ## What matters most
 

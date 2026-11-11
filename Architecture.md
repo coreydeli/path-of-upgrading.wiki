@@ -70,7 +70,7 @@ each request (30 seconds, plus 3 seconds per item).
 place it looks. Otherwise it checks the Windows AppData install, then the Flatpak
 (`community.pathofbuilding.PathOfBuilding`), then the data folder of
 rusty-path-of-building, which needs `luajit` on the path. `src/core/pobguide.cpp`
-turns the result into what the Build Analysis page shows. The Path of Building
+turns the result into what the Build Review page shows. The Path of Building
 engine only starts when a check needs it.
 
 ## Settings and characters
