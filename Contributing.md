@@ -22,11 +22,11 @@ says. Then make a branch from `beta`, which is where changes go:
 
 ```bash
 git checkout beta && git pull --ff-only
-git checkout -b app/your-change
+git checkout -b trade/your-change
 ```
 
-Name the branch for the change, with the kind of change first, as in
-`fix/changes-comment`.
+Name the branch after its area and the change, as in `trade/signed-out` or
+`pob/timeouts`.
 
 ## The code
 
@@ -37,8 +37,8 @@ The code is C++20 and QML, built with CMake and Ninja.
 - The build must finish with no warnings. CI builds with warnings as errors.
 - Each piece of logic has a test, and a window test must not touch your
   desktop. See [Testing](Testing).
-- Comments are short and say what the code does. Don't add a comment that
-  explains a choice you didn't make in the code.
+- Comments are short and plain. Explain what isn't obvious from the code, and
+  don't make up a reason for it.
 - Strings use `u"..."_s`. Keep to the conventions in
   [Architecture](Architecture).
 
@@ -89,9 +89,9 @@ label that matches:
 The release notes group the pull requests by those labels. Commit titles
 don't get the kind.
 
-The owner merges pull requests into `beta`, after the check named CI passes and
-the branch is up to date with `beta`. Merges into `main` make releases, and are
-the owner's decision alone. See
+A pull request into `beta` can merge once the check named CI passes and its
+branch is up to date with `beta`. Merges into `main` make releases, and the
+maintainer decides when they happen. See
 [Releases and Branches](Releases-and-Branches) for how the branches and the
 releases fit together.
 
@@ -104,8 +104,8 @@ Open an issue with:
 - your distro, desktop, and how you installed Path of Upgrading
 - your Path of Building install, if the problem involves one
 
-Don't put your session ID in an issue. It's the password for your trade
-account. If a log you want to attach has it, remove it first.
+Don't put your session ID in an issue. It signs you in to the trade site, so
+keep it private. If a log you want to attach has it, remove it first.
 
 See [Troubleshooting](Troubleshooting) for what to check before you report.
 

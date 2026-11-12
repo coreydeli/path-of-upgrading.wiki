@@ -102,7 +102,7 @@ Each gain or loss has a thin bar under its figure, in its color, longer for a bi
 
 ## Show More
 
-Some rows and notes sit behind **Show More**, so the popup stays short. Press **Show More** to see them. **Show Less** puts them back. Under it are:
+With **Compact** on (the default, on the Settings page), some rows and notes sit behind **Show More**, so the popup stays short. The button shows when there is something behind it. Press **Show More** to see them. **Show Less** puts them back. With Compact off, everything shows and there is no button. Under it are:
 
 - **Stats that change**: every stat that changes, with what you have now and with the item.
 - **Gear score points**: what the gear score is made of, with the points each stat adds. The points add up to the score. Each says how close it is, as "80% of an excellent roll", and rune stats say "runes count half".
@@ -124,7 +124,7 @@ When the item isn't the one you have equipped, the popup shows **Equip as** with
 
 Press the check hotkey over a waystone or a precursor tablet, and the popup rates its mods instead of judging the item for your gear. This is experimental, and it is in the betas only. A release shows a waystone as it did before.
 
-A small line in the popup says so: "Experimental: checking maps is still being tested, and is only in beta versions."
+A small line in the popup says so: "Experimental: checking waystones and tablets is still being tested, and is only in beta versions."
 
 **The verdict.** The banner reads "Good waystone", "Fine waystone" or "Bad waystone", or "Good tablet", "Fine tablet" or "Bad tablet". One line under it sums up the mods:
 

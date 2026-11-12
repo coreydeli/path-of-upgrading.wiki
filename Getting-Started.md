@@ -9,7 +9,7 @@ This page takes you from a fresh install to checking your first item. Install th
 | F2 (default) | Checks the item under the mouse, and shows the popup for it. |
 | Ctrl+Shift+D (default) | Shows or hides the trade results of your last search. Betas only. |
 | Ctrl+C in the game | Also checks gear you copy yourself, when "Also check gear you copy yourself" is on (it is on by default). |
-| Ctrl+Alt+C | The copy the app makes when "Use advanced copy" is on. It tells prefixes from suffixes, so the popup can show what is left to craft. |
+| Ctrl+Alt+C | The copy the app makes when "Use advanced copy" is on. It tells prefixes from suffixes, for crafting. |
 
 The keys are changed on the Settings page, under Settings in the sidebar. The full list is on [Hotkeys and the Overlay](Hotkeys-and-the-Overlay).
 
@@ -38,7 +38,7 @@ The main window opens on Your Gear. Closing the window doesn't quit the app. The
 The first time the window opens, a setup guide goes through the first things to set. Press **Set It Up** to go through it, or **Skip** to leave it. In a release there's no trade, so the guide has no **Trade Searches** step. It still asks for your league.
 
 - **Your League** picks the league, with switches for Hardcore and Solo self-found. In a beta, Solo self-found turns trade searches off, so the Trade Searches step is left out. A release has no trade, so there the league is all it sets.
-- **Trade Searches** turns trade searches on or off. You can paste your session ID here and press **Save**, or leave it for later. It's kept in your system keyring.
+- **Trade Searches** has the **Search the trade site** switch. You can paste your session ID here and press **Save**, or leave it for later. It's kept in your system keyring.
 - **Your Character** adds a character or imports a build, as step 3 below does. Once Path of Building is set up, the gear score comes from your build.
 - **You're All Set** shows the key that checks an item. Press **Finish** to end the guide.
 
@@ -52,7 +52,7 @@ You play one character at a time, and the app judges items for that character. Y
 page, in the Gear Settings group of the sidebar.
 
 - To start from nothing, type a name under **Add a Character** and press **Add**. The new character is the one you play.
-- To start from your build, copy its code or link from Path of Building, paste it under **Import a Build**, and press **Import**. The gear and the build come with it, and the gear score starts from the build's start profile until Path of Building has weighed it. If you have no character yet, one is made for the build.
+- To start from your build, copy its code or link from Path of Building, paste it under **Import a Build**, and press **Import**. The gear and the build come with it, and the gear score is a general start until Path of Building weighs the build. If you have no character yet, one is made for the build.
 - You can also choose a `.xml` file with **From a File**, or pick a build saved in Path of Building's Builds folder under **Saved in Path of Building**.
 - If you equip gear or set stat weights before adding a character, the app makes one called **My character** and plays it. Rename it on the Import Character page.
 
@@ -83,7 +83,7 @@ also has a link to each page here.
 
 The tray icon has three items:
 
-- **Show** brings the window back.
+- **Show Path of Upgrading** brings the window back.
 - **Pause the Hotkeys** stops the hotkeys until you turn them back on.
 - **Quit** closes the app.
 

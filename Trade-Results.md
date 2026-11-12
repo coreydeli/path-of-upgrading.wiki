@@ -68,9 +68,10 @@ is used where it can be.
 
 ## When a search fails
 
-If the trade site couldn't take a search, the popup says why, and it still offers
-"Open on the Trade Site" for that search. Choose "Try Again" in the results
-window to run the same search again.
+If a search fails, the popup says why. For a search the site couldn't take, it
+still offers "Open on the Trade Site" for that search. In the results window,
+"Try Again" replaces "Load More" when the first page of listings didn't load.
+Choose it to ask for that page again.
 
 ## What isn't in the window
 

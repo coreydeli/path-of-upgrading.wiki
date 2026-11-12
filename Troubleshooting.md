@@ -15,7 +15,7 @@ Check these in order. The table lists each key and where it works.
 | F2 | Over an item in the game, while the game runs | Check the hotkeys aren't paused, and that no other program has the key |
 | Ctrl+Shift+D | Over the game | Betas only. Check the hotkeys aren't paused. It shows the results, so run a search first |
 | Ctrl+C | In the game, when "Also check gear you copy yourself" is on | Turn that setting on, on the Settings page, under Settings in the sidebar |
-| Ctrl+Alt+C | Sent by the app when "Use advanced copy" is on | Turn that setting on only if F2 copies nothing |
+| Ctrl+Alt+C | Sent by the app when "Use advanced copy" is on | Turn "Use advanced copy" off on the Settings page, and F2 copies with Ctrl+C |
 
 Then check the rest.
 
@@ -82,28 +82,28 @@ nothing to show it.
 ## Path of Building
 
 The "Where It Is" card on the Build Review page says what is wrong and what
-to do. Press Look Again after you have fixed it.
+to do. Press Update after you have fixed it.
 
 - "Path of Building wasn't found." Follow the steps on the page. On Linux,
   install Path of Building from Flathub, with Open in Discover, Open Flathub in
   the Browser, or Copy the Install Command. Open it once for Path of Exile 2,
-  then press Look Again. On Windows, press Open the Download Page, run the
-  installer, then press Look Again. See [Path of Building](Path-of-Building).
+  then press Update. On Windows, press Open the Download Page, run the
+  installer, then press Update. See [Path of Building](Path-of-Building).
 - "Path of Building is installed, but not set up for Path of Exile 2 yet." Open
-  "Path of Building PoE 2" from your application menu, wait until its window
-  shows, then press Look Again.
+  "Path of Building Community (PoE2)" from your application menu, wait until
+  its window shows, then press Update.
 - "Path of Building was found, but LuaJIT is missing." On Linux, install the
   luajit package with your package manager, then restart Path of Upgrading. On
   Windows, install Path of Upgrading again to put LuaJIT back.
 - "Path of Building was found, but it wouldn't start." The card gives the
-  reason. Press Look Again. If it keeps failing, open Path of Building yourself
+  reason. Press Update. If it keeps failing, open Path of Building yourself
   to see whether it works.
 - "There's no Path of Building in the folder you chose." or "The folder you
   chose has Path of Building for Path of Exile 1." Pick the right folder, or
   press Use the Usual Places to clear it.
 - "The Path of Building in the folder you chose needs LuaJIT." Install the
   luajit package and restart Path of Upgrading, or press Use the Usual Places.
-- "Path of Building is there now." Press Look Again.
+- "Path of Building is there now." Press Update.
 
 These come up while Path of Building is running, and the popup falls back to
 the gear score or your stat weights when they do:
@@ -123,8 +123,9 @@ the gear score or your stat weights when they do:
   the Trade page. Only betas have trade searches, so a release has none.
 - "There's no trading in solo self-found, so trade searches are off." Trade
   doesn't work in solo self-found, so use a league that allows trading.
-- "The trade site says the search has too many filters." The app tries a smaller
-  search. If it still fails, search on the trade site instead.
+- "The trade site says this search has too many filters even at its smallest."
+  The app tries smaller searches first, so this shows only when even the
+  smallest is too big.
 - "Waiting N seconds for the trade site." The trade site asked the app to slow
   down. Wait for it to finish. See [Trade Search](Trade-Search).
 - "poe.ninja didn't answer in time." or "Couldn't reach poe.ninja", then "Last
@@ -158,7 +159,7 @@ The app doesn't look for updates on its own while "Check for updates when the ap
 - "Couldn't copy the update next to" followed by the AppImage's name, then "Is the folder writable?" The AppImage's folder can't be written to. Move the AppImage to a folder you own, then start it again.
 - "Couldn't replace" followed by the AppImage's name and the reason. The old AppImage is still there and still works.
 - "PackageKit isn't available here: " followed by the reason. PackageKit, the desktop's software service, isn't running. The dialog shows the install command to run in a terminal.
-- "PackageKit couldn't install it.", "The install was cancelled.", or "PackageKit said: " followed by the reason. The install didn't finish. The dialog shows the install command, so you can run it yourself.
+- "PackageKit wouldn't install it: " followed by the reason, "PackageKit couldn't install it.", "The install was cancelled.", or "PackageKit said: " followed by the reason. The install didn't finish. The dialog shows the install command, so you can run it yourself.
 - "Couldn't start the setup program." Windows couldn't run the new setup. Run the downloaded setup exe yourself. The app keeps the download in its cache folder.
 
 ## On Windows

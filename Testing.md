@@ -68,7 +68,8 @@ Tests use fakes rather than the real thing. They're in `tests/`:
 - `fakepob.cpp` and `fakepob.h`, a stand-in for Path of Building. It answers
   `eval`, `weigh` and `summary`, and tests read what it was asked with
   `asked()`, `weighed()`, `runs()` and `stops()`. Its flags are
-  `--hang-on-load`, `--hang-on-equip` and `--slow-load`, for timeout tests.
+  `--hang-on-eval`, `--hang-on-load`, `--hang-on-equip` and `--slow-load`, for
+  timeout tests.
 
 The fixtures, `itemtexts.h`, `tradefixtures.h`, `pobfixtures.h` and
 `resultsite.h`, hold made-up items and trade data for the tests.
@@ -85,10 +86,11 @@ normal strings in test files.
 
 ## The X tests
 
-`tst_xconnection`, `tst_xgameinput`, `tst_xkeysender`, `tst_xmonitors`,
-`tst_xselectionwatcher` and `tst_xwindows` read the X server in `DISPLAY`.
-They skip when there's none. `tst_xmonitors` and `tst_xwindows` also fail
-while the screens are off, as `xrandr --listmonitors` shows zero monitors.
+`tst_xconnection`, `tst_xgameinput`, `tst_xgamewatcher`, `tst_xkeysender`,
+`tst_xmonitors`, `tst_xselectionwatcher` and `tst_xwindows` read the X server in
+`DISPLAY`. They skip when there's none, and they're built on Linux only.
+`tst_xmonitors` and `tst_xwindows` also fail while the screens are off, as
+`xrandr --listmonitors` shows zero monitors.
 That's not a regression.
 
 To run the whole suite the way CI does, with an X server of its own, use
@@ -127,9 +129,10 @@ A smoke test that needs Path of Building runs on the session bus instead, with
 CI builds and tests on Windows in MSYS2, and runs CTest with
 `QT_QPA_PLATFORM=offscreen`. A few things differ there:
 
-- `tst_autostart` skips, since the Run key isn't tested.
-- The window tests set `QT_QUICK_CONTROLS_STYLE=Fusion`, as Windows' own style
-  can't draw offscreen.
+- `tst_autostart`, `tst_notifyrc`, `tst_packagekitinstaller` and the X tests
+  aren't built, so the Run key isn't tested.
+- The window tests use the app's own style, from the build folder
+  (`tests/stylefortests.h`), as Windows' own style can't draw offscreen.
 - The fake Path of Building reads and writes unbuffered and in binary, as a
   buffered read waits for a whole buffer on Windows.
 - `tst_localinstance` hands over from another thread, as Qt's Windows pipes

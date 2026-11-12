@@ -12,10 +12,11 @@ Debian 13 has.
 
 - A C++20 compiler, CMake 3.21 and Ninja
 - Qt 6.8 or newer, with Core, Gui, Network, Widgets, Qml, Quick, Quick
-  Controls 2, DBus, Test and QuickTest
-- KDE Frameworks 6.13 or newer: Kirigami, Declarative, I18n, GlobalAccel,
-  Notifications, StatusNotifierItem, WindowSystem and DBusAddons, and Config
-  for the tests
+  Controls 2 and DBus. Test and QuickTest are for the tests.
+- KDE Frameworks 6.13 or newer: Kirigami, Declarative, ColorScheme, I18n,
+  GlobalAccel, Notifications, StatusNotifierItem, WindowSystem, DBusAddons and
+  Config. Config is for the style plugin and the tests. Windows also needs
+  IconThemes.
 - Kirigami Addons 1.7 or newer
 - LayerShellQt 6
 - Qt6Keychain
@@ -74,8 +75,7 @@ cmake -B build -G Ninja -DCMAKE_BUILD_TYPE=Release
 cmake --build build
 ```
 
-Pass `-DBUILD_TESTING=OFF` to leave out the tests. The Windows release does
-that.
+Pass `-DBUILD_TESTING=OFF` to leave out the tests.
 
 ## A beta build
 
@@ -117,8 +117,9 @@ Install it for you alone, with its entry in the application menu:
 cmake --install build --prefix ~/.local
 ```
 
-That installs the program, the desktop file, the icon, the AppStream metainfo
-and the notifications file. To install for everyone, use `sudo cmake --install
+That installs the program, the Kirigami style plugin, the desktop file, the
+icon, the AppStream metainfo, the notifications file, the color scheme and the
+font licenses. To install for everyone, use `sudo cmake --install
 build`, which puts it in `/usr/local`.
 
 To remove an install made this way, run this in the source folder, with `sudo`
@@ -130,9 +131,10 @@ xargs rm < build/install_manifest.txt
 
 ## The Arch Linux package
 
-The package is in `packaging/arch`. Its PKGBUILD reads the source from a
-tarball named for the version, so make that first from the repository, then
-run `makepkg` in the folder. `makepkg` won't run as root, and `-s` installs
+The package is in `packaging/arch`. Its PKGBUILD downloads the release's source
+tarball from GitHub, unless a file with that name is already in the folder. To
+build from your own copy, make the tarball from the repository first, then run
+`makepkg` in the folder. `makepkg` won't run as root, and `-s` installs
 what the package needs with pacman:
 
 ```bash
@@ -159,11 +161,11 @@ cd build
 cpack
 ```
 
-`cpack` makes `path-of-upgrading_<version>-1_amd64.deb`. Install it with apt,
-which installs what it depends on:
+`cpack` makes a `path-of-upgrading_*.deb` file in the build folder. Install it
+with apt, which installs what it depends on:
 
 ```bash
-sudo apt install ./path-of-upgrading_*_amd64.deb
+sudo apt install ./path-of-upgrading_*.deb
 ```
 
 The package lists the QML modules the app loads at run time, which the libraries

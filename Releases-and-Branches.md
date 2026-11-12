@@ -17,10 +17,8 @@ into `beta`.
 
 ## Naming branches
 
-Name a short branch for the change, with a prefix that says what kind it is:
-`app/`, `core/`, `fix/`, `pob/`, `trade/`, `review/`, `ci/`, `docs/` or
-`windows/`, as the existing branches do. Examples from the history are
-`pob/timeouts` and `fix/changes-comment`.
+Name a short branch after its area and the change, such as `trade/signed-out`
+or `pob/timeouts`, as the repository's CONTRIBUTING.md says.
 
 Delete a branch once it's merged and has nothing `main` lacks. Delete it on
 your computer and on origin:
@@ -80,9 +78,9 @@ it.
   `beta=false`, and it warns when the tag already exists.
 - `release-notes.sh` writes the notes. GitHub's own list of pull requests
   comes first, since the previous tag, then a list of every commit under
-  "Every commit". The previous tag is the last beta when the release is a beta,
-  and the last main release otherwise. `.github/release.yml` sorts GitHub's
-  list into Features, Fixes, Documentation, CI, Maintenance and Other
+  "Every commit". A beta's notes start from the nearest tag before it, and a
+  release's from the nearest release that isn't a beta. `.github/release.yml`
+  sorts GitHub's list into Features, Fixes, Documentation, CI, Maintenance and Other
   changes, by each pull request's label.
 - `check-version.sh` checks the four version numbers.
 

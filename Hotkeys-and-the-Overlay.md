@@ -15,8 +15,8 @@ This page lists the keys, how to change them, and how the popup behaves.
 | Enter | Dialogs and text fields | Confirms what you typed, such as a new character's name |
 | Up, Down, Enter | The stat picker | Up and Down move through the stats, Enter picks the one selected |
 
-The hotkeys are the first two rows. The other rows are there because the app
-also reads what you copy with Ctrl+C, and because some windows take Enter.
+The first two rows are the hotkeys. The others are the copy keys, and the keys
+the app's windows use.
 
 ## Check an item (F2)
 

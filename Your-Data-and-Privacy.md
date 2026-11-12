@@ -74,8 +74,9 @@ for what to include instead.
 ## Session ID
 
 In a beta, paste your session ID on the Trade page to sign in. The app saves it to the
-keyring, and it doesn't show it again. To sign out, use the Trade page's
-"Signed In" card, which removes it from the keyring.
+keyring, and it doesn't show it again. To sign out,
+press Forget in the Trade page's "Signed In" card, which removes it from the
+keyring.
 
 It's a cookie in your browser, from signing in to the Path of Exile website,
 and "Where Do I Find It?" on the Trade page has the steps.

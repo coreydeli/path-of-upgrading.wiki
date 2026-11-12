@@ -33,8 +33,8 @@ the app at the folder for those (see below).
 
 ## Let the app find it
 
-The app looks for Path of Building when it starts, and again when you press Look
-Again. The Build Review page has a card called "Where It Is" that says what
+The app looks for Path of Building when it starts, and again when you press
+Update. The Build Review page has a card called "Where It Is" that says what
 it found, or what to do.
 
 When it finds Path of Building, the card says which one it is: the Flatpak from
@@ -46,15 +46,15 @@ When it doesn't find Path of Building, or finds it but can't use it, the card
 says what is wrong, with numbered steps to fix it. The most common cases:
 
 - Not installed: "Path of Building wasn't found." Install it, open it once for
-  Path of Exile 2, then press Look Again.
+  Path of Exile 2, then press Update.
 - Installed, but not set up for Path of Exile 2 yet: open it once for that game,
-  then press Look Again.
+  then press Update.
 - LuaJIT missing: install the luajit package on Linux, or install Path of
   Upgrading again on Windows.
-- It wouldn't start: the card gives the reason. Press Look Again. If it keeps
+- It wouldn't start: the card gives the reason. Press Update. If it keeps
   failing, open Path of Building yourself to see whether it works.
 
-Look Again looks again in the usual places, or in the folder you chose.
+Update looks again in the usual places, or in the folder you chose.
 "Show Where It Looks" lists every place the app checked, and whether Path of
 Building was there.
 
@@ -73,7 +73,7 @@ under the field says why.
 ## Turn it on
 
 The first switch on the page is "Judge items with Path of Building". It is on
-once you have imported a build, and it does nothing without one. Turn it off to
+by default, and it does nothing until you have imported a build. Turn it off to
 have items judged by the gear score or your stat weights instead. Turning it on
 also has Path of Building weigh your build for the gear score.
 
@@ -108,7 +108,7 @@ Path of Building judges items, so they are greyed out until it is on.
   it score much higher.
 - Count chaos resistance too. Only when "Cap my resistances first" is on.
 - Never lose damage. An item that costs a good part of your damage is never an
-  upgrade.
+  upgrade. It is on by default.
 - Never lose defences. An item that costs a good part of your Effective HP, Life
   or Energy Shield is never an upgrade. It is on by default.
 - Never run short of Spirit. For minions and auras.

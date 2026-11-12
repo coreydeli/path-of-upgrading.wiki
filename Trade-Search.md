@@ -67,8 +67,8 @@ Exile website. "Where Do I Find It?" on the Trade page's "Signed In" card shows
 the steps for Firefox and Chrome, and "Open the Sign In Page" opens the website's
 sign in page in your browser.
 
-The app never writes the session ID to a file. To sign out, use the Trade page's
-"Signed In" card. Signed in, the searches can use your whole build, through
+The app never writes the session ID to a file. To sign out, press Forget on the
+Trade page's "Signed In" card. Signed in, the searches can use your whole build, through
 Path of Building, as described below.
 
 Never post your session ID in an issue or a chat.
@@ -116,6 +116,15 @@ trade site.
 
 Other errors, such as a search the site couldn't take, end with a message in the
 popup that says why, and you can search again from it.
+
+## Sellers
+
+The **Sellers** box on the Trade page picks which listings a search asks for:
+
+- "Instant buyout, or in person while online" (the default)
+- "Instant buyout only"
+- "In person, while online"
+- "Any, even offline"
 
 ## Budget
 

@@ -1,9 +1,9 @@
 # Architecture
 
 Path of Upgrading is a Qt 6 application in C++20, with the window in QML and
-Kirigami. The code is in the `pou` namespace and split into four layers. Each
-layer only uses the ones below it, and the layers are built as separate
-static libraries.
+Kirigami. The code is in the `pou` namespace and split into layers. Each layer
+only uses the ones below it, and the layers are built as separate static
+libraries, apart from the style plugin.
 
 ## The layers
 
@@ -21,6 +21,9 @@ static libraries.
   and the plugin `pou_appplugin`). It has the item reader, the judge, the
   report, the popup, and the App object that ties it all together. Its QML is
   in `src/app/qml`.
+- `src/style` is the app's own Qt Quick Controls style, the `PouStyle` QML
+  module, and the Kirigami platform plugin that gives Kirigami the app's colors.
+  It's the same on every desktop.
 
 Keep OS code in `src/platform`. When a feature needs a Windows version, add it
 behind the platform layer, not in `src/app`.
@@ -34,6 +37,8 @@ behind the platform layer, not in `src/app`.
 | `pou_platform` | `src/platform` | Overlays, shortcuts, keyring, tray, game input |
 | `pou_app` | `src/app` | Classes the QML uses, and the App object |
 | `pou_appplugin` | `src/app` | The QML module, registered for the app and tests |
+| `pou_style` | `src/style` | The app's Qt Quick Controls style, the `PouStyle` QML module |
+| `pou_stylekirigami` | `src/style` | The Kirigami platform plugin, built beside the program |
 
 Each test links only the libraries it needs. See `pou_add_test` and friends in
 `tests/CMakeLists.txt`.
@@ -63,14 +68,16 @@ go to `TradeResults`, which the results window shows.
 Path of Building runs headless through `pobbridge.lua`, which the engine starts
 with LuaJIT. The two talk over stdin and stdout, as JSON lines. The bridge
 takes commands such as `load`, `equip`, `eval`, and `weigh`, and answers each
-one. The engine has timeouts for start (90 seconds), load (120 seconds), and
+one, on a line that starts with `@@`. The engine has timeouts for start (90
+seconds), load (120 seconds), and
 each request (30 seconds, plus 3 seconds per item).
 
 `src/core/pobinstall.cpp` finds Path of Building. A folder you set is the only
-place it looks. Otherwise it checks the Windows AppData install, then the Flatpak
-(`community.pathofbuilding.PathOfBuilding`), then the data folder of
-rusty-path-of-building, which needs `luajit` on the path. `src/core/pobguide.cpp`
-turns the result into what the Build Review page shows. The Path of Building
+place it looks. Otherwise, on Windows, it checks the AppData install, then it
+checks the Flatpak (`community.pathofbuilding.PathOfBuilding`), then the folder
+rusty-path-of-building keeps for Path of Exile 2, which needs LuaJIT too.
+`src/core/pobguide.cpp` has the text of the Path of Building card on the Build
+Review page for each result. The Path of Building
 engine only starts when a check needs it.
 
 ## Settings and characters
@@ -104,15 +111,16 @@ window, unless the new start says `--background`. A start with `--setup` brings
 the setup guide up in the window, and with `--background` as well the guide waits
 until the window opens.
 
-The tray is a KStatusNotifierItem on Linux and a Windows tray icon on
-Windows. Notifications use KNotification on Linux, with the events in
-`data/path-of-upgrading.notifyrc`. Windows has no KNotification backend, so
-it shows tray messages instead.
+The tray is a KStatusNotifierItem on both systems (`src/platform/kde/kdetray.cpp`,
+which has a Windows branch). Notifications use KNotification on Linux, with the
+events in `data/path-of-upgrading.notifyrc`. Windows has no KNotification
+backend, so it shows tray messages instead (`src/platform/traynotifier.cpp`).
 
 ## Qt rules the code follows
 
-- Strings use `u"..."_s`, and the build turns off implicit conversion to and
-  from `QString`, `QByteArray` and `QUrl`, so every conversion is written out.
+- Strings use `u"..."_s`. The build turns off implicit conversions from plain C
+  strings and byte arrays to `QString`, from `QString` to plain C strings, and
+  from a string to `QUrl`, so every conversion is written out.
 - The keywords `signals`, `slots` and `emit` are off. Write `Q_SIGNALS`,
   `Q_SLOTS` and `Q_EMIT`.
 - QML value types are `Q_GADGET` with `QML_VALUE_TYPE`, and the enums QML
@@ -121,6 +129,5 @@ it shows tray messages instead.
 
 ## Where to look
 
-To find something, use the code graph index in the repository (CodeGraph), as
-the rest of the project does. The files are listed by layer above, and the
-headers say what each class is for.
+The files are listed by layer above, and the headers say what each class is
+for.
