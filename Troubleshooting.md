@@ -155,11 +155,26 @@ The app doesn't look for updates on its own while "Check for updates when the ap
 - "GitHub says it has been asked too often. Try again in a while." GitHub limits how often a computer can ask. Wait a while, then press Check Now.
 - "GitHub's answer couldn't be read (HTTP " followed by a number and ")." The number is the HTTP status GitHub sent. Press Check Now again, and report it if it keeps happening.
 - "GitHub didn't send the checksums (HTTP " or "GitHub didn't send the file (HTTP " followed by a number and ")." The download didn't get what it asked for. Press Update Now again.
+- "Couldn't download the update: " followed by the reason, or "Couldn't reach
+  GitHub: " followed by the reason. The download got no data for 30 seconds, so
+  the app gave up. The reason is the network's own message. Press Update Now
+  again.
 - "The download didn't match its checksum, so it was thrown away." The file was damaged on the way, or the release's file doesn't match its checksums. Press Update Now again. If it happens every time, report it.
+- "The release's checksums don't list " followed by the file's name, then ", so
+  the download can't be checked." Some older betas, such as v0.7.0-beta.4, list the
+  Debian and Fedora files with a `~` in their names, where GitHub has a dot. The
+  app can't match them, so it doesn't install them. Wait for the next beta.
 - "Couldn't copy the update next to" followed by the AppImage's name, then "Is the folder writable?" The AppImage's folder can't be written to. Move the AppImage to a folder you own, then start it again.
 - "Couldn't replace" followed by the AppImage's name and the reason. The old AppImage is still there and still works.
 - "PackageKit isn't available here: " followed by the reason. PackageKit, the desktop's software service, isn't running. The dialog shows the install command to run in a terminal.
 - "PackageKit wouldn't install it: " followed by the reason, "PackageKit couldn't install it.", "The install was cancelled.", or "PackageKit said: " followed by the reason. The install didn't finish. The dialog shows the install command, so you can run it yourself.
+- "PackageKit stopped before the install was done." PackageKit stopped, or
+  dropped the install, before it finished. The dialog shows the install command,
+  so you can run it yourself.
+- "Version N is installed, but the app couldn't restart by itself. Quit it from
+  the tray icon, then start it again." N is the new version. It's installed, and
+  the app stays open so you can do that. For an AppImage, starting it again
+  starts the new file.
 - "Couldn't start the setup program." Windows couldn't run the new setup. Run the downloaded setup exe yourself. The app keeps the download in its cache folder.
 
 ## On Windows
@@ -174,6 +189,13 @@ The app doesn't look for updates on its own while "Check for updates when the ap
   switch on the Settings page. It is a value
   named Path of Upgrading in the Run key for your account. Removing that value
   by hand also keeps the app from starting.
+
+## The item history can't be read
+
+If `history.json` in your data folder can't be read, the app starts an empty
+history rather than stopping. It keeps the old file as `history.json.unreadable`
+in the same folder, so nothing is lost. A newer unreadable file replaces an
+older one. On Windows the folder is `AppData\Roaming\path-of-upgrading`.
 
 ## The app starts twice
 

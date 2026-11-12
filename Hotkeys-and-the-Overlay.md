@@ -79,7 +79,8 @@ programs get them, so you can type them as usual.
 On KDE, the keys are taken off the desktop while the game is closed. They aren't in
 System Settings' shortcut list then, so change them in the app, on the Settings page. Where
 the app can't see the game's windows, such as Wayland without Xwayland, the keys
-stay on all the time.
+stay on all the time. If Xwayland restarts, they stay on until the app
+connects to it again, which it tries every 5 seconds.
 
 ## Pausing the hotkeys
 

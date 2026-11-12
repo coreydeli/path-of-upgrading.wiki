@@ -9,7 +9,9 @@ On Linux:
 
 - `~/.config/path-of-upgradingrc` has the settings.
 - `~/.local/share/path-of-upgrading` has your characters, in a `characters`
-  folder, and your history of checked items, in `history.json`.
+  folder, and your history of checked items, in `history.json`. If
+  `history.json` can't be read, it's kept beside it as `history.json.unreadable`,
+  and a new history is started. See [Troubleshooting](Troubleshooting).
 - `~/.cache/path-of-upgrading` has what the app learned from the trade site and
   poe.ninja, such as the trade data and the currency prices. Updates it downloads go in the
   `updates` folder there, and are kept until the next download.
@@ -19,7 +21,8 @@ On Linux:
 On Windows:
 
 - `AppData\Local\path-of-upgradingrc` has the settings.
-- `AppData\Roaming\path-of-upgrading` has your characters and history.
+- `AppData\Roaming\path-of-upgrading` has your characters and history. A
+  history that can't be read is kept there as `history.json.unreadable`.
 - `AppData\Local\path-of-upgrading\cache` has what the app learned from the
   trade site and poe.ninja. Updates it downloads go in `updates` in that folder.
 - "Start with your desktop" adds a Path of Upgrading entry to the Run key for

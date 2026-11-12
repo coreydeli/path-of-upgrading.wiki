@@ -155,7 +155,11 @@ What Update Now does depends on how you installed the app:
 - Arch Linux: downloads the package and shows the `sudo pacman -U` command for it. Run that command yourself.
 - Built from source: opens the release page on GitHub.
 
-If PackageKit isn't there, fails, or you cancel its prompt, the dialog shows the command to run in a terminal, with Copy the Command and Open the Folder.
+If the new version is in place but the app can't start it by itself, the app
+stays open, and the dialog says so. Quit the app from its tray icon, then start
+it again.
+
+If PackageKit isn't there, fails, stops partway, or you cancel its prompt, the dialog shows the command to run in a terminal, with Copy the Command and Open the Folder.
 
 Every download is checked against the release's `SHA256SUMS` before it's used. A file that doesn't match is deleted. The download is kept in the cache folder, as [Your Data and Privacy](Your-Data-and-Privacy) says.
 

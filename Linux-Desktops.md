@@ -27,7 +27,8 @@ in System Settings, under Keyboard, then Shortcuts, as well as in the app.
 
 They're only taken while the game runs. While it's closed, they aren't in that list, so
 change them in the app. Where the app can't see the game's windows, they stay on all
-the time.
+the time. If Xwayland restarts, they stay on until the app connects to it again,
+which it tries every 5 seconds.
 
 If the desktop's shortcuts service isn't running, the app says "KDE's global
 shortcuts service isn't running, so the hotkeys won't work. It comes with

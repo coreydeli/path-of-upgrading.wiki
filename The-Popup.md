@@ -146,7 +146,7 @@ The danger comes from the number on the mod. "Monsters deal 10% of Damage as Ext
 **Your character.** When the character you play has resistances or an imported build, the mods are checked against it. The resistances are the ones on the gear page, with what you have equipped now. Life and energy shield come from the imported build. A mod your build makes worse goes up one level: Mild becomes Risky, and Risky becomes Can end the run. Its line says why:
 
 - Extra fire, cold or lightning damage, when that resistance is under the cap: "Your fire resistance is 70%, under the cap." On a waystone with an area level that takes resistance off, it goes on: "The area level takes 60% off it there, leaving 10%."
-- Monster hits that ignore part of your elemental resistances, when any of the three is under the cap: "Your fire, cold resistance is under the cap."
+- Monster hits that ignore part of your elemental resistances, when any of the three is under the cap: "Your fire and cold resistances are under the cap." With one under the cap, it names only that one, as "Your cold resistance is under the cap.", and with all three, "Your fire, cold and lightning resistances are under the cap."
 - Extra chaos damage, when chaos resistance is under the cap: "Your chaos resistance is 20%, under the cap."
 - Monster damage, speed, critical hits and projectiles, when an imported build has life and energy shield under 3,000: "Your life and energy shield come to 2,500, which is low for this."
 
