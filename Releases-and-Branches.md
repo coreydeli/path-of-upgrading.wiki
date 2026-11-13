@@ -58,7 +58,7 @@ once, as `.github/scripts/release-tag.sh` only tags a version that doesn't
 exist yet. The release shows as the latest, not as a pre-release.
 
 The release is built without `POU_BETA`, so it has no trade at all: no trade
-searches, no Trade page and no results window. The league stays, on the Settings page.
+searches, no Trade page and no results window. The league stays, on the General page.
 
 After a main release, raise the version before the next beta. The version
 lives in four places, and they must agree:

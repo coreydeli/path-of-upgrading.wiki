@@ -12,7 +12,7 @@ https://www.pathofexile.com/trade2
 Trade searches are only in the betas. A release has no trade at all: no Trade
 page, no search buttons on the popup, no Find an Upgrade or Show Results on the
 gear page, no results window and no results hotkey. A release doesn't contact
-the trade site or poe.ninja, and it doesn't read the keyring. The league is still set, on the Settings page under
+the trade site or poe.ninja, and it doesn't read the keyring. The league is still set, on the General page under
 League, with the Hardcore and Solo self-found switches. The rest of this
 page is about a beta.
 
@@ -34,7 +34,7 @@ Trade is off in these cases:
 ## Choose the league
 
 Set the league you play in on the Trade page. In a release, which has no Trade page, it's
-on the Settings page, under League. Hardcore leagues are in the list,
+on the General page, under League. Hardcore leagues are in the list,
 and so is Standard, which is last.
 
 The currency prices the app uses come from poe.ninja, for the league you

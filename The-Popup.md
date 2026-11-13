@@ -4,12 +4,12 @@ The popup appears next to the item when you press the check hotkey over it. This
 
 ## Hiding and moving
 
-The popup hides by itself after 60 seconds by default, as long as the mouse isn't over it. Move the mouse onto it to keep it open. Once the mouse leaves it, it hides a few seconds later. The time is set on the Settings page, under Settings in the sidebar, as "Popup
+The popup hides by itself after 60 seconds by default, as long as the mouse isn't over it. Move the mouse onto it to keep it open. Once the mouse leaves it, it hides a few seconds later. The time is set on the General page, in the Settings group of the sidebar, as "Popup
 Timeout", from 2 to 120.
 
 Press the check hotkey again while the popup is in the way of the item, and the popup closes first. The app then checks the item under the mouse again.
 
-By default the popup goes next to the mouse, on its left, with its top level with the pointer. When there is no room on the left, it goes on the right. "Where it shows" on the Settings page can put it on the left of the screen, the right of the screen or at the top of the screen instead. See [Hotkeys and the Overlay](Hotkeys-and-the-Overlay).
+By default the popup goes next to the mouse, on its left, with its top level with the pointer. When there is no room on the left, it goes on the right. "Where it shows" on the General page can put it on the left of the screen, the right of the screen or at the top of the screen instead. See [Hotkeys and the Overlay](Hotkeys-and-the-Overlay).
 
 The popup fades in and rises a little when it opens. It doesn't do that with Plain decorations, or when the desktop has animations off. Decorations is set on the [Appearance](Appearance) page.
 
@@ -40,7 +40,7 @@ The verdict is the main word, in a banner under the title. The gear score sits i
 | Equipped | It is the item you have equipped |
 | Unique | A unique judged without Path of Building. Uniques have fixed mods, so they don't get a gear score. |
 
-Green is better and red is worse. "Colorblind-friendly colors" on the Settings page makes them blue and orange.
+Green is better and red is worse. "Colorblind-friendly colors" on the General page makes them blue and orange.
 
 Under the score, a line says what it replaces, such as "vs Grim Crown", or "in your Helmet slot" for the item you have equipped.
 
@@ -102,7 +102,7 @@ Each gain or loss has a thin bar under its figure, in its color, longer for a bi
 
 ## Show More
 
-With **Compact** on (the default, on the Settings page), some rows and notes sit behind **Show More**, so the popup stays short. The button shows when there is something behind it. Press **Show More** to see them. **Show Less** puts them back. With Compact off, everything shows and there is no button. Under it are:
+With **Compact** on (the default, on the General page), some rows and notes sit behind **Show More**, so the popup stays short. The button shows when there is something behind it. Press **Show More** to see them. **Show Less** puts them back. With Compact off, everything shows and there is no button. Under it are:
 
 - **Stats that change**: every stat that changes, with what you have now and with the item.
 - **Gear score points**: what the gear score is made of, with the points each stat adds. The points add up to the score. Each says how close it is, as "80% of an excellent roll", and rune stats say "runes count half".

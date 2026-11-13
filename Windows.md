@@ -44,7 +44,7 @@ set Path of Exile 2 to windowed fullscreen.
 
 ## Hotkeys
 
-On Windows, the hotkeys are set in the app only. Change them on the Settings page, under Settings in the sidebar. They only work while the
+On Windows, the hotkeys are set in the app only. Change them on the General page, in the Settings group of the sidebar. They only work while the
 game is running, and the rest of the time other programs get them. The same rules apply
 as on Linux: one key or one combination, no
 sequences, and "That key is already taken." when a key is in use. The results key,

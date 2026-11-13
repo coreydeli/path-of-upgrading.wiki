@@ -69,7 +69,7 @@ An AppImage mounts itself with FUSE. If it won't start because FUSE is missing, 
 ./PathOfUpgrading-*-x86_64.AppImage --appimage-extract-and-run
 ```
 
-It updates itself. When a newer release is out, Update Now downloads it, checks it, puts it in place of the file you started and restarts the app. The folder the AppImage is in must be writable, as the new file is written next to it. "Start with your desktop" starts the AppImage file itself, so if you move the file, turn that switch off and on again.
+It updates itself. When a newer release is out, Update Now downloads it, checks it, puts it in place of the file you started and restarts the app. The new copy waits up to a minute for the old one to quit, then starts anyway. The folder the AppImage is in must be writable, as the new file is written next to it. "Start with your desktop" starts the AppImage file itself, so if you move the file, turn that switch off and on again.
 
 ## Other Linux distros
 
@@ -141,7 +141,7 @@ Nothing is installed unless you press Update Now. The dialog waits until the set
 
 With the window hidden, a notification says a new version is out instead. On KDE, its Update button opens the window, where the dialog is. Windows tray messages have no button, so open the window from the tray icon's menu.
 
-The Updates card on the Settings page has these:
+The Updates card on the General page has these:
 
 - "Check for updates when the app starts", on by default. Turn it off and the app doesn't ask GitHub on its own, daily check included. Check Now still asks.
 - "Include beta builds", on in a beta and off in a release.

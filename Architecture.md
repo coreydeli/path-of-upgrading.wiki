@@ -9,10 +9,13 @@ libraries, apart from the style plugin.
 
 - `src/core` is pure logic with no I/O. It has item parsing, stats, scoring,
   gear score, resistances, trade query building, budgets, leagues, the Path of
-  Building build import and verdicts, settings, and character storage.
-- `src/services` does the network and the processes. That's the trade client
-  and searcher, the trade data and currency prices from poe.ninja, and the Path
-  of Building engine (`pobengine`), which runs Path of Building headless.
+  Building build import and verdicts, the settings keys and their defaults, and
+  the character data.
+- `src/services` does the network, the processes and the files. That's the trade
+  client and searcher, the trade data and currency prices from poe.ninja, the Path
+  of Building engine (`pobengine`), which runs Path of Building headless, the
+  search for Path of Building (`pobfinder`), and reading and saving the settings
+  file, the characters and the kept trade and rates data.
 - `src/platform` is everything that depends on the operating system. That's
   the overlay windows, the global shortcuts, the secret store (the keyring),
   the tray, the notifier, autostart, opening links and copying text (`Opener`),
@@ -33,7 +36,7 @@ behind the platform layer, not in `src/app`.
 | Library | Folder | What it holds |
 | --- | --- | --- |
 | `pou_core` | `src/core` | Pure logic, no I/O |
-| `pou_services` | `src/services` | Network and processes |
+| `pou_services` | `src/services` | Network, processes and files |
 | `pou_platform` | `src/platform` | Overlays, shortcuts, keyring, tray, game input |
 | `pou_app` | `src/app` | Classes the QML uses, and the App object |
 | `pou_appplugin` | `src/app` | The QML module, registered for the app and tests |
@@ -72,7 +75,7 @@ one, on a line that starts with `@@`. The engine has timeouts for start (90
 seconds), load (120 seconds), and
 each request (30 seconds, plus 3 seconds per item).
 
-`src/core/pobinstall.cpp` finds Path of Building. A folder you set is the only
+`src/services/pobfinder.cpp` looks for Path of Building. A folder you set is the only
 place it looks. Otherwise, on Windows, it checks the AppData install, then it
 checks the Flatpak (`community.pathofbuilding.PathOfBuilding`), then the folder
 rusty-path-of-building keeps for Path of Exile 2, which needs LuaJIT too.

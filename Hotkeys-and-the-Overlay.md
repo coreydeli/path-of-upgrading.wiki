@@ -43,19 +43,29 @@ hotkeys are paused. It is only in the betas.
 
 With "Also check gear you copy yourself" on, the app also checks an item when
 you copy it with Ctrl+C in the game. It doesn't need F2 for that. This is on by
-default. Turn it off on the Settings page, under Settings in the sidebar, if the
+default. Turn it off on the General page, in the Settings group of the sidebar, if the
 popup gets in the way of your own copying.
 
 ## Advanced copy (Ctrl+Alt+C)
 
 When you press F2, the app asks the game to copy the item with Ctrl+C. Turn on
-"Use advanced copy" on the Settings page to have it copy with
+"Use advanced copy" on the General page to have it copy with
 Ctrl+Alt+C instead. The game's advanced copy says which mods are prefixes and
 which are suffixes, which helps when crafting. It is off by default.
 
+## Putting back what you copied
+
+When the hotkey copies an item, the app puts back what you had copied before,
+so you can still paste it. This is on by default. Turn it off with "Put back
+what you had copied" on the General page, in the Settings group of the sidebar.
+
+If you copy something new before the app puts it back, the app leaves your copy
+alone. It never touches gear you copied by hand. If the clipboard never shows the
+item, the app gives up after a second.
+
 ## Changing a key
 
-On the Settings page, click the key's button and press the key you
+On the General page, click the key's button and press the key you
 want. Then the key is set.
 
 - One key or one combination only. Multi-key sequences are not allowed.
@@ -77,14 +87,14 @@ The keys are only taken while Path of Exile 2 is running. The rest of the time o
 programs get them, so you can type them as usual.
 
 On KDE, the keys are taken off the desktop while the game is closed. They aren't in
-System Settings' shortcut list then, so change them in the app, on the Settings page. Where
+System Settings' shortcut list then, so change them in the app, on the General page. Where
 the app can't see the game's windows, such as Wayland without Xwayland, the keys
 stay on all the time. If Xwayland restarts, they stay on until the app
 connects to it again, which it tries every 5 seconds.
 
 ## Pausing the hotkeys
 
-Turn on Pause on the Settings page, or choose "Pause the Hotkeys" from
+Turn on Pause on the General page, or choose "Pause the Hotkeys" from
 the tray icon's menu. While the hotkeys are paused, the app ignores its keys and
 doesn't read the clipboard. Turn it off the same way to start again.
 
@@ -96,7 +106,7 @@ doesn't read the clipboard. Turn it off the same way to start again.
   the mouse leaves it.
 - When it is next to the mouse and you move the mouse well away from it, it
   hides after about a second.
-- "Where it shows" on the Settings page sets where it goes. Next to
+- "Where it shows" on the General page sets where it goes. Next to
   the mouse (the default), it goes on the left of the mouse, 20 pixels away,
   with its top level with the pointer. When there is no room on the left, it
   goes on the right. When there is no room on either side, it goes on the side
@@ -127,9 +137,8 @@ ignored stats. Type words in the search field to narrow the list.
 If a key does nothing, check these first.
 
 - The hotkeys are paused. Look at the tray icon, or the Pause switch on the
-  Settings page.
-- The key is used by something else. Pick another key on the Settings
-  page.
+  General page.
+- The key is used by something else. Pick another key on the General page.
 - A key was still held down. The app says, "A key was still down after F2, so the
   game wasn't asked to copy. Let go of the other keys, then press F2 again."
 - The game isn't running. The keys only work while Path of Exile 2 is running.
@@ -145,4 +154,4 @@ For more, see [Troubleshooting](Troubleshooting).
 - [Linux Desktops](Linux-Desktops) and [Windows](Windows) for what each
   platform needs.
 - Source for the keys and their defaults: https://github.com/coreydeli/path-of-upgrading/blob/main/src/core/settings.h
-- Source for the Settings page: https://github.com/coreydeli/path-of-upgrading/blob/main/src/app/qml/OverlayPage.qml
+- Source for the General page: https://github.com/coreydeli/path-of-upgrading/blob/main/src/app/qml/OverlayPage.qml

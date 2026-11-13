@@ -50,7 +50,7 @@ keep working.
 The app starts with your desktop from the first time it runs. It writes an
 entry to `~/.config/autostart`, and the app starts with only the tray icon, as
 `path-of-upgrading --background` does. The switch for it is "Start with your
-desktop" on the Settings page, under Settings in the sidebar. Once you've set the switch, it stays as
+desktop" on the General page, in the Settings group of the sidebar. Once you've set the switch, it stays as
 you left it, and removing the entry by hand also keeps it off. If the entry
 can't be written the first time, the page says why, and the app tries again at
 the next start. You can also turn it off in System Settings, under autostart. If you run the app from

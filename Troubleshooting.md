@@ -14,14 +14,14 @@ Check these in order. The table lists each key and where it works.
 | --- | --- | --- |
 | F2 | Over an item in the game, while the game runs | Check the hotkeys aren't paused, and that no other program has the key |
 | Ctrl+Shift+D | Over the game | Betas only. Check the hotkeys aren't paused. It shows the results, so run a search first |
-| Ctrl+C | In the game, when "Also check gear you copy yourself" is on | Turn that setting on, on the Settings page, under Settings in the sidebar |
-| Ctrl+Alt+C | Sent by the app when "Use advanced copy" is on | Turn "Use advanced copy" off on the Settings page, and F2 copies with Ctrl+C |
+| Ctrl+C | In the game, when "Also check gear you copy yourself" is on | Turn that setting on, on the General page, in the Settings group of the sidebar |
+| Ctrl+Alt+C | Sent by the app when "Use advanced copy" is on | Turn "Use advanced copy" off on the General page, and F2 copies with Ctrl+C |
 
 Then check the rest.
 
 - The game isn't running. The keys only work while Path of Exile 2 is running.
 - The hotkeys are paused. Look at the tray icon, or at the Pause switch on the
-  Settings page.
+  General page.
 - A key was still held down. The app says, "A key was still down after F2, so the
   game wasn't asked to copy. Let go of the other keys, then press F2 again."
 - On KDE, the desktop's shortcuts service isn't running. The app says, "KDE's
@@ -53,7 +53,7 @@ shows, then press the key again.
 ## The popup doesn't go away
 
 The popup hides after the number of seconds set by "Popup Timeout" on the
-Settings page, 60 by default. It stays while the mouse is over it.
+General page, 60 by default. It stays while the mouse is over it.
 Choose "Close" to hide it at once.
 
 ## The popup is in the wrong place
@@ -149,7 +149,7 @@ behind.
 
 ## Updates
 
-The app doesn't look for updates on its own while "Check for updates when the app starts" is off. Press Check Now on the Settings page to look. Each message below is what the Updates card or the update dialog says.
+The app doesn't look for updates on its own while "Check for updates when the app starts" is off. Press Check Now on the General page to look. Each message below is what the Updates card or the update dialog says.
 
 - "GitHub didn't answer in time." Or "Couldn't reach GitHub: " followed by the reason. The check didn't get through. Check your connection, then press Check Now.
 - "GitHub says it has been asked too often. Try again in a while." GitHub limits how often a computer can ask. Wait a while, then press Check Now.
@@ -186,7 +186,7 @@ The app doesn't look for updates on its own while "Check for updates when the ap
 - Messages from the app, such as "The Hotkeys Aren't Working", show as tray
   messages from the app's icon.
 - The app doesn't start when you sign in. Check the "Start with your desktop"
-  switch on the Settings page. It is a value
+  switch on the General page. It is a value
   named Path of Upgrading in the Run key for your account. Removing that value
   by hand also keeps the app from starting.
 

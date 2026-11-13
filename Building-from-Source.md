@@ -14,9 +14,10 @@ Debian 13 has.
 - Qt 6.8 or newer, with Core, Gui, Network, Widgets, Qml, Quick, Quick
   Controls 2 and DBus. Test and QuickTest are for the tests.
 - KDE Frameworks 6.13 or newer: Kirigami, Declarative, ColorScheme, I18n,
-  GlobalAccel, Notifications, StatusNotifierItem, WindowSystem, DBusAddons and
-  Config. Config is for the style plugin and the tests. Windows also needs
-  IconThemes.
+  GlobalAccel, GuiAddons, Notifications, StatusNotifierItem, WindowSystem,
+  DBusAddons and Config. GuiAddons is for the clipboard on Linux, and Windows
+  doesn't need it. Config is for the style plugin and the tests. Windows also
+  needs IconThemes.
 - Kirigami Addons 1.7 or newer
 - LayerShellQt 6
 - Qt6Keychain
@@ -89,7 +90,7 @@ cmake --build build
 `-DPOU_BETA=ON` makes the build a beta, which starts with trade searches on. The
 option is off by default, so a build without it has no trade at all: no Trade
 page and no results window. The beta releases are built with it. A build without it still has the league, on the
-Settings page.
+General page.
 
 ## Running it from the build folder
 

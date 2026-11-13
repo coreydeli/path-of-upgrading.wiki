@@ -11,7 +11,7 @@ This page takes you from a fresh install to checking your first item. Install th
 | Ctrl+C in the game | Also checks gear you copy yourself, when "Also check gear you copy yourself" is on (it is on by default). |
 | Ctrl+Alt+C | The copy the app makes when "Use advanced copy" is on. It tells prefixes from suffixes, for crafting. |
 
-The keys are changed on the Settings page, under Settings in the sidebar. The full list is on [Hotkeys and the Overlay](Hotkeys-and-the-Overlay).
+The keys are changed on the General page, in the Settings group of the sidebar. The full list is on [Hotkeys and the Overlay](Hotkeys-and-the-Overlay).
 
 ## 1. Install Path of Building (optional)
 
@@ -60,7 +60,7 @@ More on this is on [Characters and Builds](Characters-and-Builds).
 
 ## 4. Check the hotkey
 
-The check hotkey is F2 at first. To change it, go to the Settings page. On KDE the key is also kept in the desktop's shortcut settings, and the app follows what the desktop has. The keys only work while Path of Exile 2 is running, and other programs get them the rest of the time.
+The check hotkey is F2 at first. To change it, go to the General page. On KDE the key is also kept in the desktop's shortcut settings, and the app follows what the desktop has. The keys only work while Path of Exile 2 is running, and other programs get them the rest of the time.
 
 ## 5. Check an item in the game
 
@@ -87,4 +87,4 @@ The tray icon has three items:
 - **Pause the Hotkeys** stops the hotkeys until you turn them back on.
 - **Quit** closes the app.
 
-Starting the app again shows the window that is already open, rather than a second copy. The app starts with your desktop from the first time it runs, hidden, with only the tray icon. To turn that off, use the "Start with your desktop" switch on the Settings page, under Settings in the sidebar.
+Starting the app again shows the window that is already open, rather than a second copy. The app starts with your desktop from the first time it runs, hidden, with only the tray icon. To turn that off, use the "Start with your desktop" switch on the General page, in the Settings group of the sidebar.
