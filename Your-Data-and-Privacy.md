@@ -86,6 +86,20 @@ and "Where Do I Find It?" on the Trade page has the steps.
 
 Your session ID is like a password for your account. Treat it that way.
 
+## Start over (betas only)
+
+In a beta, the General page has a Start Over card. Its "Start over as a new
+user" row has a Start Over button, which asks first: Wipe It All goes ahead, and
+Cancel leaves everything as it is.
+
+Starting over removes your settings, your characters and imported builds, your
+gear, weights and item history, the saved site data and downloads, your session
+ID in the keyring, the autostart entry, and the app's hotkeys on your desktop.
+It can't be undone.
+
+Path of Building, its builds and the game are left alone. The app opens again on
+the setup guide.
+
 ## Remove your data
 
 To remove everything the app keeps, close the app, then remove the folders above.

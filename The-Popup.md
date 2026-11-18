@@ -9,7 +9,7 @@ Timeout", from 2 to 120.
 
 Press the check hotkey again while the popup is in the way of the item, and the popup closes first. The app then checks the item under the mouse again.
 
-By default the popup goes next to the mouse, on its left, with its top level with the pointer. When there is no room on the left, it goes on the right. "Where it shows" on the General page can put it on the left of the screen, the right of the screen or at the top of the screen instead. See [Hotkeys and the Overlay](Hotkeys-and-the-Overlay).
+By default the popup goes next to the mouse, on its left, with its top level with the pointer. When there is no room on the left, it goes on the right. "Where the popup shows" on the General page can put it on the left of the screen, the right of the screen or at the top of the screen instead. See [Hotkeys and the Overlay](Hotkeys-and-the-Overlay).
 
 The popup fades in and rises a little when it opens. It doesn't do that with Plain decorations, or when the desktop has animations off. Decorations is set on the [Appearance](Appearance) page.
 
@@ -176,7 +176,7 @@ These show for gear in a beta, when trade searches are on. They are:
 
 - **Find Upgrades**: better for your build. Signed in, with a build loaded in Path of Building, Path of Building weighs the stats. Otherwise it goes by the gear score.
 - **Same or Better**: the same stats or better.
-- **By My Weights**: better by your stat weights.
+- **Search by My Weights**: better by your stat weights.
 - **Bases to Craft On**: rare bases with your build's key stats, and an open prefix or suffix.
 
 In a beta, when trade searches are off, a small note takes the place of the

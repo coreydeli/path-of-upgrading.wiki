@@ -58,15 +58,15 @@ Under **Show More** on the [popup](The-Popup), **Gear score points** shows the p
 
 On the Gear page, each slot lists what would raise its score, as labelled lines. On a wide window, pick a slot on the equipment screen to see them in the panel beside it. In the list on a narrower window they sit beside the item, or under it when there's no room.
 
-- **Missing**: the most important stats the item doesn't have, each with the most the slot can roll in brackets, such as "Life (up to 149), Fire Resistance (up to 45)".
-- **Not scored**: the stats on the item that the gear score doesn't rate. The gear score adds nothing for them. That doesn't mean your build has no use for them, only that the gear score doesn't count them.
+- **Missing stats**: the most important stats the item doesn't have, each with the most the slot can roll in brackets, such as "Life (up to 149), Fire Resistance (up to 45)".
+- **Not counted**: the stats on the item that the gear score doesn't rate. The gear score adds nothing for them. That doesn't mean your build has no use for them, only that the gear score doesn't count them.
 - **Weak rolls**: up to three stats rolled under half of an excellent roll, the weakest first, such as "Life 62 of up to 149, Cold Resistance 35% of an excellent roll". Runes aren't rolls, so they are left out.
 
 The panel's **Can roll** line, under Look for, lists up to six of the stats the build wants most in the slot, the same stats Look for uses. Each has the top tier's range and its item level, such as "Life 100 to 149, item level 82", or one number when the low and high are the same, such as "Movement speed 35, item level 82". It goes by the class of the item equipped there, or the slot's own class when nothing is equipped, and it doesn't leave out stats the equipped item already has. There's no Can roll line for weapons, off hands, jewels, flasks or charms, or when the build wants nothing in the slot. It only shows in the panel on a wide window.
 
 The popup's gear notes give the missing and not scored stats as full sentences, such as "Missing what your build wants: Life (up to 149), Fire Resistance (up to 45)." and "Not in the gear score: #% increased Rarity of Items found."
 
-An empty main slot shows **Wants most**, with the three stats the build wants most there, such as "Life up to 149".
+An empty main slot shows **Your build wants**, with the three stats the build wants most there, such as "Life up to 149".
 
 The Gear page's **Recommended Upgrades** card names up to three main slots to upgrade, with the stats to look for in each. Empty slots come first, then the lowest gear scores. See [Characters and Builds](Characters-and-Builds#the-gear-page). Each stat to look for has a minimum of a little over half its top roll in that slot, or less for a resistance when that's all it takes to reach the cap.
 
@@ -91,7 +91,7 @@ When Path of Building says the build has Chaos Inoculation, chaos resistance sta
 
 Stat weights say what each stat is worth to you, in points. With Life at 1 and Fire Resistance at 1.5, 10% fire resistance counts as much as 15 life.
 
-Weights judge items when "Judge by my stat weights alone" is on, on the Gear Score page. Then there is no gear score. The "By My Weights" trade search uses them too, in a beta.
+Weights judge items when "Judge by my stat weights alone" is on, on the Gear Score page. Then there is no gear score. The "Search by My Weights" trade search uses them too, in a beta.
 
 The defaults are:
 

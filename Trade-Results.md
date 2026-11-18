@@ -39,7 +39,7 @@ the card. Each card shows:
 - Whether the seller is online or offline, or whether it's an instant buyout.
 - The item level, and the defences or DPS of the base.
 - Gear score, when Path of Building isn't used, as a small ring. With Plain
-  decorations it's text instead, such as "Gear score 13 D, yours 5".
+  decorations it's text instead, such as "Gear score 13 D, yours is 5".
 
 A listing that would drop one of your resistances under the cap says so, as
 "Caps your fire resistance".

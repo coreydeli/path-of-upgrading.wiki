@@ -5,15 +5,21 @@ the fonts of the app. Each change is saved as soon as you make it.
 
 ## Theme
 
-The Theme card has two settings:
+The Theme card has these settings:
 
-- **Colors**: Path of Upgrading's own dark colors, the default, or your
-  desktop's.
+- **Design**: Dossier, the default, or Material. Dossier is the app's own look.
+  Material follows Google's Material Design 3, with rounder corners and its
+  own colors.
+- **Colors**: Path of Upgrading's own colors, or your desktop's. Under
+  Material, the app's own colors are Material's.
+- **Light or dark**: shown under Material, with Path of Upgrading's colors. Your
+  desktop's by default, or Light or Dark.
 - **Decorations**: Full, the default, or Plain. Plain squares off the cut
   corners, leaves out the popup's fade and rise, and shows a listing's gear
-  score as text rather than in a ring.
+  score as text rather than in a ring. Under Material, Plain leaves out the
+  animation.
 
-They're saved as `appearance/theme` and `appearance/decorations`.
+Each change is saved as soon as you make it.
 
 ## Fonts
 
@@ -35,6 +41,6 @@ settings shows what you have picked.
 If a font you picked isn't installed any more, the app uses the default for it
 and says which font is missing. Pick another font, or install the missing one.
 
-The choices are saved in your settings file, as `appearance/headingFont`,
+The fonts are saved in your settings file, as `appearance/headingFont`,
 `appearance/textFont` and `appearance/textSize`. See
 [Your Data and Privacy](Your-Data-and-Privacy) for where that file is.

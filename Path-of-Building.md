@@ -34,13 +34,14 @@ the app at the folder for those (see below).
 ## Let the app find it
 
 The app looks for Path of Building when it starts, and again when you press
-Update. The Build Review page has a card called "Where It Is" that says what
+Update. The Build Review page has a card called "Where Path of Building is installed" that says what
 it found, or what to do.
 
 When it finds Path of Building, the card says which one it is: the Flatpak from
 Flathub, the one in your data folder, the one in the folder you chose, or the
 one from the installer on Windows. It also shows the folder it runs from, as
-"Program files", and the folder where your builds are kept, as "Your builds".
+"Installed at", and the folder where your builds are kept, as "Where your
+builds are".
 
 When it doesn't find Path of Building, or finds it but can't use it, the card
 says what is wrong, with numbered steps to fix it. The most common cases:
@@ -137,7 +138,7 @@ without sending your build anywhere.
 
 ## Related pages
 
-- [Trade Search](Trade-Search) uses your build's weights for "By My Weights" and
+- [Trade Search](Trade-Search) uses your build's weights for "Search by My Weights" and
   for upgrade searches when you're signed in, in a beta.
 - [Troubleshooting](Troubleshooting) has the messages you may see.
 - Source for the Build Review page: https://github.com/coreydeli/path-of-upgrading/blob/main/src/app/qml/PobPage.qml

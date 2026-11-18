@@ -71,7 +71,7 @@ want. Then the key is set.
 - One key or one combination only. Multi-key sequences are not allowed.
 - A key without Ctrl, Alt or Shift is allowed, such as F2 or a letter on its own.
 - If another program or the desktop already uses that key, the app says
-  "That key is already taken." The key you had stays in place.
+  "Something else already uses that key." The key you had stays in place.
 
 On KDE, the hotkeys are global shortcuts. You can also change them in System
 Settings, under Keyboard, then Shortcuts, then Path of Upgrading. They are
@@ -100,13 +100,13 @@ doesn't read the clipboard. Turn it off the same way to start again.
 
 ## The popup
 
-- The popup hides after a number of seconds, set by "Popup Timeout".
+- The popup hides after a number of seconds, set by "Hide the popup after".
   It is 60 seconds by default, and you can set anything from 2 to 120.
 - While the mouse is over the popup, it stays. It hides a few seconds after
   the mouse leaves it.
 - When it is next to the mouse and you move the mouse well away from it, it
   hides after about a second.
-- "Where it shows" on the General page sets where it goes. Next to
+- "Where the popup shows" on the General page sets where it goes. Next to
   the mouse (the default), it goes on the left of the mouse, 20 pixels away,
   with its top level with the pointer. When there is no room on the left, it
   goes on the right. When there is no room on either side, it goes on the side

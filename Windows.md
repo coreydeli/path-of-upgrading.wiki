@@ -47,7 +47,7 @@ set Path of Exile 2 to windowed fullscreen.
 On Windows, the hotkeys are set in the app only. Change them on the General page, in the Settings group of the sidebar. They only work while the
 game is running, and the rest of the time other programs get them. The same rules apply
 as on Linux: one key or one combination, no
-sequences, and "That key is already taken." when a key is in use. The results key,
+sequences, and "Something else already uses that key." when a key is in use. The results key,
 Ctrl+Shift+D, is only in the betas.
 
 The app starts when you sign in, from the first time it runs. That writes an

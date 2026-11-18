@@ -72,7 +72,7 @@ On a wide window the main slots are laid out like the equipment screen in the ga
 
 On a narrower window the slots are a plain list instead. Each one shows its item, its gear score and its **Unequip** button, with its notes beside the item or under it. The other equipped slots have their own card further down the page. The list has the same notes as the panel, but no Can roll line.
 
-Each slot's notes are labelled lines: **Missing** (stats the item lacks that your build wants, with the most the slot can roll in brackets, such as "Life (up to 149)"), **Not scored** (stats on the item that the gear score doesn't rate) and **Weak rolls** (stats under half of an excellent roll, such as "Life 62 of up to 149, Cold Resistance 35% of an excellent roll"). An empty main slot shows **Wants most**, with the three stats your build wants most there and the most each can roll, such as "Life up to 149".
+Each slot's notes are labelled lines: **Missing stats** (stats the item lacks that your build wants, with the most the slot can roll in brackets, such as "Life (up to 149)"), **Not counted** (stats on the item that the gear score doesn't rate) and **Weak rolls** (stats under half of an excellent roll, such as "Life 62 of up to 149, Cold Resistance 35% of an excellent roll"). An empty main slot shows **Your build wants**, with the three stats your build wants most there and the most each can roll, such as "Life up to 149".
 
 To equip an item you have found, hover it in the game, press the check hotkey, then pick its slot under **Equip as** in the popup.
 

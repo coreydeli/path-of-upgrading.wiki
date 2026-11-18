@@ -80,7 +80,7 @@ The popup has four search buttons for gear. They appear when trade is on.
 - Find Upgrades. Looks for items in the same slot that score higher than the one
   you have equipped.
 - Same or Better. Looks for items with the same stats or better.
-- By My Weights. Looks for items that are better by the stat weights you set.
+- Search by My Weights. Looks for items that are better by the stat weights you set.
 - Bases to Craft On. Looks for base items to craft on, for the slot.
 
 The Gear page has one more. **Find an Upgrade** is on the panel for a slot you
@@ -141,12 +141,21 @@ set.
 
 ## Rate limits
 
+The app asks the trade site for its stats, filters and leagues only when you
+search and that data is missing or a day old, or when you press Refresh on the
+Trade page. Until the site has said what its limits are, it sends one request
+at a time.
+
 The trade site limits how fast the app can ask. Signed out, it allows 30
 searches in 5 minutes, and it bans the address for 30 minutes after going past
 that. The app spaces its requests out to keep under the limit, and it shows the
 wait while it does.
 
 Go easy on live searches while you're testing. Each one counts toward the limit.
+
+Currency prices come from poe.ninja, not the trade site. While trade is on, the
+app refreshes them on a timer, set by "Update poe.ninja's prices automatically" on the
+Trade page, 10 minutes by default.
 
 ## Related pages
 

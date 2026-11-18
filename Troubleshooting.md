@@ -52,7 +52,7 @@ shows, then press the key again.
 
 ## The popup doesn't go away
 
-The popup hides after the number of seconds set by "Popup Timeout" on the
+The popup hides after the number of seconds set by "Hide the popup after" on the
 General page, 60 by default. It stays while the mouse is over it.
 Choose "Close" to hide it at once.
 
@@ -81,7 +81,7 @@ nothing to show it.
 
 ## Path of Building
 
-The "Where It Is" card on the Build Review page says what is wrong and what
+The "Where Path of Building is installed" card on the Build Review page says what is wrong and what
 to do. Press Update after you have fixed it.
 
 - "Path of Building wasn't found." Follow the steps on the page. On Linux,
