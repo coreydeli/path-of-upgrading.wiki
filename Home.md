@@ -13,7 +13,7 @@ Press F2 over an item to check it. [Getting Started](Getting-Started) has the ot
 - Want exact verdicts for your build? Install Path of Building, as [Path of Building](Path-of-Building) explains.
 - Tuning what counts as an upgrade? See [Gear Score and Stat Weights](Gear-Score-and-Stat-Weights).
 
-It is made for Linux first, with KDE Plasma on Wayland as the first desktop, and there is a Windows version too. The code is on [GitHub](https://github.com/coreydeli/path-of-upgrading), and the downloads are on the [releases page](https://github.com/coreydeli/path-of-upgrading/releases).
+It is made for Linux first, with KDE Plasma on Wayland as the first desktop, and there is a Windows version too. The website is [getpou.app](https://getpou.app), with the downloads and these pages. The code is on [GitHub](https://github.com/coreydeli/path-of-upgrading), and the downloads are on the [releases page](https://github.com/coreydeli/path-of-upgrading/releases).
 
 ## Using it
 

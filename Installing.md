@@ -1,6 +1,6 @@
 # Installing
 
-Each [release](https://github.com/coreydeli/path-of-upgrading/releases) has the files for each system. Betas are marked as pre-releases. Their files are named with `<version>betaN` for Arch, `<version>.beta.N` for Debian and Fedora, and `<version>-beta.N` for Windows and the AppImage.
+Each [release](https://github.com/coreydeli/path-of-upgrading/releases) has the files for each system. The website, [getpou.app](https://getpou.app), links to the same downloads. Betas are marked as pre-releases. Their files are named with `<version>betaN` for Arch, `<version>.beta.N` for Debian and Fedora, and `<version>-beta.N` for Windows and the AppImage.
 
 | System | File |
 | --- | --- |
@@ -131,7 +131,7 @@ Get-FileHash path-of-upgrading-<version>-setup.exe
 
 ## Updates
 
-The app looks for a newer release when it starts, and about once a day while it runs. It asks GitHub for the list of releases. When a newer one is out, a dialog called "A New Version Is Out" shows what's new, with three buttons:
+The app looks for a newer release when it starts, and about once a day while it runs. It asks GitHub for the list of releases. When a newer one is out, a dialog called "There's a New Version" shows what's new, with three buttons:
 
 - Update Now downloads the file for how you installed the app, checks it, and installs it.
 - Later leaves it until the next time the app starts.
