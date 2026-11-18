@@ -47,7 +47,7 @@ The app talks to these places, and only these.
   file and its `SHA256SUMS` from GitHub. The requests carry the app's version in
   their User-Agent. Like any web request, GitHub sees your IP address. Nothing
   else about you is sent. Turn off "Check for updates when the app starts" on
-  the General page to stop the checks. Check Now still asks.
+  the Updates page, in the Settings group of the sidebar, to stop the checks. Check Now still asks.
 - The official trade site, for searches and listings, in a beta. It sends your
   session ID
   to the trade site only, and only when you're signed in.

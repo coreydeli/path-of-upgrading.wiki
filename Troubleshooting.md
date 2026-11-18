@@ -149,7 +149,7 @@ behind.
 
 ## Updates
 
-The app doesn't look for updates on its own while "Check for updates when the app starts" is off. Press Check Now on the General page to look. Each message below is what the Updates card or the update dialog says.
+The app doesn't look for updates on its own while "Check for updates when the app starts" is off. Press Check Now on the Updates page, in the Settings group of the sidebar, to look. Each message below is what the Updates page or the update dialog says.
 
 - "GitHub didn't answer in time." Or "Couldn't reach GitHub: " followed by the reason. The check didn't get through. Check your connection, then press Check Now.
 - "GitHub says it has been asked too often. Try again in a while." GitHub limits how often a computer can ask. Wait a while, then press Check Now.

@@ -141,7 +141,7 @@ Nothing is installed unless you press Update Now. The dialog waits until the set
 
 With the window hidden, a notification says a new version is out instead. On KDE, its Update button opens the window, where the dialog is. Windows tray messages have no button, so open the window from the tray icon's menu.
 
-The Updates card on the General page has these:
+The Updates page, in the Settings group of the sidebar, has these:
 
 - "Check for updates when the app starts", on by default. Turn it off and the app doesn't ask GitHub on its own, daily check included. Check Now still asks.
 - "Include beta builds", on in a beta and off in a release.
