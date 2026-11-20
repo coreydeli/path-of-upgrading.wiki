@@ -40,6 +40,7 @@ The first time the window opens, a setup guide goes through the first things to 
 - **Your League** picks the league, with switches for Hardcore and Solo self-found. In a beta, Solo self-found turns trade searches off, so the Trade Searches step is left out. A release has no trade, so there the league is all it sets.
 - **Trade Searches** has the **Search the trade site** switch. You can paste your session ID here and press **Save**, or leave it for later. It's kept in your system keyring.
 - **Your Character** adds a character or imports a build, as step 3 below does. Once Path of Building is set up, the gear score comes from your build.
+- **Pick a Look** shows each of the seven looks with a few of its colors. Press one to use it. It changes right away, and you can change it later on the Appearance page.
 - **You're All Set** shows the key that checks an item. Press **Finish** to end the guide.
 
 Skip, Escape and Finish all count as done, so the guide doesn't open again. It doesn't open at all for anyone who already has a character or has changed a setting.

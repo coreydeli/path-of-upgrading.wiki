@@ -151,13 +151,15 @@ What Update Now does depends on how you installed the app:
 
 - AppImage: replaces the file you started with the new one, in the same folder, and restarts the app.
 - Windows: runs the new setup quietly. The setup installs the new version and starts it. A copy you unzipped gets the setup too, so the new version goes into `AppData\Local\Programs\Path of Upgrading`, and the unzipped copy stays as it was.
-- Debian 13 and Fedora packages: asks PackageKit to install the file, with your desktop's password prompt. PackageKit may also say the file isn't from a repository. When the package is in, the dialog offers Restart Now.
+- Debian 13 and Fedora packages: asks PackageKit to install the file, with your desktop's password prompt. PackageKit may also say the file isn't from a repository. When the package is in, the app restarts by itself, as the AppImage does.
 - Arch Linux: downloads the package and shows the `sudo pacman -U` command for it. Run that command yourself.
 - Built from source: opens the release page on GitHub.
 
 If the new version is in place but the app can't start it by itself, the app
 stays open, and the dialog says so. Quit the app from its tray icon, then start
 it again.
+
+After an update restarts the app, the window opens on the page you were on, even if the app was started with `--background`.
 
 If PackageKit isn't there, fails, stops partway, or you cancel its prompt, the dialog shows the command to run in a terminal, with Copy the Command and Open the Folder.
 

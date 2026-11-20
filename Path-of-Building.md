@@ -4,7 +4,7 @@ Path of Building judges items with your build. The app runs Path of Building
 without its window, loads your build, and asks it what an item does for your
 character. That's the most accurate verdict the app gives.
 
-Its settings are on the Build Review page, in the sidebar.
+Its settings are on the Build Review page, the first page under Gear Settings in the sidebar.
 
 Path of Building is a separate program. Path of Upgrading doesn't include it,
 and doesn't change it.
