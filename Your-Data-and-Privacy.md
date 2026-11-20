@@ -97,6 +97,8 @@ gear, weights and item history, the saved site data and downloads, your session
 ID in the keyring, the autostart entry, and the app's hotkeys on your desktop.
 It can't be undone.
 
+On Windows the cache is in `AppData\Local\path-of-upgrading`, and Start Over removes that whole folder.
+
 Path of Building, its builds and the game are left alone. The app opens again on
 the setup guide.
 

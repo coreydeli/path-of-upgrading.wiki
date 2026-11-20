@@ -62,7 +62,14 @@ On the Gear page, each slot lists what would raise its score, as labelled lines.
 - **Not counted**: the stats on the item that the gear score doesn't rate. The gear score adds nothing for them. That doesn't mean your build has no use for them, only that the gear score doesn't count them.
 - **Weak rolls**: up to three stats rolled under half of an excellent roll, the weakest first, such as "Life 62 of up to 149, Cold Resistance 35% of an excellent roll". Runes aren't rolls, so they are left out.
 
+The stats in each note show as outlined chips, one for each stat. Hover a label to see what it means.
+
+A unique has no gear score, so its slot has two notes instead. **Unique** says uniques have fixed mods, so they don't get a gear score. **Judged by** says what the item does for your damage and defences in Path of Building, once a build is loaded. Without that it gets no verdict.
+
 The panel's **Can roll** line, under Look for, lists up to six of the stats the build wants most in the slot, the same stats Look for uses. Each has the top tier's range and its item level, such as "Life 100 to 149, item level 82", or one number when the low and high are the same, such as "Movement speed 35, item level 82". It goes by the class of the item equipped there, or the slot's own class when nothing is equipped, and it doesn't leave out stats the equipped item already has. There's no Can roll line for weapons, off hands, jewels, flasks or charms, or when the build wants nothing in the slot. It only shows in the panel on a wide window.
+
+Look for and Can roll put Prefix or Suffix before each stat that the item's class rolls
+one way only. A stat a class can roll either way has no label.
 
 The popup's gear notes give the missing and not scored stats as full sentences, such as "Missing what your build wants: Life (up to 149), Fire Resistance (up to 45)." and "Not in the gear score: #% increased Rarity of Items found."
 

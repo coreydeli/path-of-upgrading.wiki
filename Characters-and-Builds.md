@@ -60,6 +60,9 @@ The start profile is used until Path of Building has weighed the build, and for 
 - **Overall gear score** is the average of the main slots, with its grade.
 - **Recommended Upgrades** sits at the top. It lists up to three main slots to upgrade: empty slots first, then the ones with the lowest gear scores. Each shows the slot, the item equipped there with its gear score, and **Look for**, with a minimum for each stat and the most the slot can roll in brackets, such as "Life 55 or more (up to 149)". Stats the equipped item already meets are left out.
 - Items that came with the build say "from Path of Building".
+- A worn item shows its item level on its tile, in its row and in the panel. The panel
+  also shows its quality, or "no quality" when it has none. A fractured or corrupted
+  item is marked on its tile, its row and the panel.
 
 On a wide window the main slots are laid out like the equipment screen in the game. The helmet is at the top with the amulet beside it, the weapon and off hand are either side of the body armour, then the gloves, belt and first ring, and the boots and second ring under them. Each slot is a tile with its name, the item's name in its rarity color, and its gear score. An empty slot is a dashed frame that says "Empty". The other equipped slots, weapon swap, flasks, charms and jewels, sit in a row underneath.
 
@@ -67,12 +70,26 @@ On a wide window the main slots are laid out like the equipment screen in the ga
 - A panel beside the tiles shows the slot you picked: its item, base type, gear score, the notes, the stats to look for, the Can roll line, and its buttons. Can roll lists up to six
   stats the build wants most there, with the top tier's range and its item level, such as "Life
   100 to 149, item level 82". It's left out for weapons, off hands, jewels, flasks and charms. Until you pick a slot, it says "Pick a slot to see what would improve it." Any slot can be picked, not only the ones under Recommended Upgrades.
+- **Mods** in the panel list the item's mods under the headings the game uses: Implicit,
+  Prefixes, Suffixes, Runes and Enchants, and Mods for a unique. A mod the app can't
+  place as a prefix or a suffix goes under Other mods. A fractured mod has Fractured
+  after it. Corrupted is shown on the item, not on its mods. The list is left out when
+  the item has no mods, and the narrow list of slots doesn't show mods.
+- Each stat in **Look for** and **Can roll** starts with Prefix or Suffix when the
+  item's class rolls it only one way, such as lightning resistance as a suffix. A stat
+  a class can roll either way has no label. The app reads the kind from the header that
+  an advanced copy (Ctrl+Alt+C) puts above each mod. Without one, a rare or magic item
+  goes by Path of Building's data for its class.
 - **Find an Upgrade** searches the trade site for an upgrade to the item in that slot. It's there in a beta while trade searches are on, and only when something is equipped there. The status reads "Searching the trade site", or "Waiting N seconds for the trade site" while it waits, and then "3 listed in Standard", or why the search failed. **Show Results** opens the results window once a search has listed something. The search doesn't change the popup.
 - **Unequip** removes the item from the slot.
 
 On a narrower window the slots are a plain list instead. Each one shows its item, its gear score and its **Unequip** button, with its notes beside the item or under it. The other equipped slots have their own card further down the page. The list has the same notes as the panel, but no Can roll line.
 
 Each slot's notes are labelled lines: **Missing stats** (stats the item lacks that your build wants, with the most the slot can roll in brackets, such as "Life (up to 149)"), **Not counted** (stats on the item that the gear score doesn't rate) and **Weak rolls** (stats under half of an excellent roll, such as "Life 62 of up to 149, Cold Resistance 35% of an excellent roll"). An empty main slot shows **Your build wants**, with the three stats your build wants most there and the most each can roll, such as "Life up to 149".
+
+The stats in a note are outlined chips, one for each stat. Hover a label such as **Weak rolls** or **Next tier** to see what it means. The same chips show in the panel and in the Recommended Upgrades rows.
+
+A unique in a slot has two notes instead of the gear score notes. **Unique** says uniques have fixed mods, so they don't get a gear score. **Judged by** says what the item does for your damage and defences in Path of Building, once a build is loaded. Without a build it gets no verdict.
 
 To equip an item you have found, hover it in the game, press the check hotkey, then pick its slot under **Equip as** in the popup.
 
