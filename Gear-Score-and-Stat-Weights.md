@@ -64,7 +64,7 @@ On the Gear page, each slot lists what would raise its score, as labelled lines.
 
 The stats in each note show as outlined chips, one for each stat. Hover a label to see what it means.
 
-A unique has no gear score, so its slot has two notes instead. **Unique** says uniques have fixed mods, so they don't get a gear score. **Judged by** says what the item does for your damage and defences in Path of Building, once a build is loaded. Without that it gets no verdict.
+A unique has no gear score, so its slot has two notes instead, with chips like the others. **Unique** has Fixed mods and No gear score. **Judged by** has Path of Building, Damage and Defences, as the item is judged by what it does for your damage and defences in Path of Building, once a build is loaded. Without that it gets no verdict. Hover either label to see what it means.
 
 The panel's **Can roll** line, under Look for, lists up to six of the stats the build wants most in the slot, the same stats Look for uses. Each has the top tier's range and its item level, such as "Life 100 to 149, item level 82", or one number when the low and high are the same, such as "Movement speed 35, item level 82". It goes by the class of the item equipped there, or the slot's own class when nothing is equipped, and it doesn't leave out stats the equipped item already has. There's no Can roll line for weapons, off hands, jewels, flasks or charms, or when the build wants nothing in the slot. It only shows in the panel on a wide window.
 

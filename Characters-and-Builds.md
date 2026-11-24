@@ -57,7 +57,7 @@ The start profile is used until Path of Building has weighed the build, and for 
 
 - The **Character** box at the top of the card picks the character you play. Under it is the
   build, or "No build imported". The box is there once you have a character.
-- **Overall gear score** is the average of the main slots, with its grade.
+- **Overall gear score** is the average of the main slots, with its grade. Outside Dossier and Material it shows in the look's own tile, as each slot's score does. See [Appearance](Appearance).
 - **Recommended Upgrades** sits at the top. It lists up to three main slots to upgrade: empty slots first, then the ones with the lowest gear scores. Each shows the slot, the item equipped there with its gear score, and **Look for**, with a minimum for each stat and the most the slot can roll in brackets, such as "Life 55 or more (up to 149)". Stats the equipped item already meets are left out.
 - Items that came with the build say "from Path of Building".
 - A worn item shows its item level on its tile, in its row and in the panel. The panel
@@ -89,7 +89,7 @@ Each slot's notes are labelled lines: **Missing stats** (stats the item lacks th
 
 The stats in a note are outlined chips, one for each stat. Hover a label such as **Weak rolls** or **Next tier** to see what it means. The same chips show in the panel and in the Recommended Upgrades rows.
 
-A unique in a slot has two notes instead of the gear score notes. **Unique** says uniques have fixed mods, so they don't get a gear score. **Judged by** says what the item does for your damage and defences in Path of Building, once a build is loaded. Without a build it gets no verdict.
+A unique in a slot has two notes instead of the gear score notes, with chips like the others. **Unique** has Fixed mods and No gear score: uniques have fixed mods, so they don't get a gear score. **Judged by** has Path of Building, Damage and Defences: the item is judged by what it does for your damage and defences in Path of Building, once a build is loaded. Without a build it gets no verdict. Hover either label to see this.
 
 To equip an item you have found, hover it in the game, press the check hotkey, then pick its slot under **Equip as** in the popup.
 

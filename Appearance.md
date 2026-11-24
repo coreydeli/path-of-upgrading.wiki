@@ -42,7 +42,22 @@ These are the fonts each look uses by default. The app ships with all of them, e
 | Gilt | Cinzel | Inter |
 | Cinder | Space Grotesk | Space Grotesk |
 
-Cinder's labels and figures use JetBrains Mono.
+Cinder's labels, figures and stat chips use JetBrains Mono, and the app's name is set in Silkscreen, a pixel font.
+
+Each look draws the gear score and the verdict its own way:
+
+| Look | Gear score | Verdict |
+| --- | --- | --- |
+| Dossier and Material | The number with five diamonds under it for the grade | A tinted band with an edge |
+| Slate | The number with its grade beside it and a thin bar under both | Plain words over a thin bar |
+| Pocket | The number in a ring that fills up to the score | A rounded tile with the verdict in the accent |
+| Edge | A thick edge in the grade's color, with a thin meter | A thick edge and a short label |
+| Gilt | The number between two hairlines | A centered line between hairlines, with a diamond each side |
+| Cinder | A bar of squares filled up to the score | An uppercase tag in a colored outline |
+
+Outside Dossier and Material, the gear page's overall score, each slot row and each trade result show it in the look's tile too.
+
+Pocket colors each stat chip by what the stat is for: resistances green, damage red, defences blue and the rest gray.
 
 The font list only shows fonts that scale smoothly, so a bitmap font isn't listed. Each font is shown in its own face, and a sample line under the settings shows what you have picked.
 

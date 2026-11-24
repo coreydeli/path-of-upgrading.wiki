@@ -41,6 +41,10 @@ the card. Each card shows:
 - Gear score, when Path of Building isn't used, as a small ring. With Plain
   decorations it's text instead, such as "Gear score 13 D, yours is 5".
 
+Outside Dossier and Material, the verdict and the gear score are one small tile
+in the look's own style instead, as the popup draws them. See
+[Appearance](Appearance).
+
 A listing that would drop one of your resistances under the cap says so, as
 "Caps your fire resistance".
 

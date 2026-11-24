@@ -43,8 +43,9 @@ keep your session ID, and it says so.
 The app talks to these places, and only these.
 
 - GitHub, for the list of releases, when the app starts and about once a day
-  while it runs. When you press Update Now, it also downloads the release's
-  file and its `SHA256SUMS` from GitHub. The requests carry the app's version in
+  while it runs. When an update is out, it also downloads the release's file and
+  its `SHA256SUMS` from GitHub, by itself with "Install updates for me" on,
+  or when you press Update Now. The requests carry the app's version in
   their User-Agent. Like any web request, GitHub sees your IP address. Nothing
   else about you is sent. Turn off "Check for updates when the app starts" on
   the Updates page, in the Settings group of the sidebar, to stop the checks. Check Now still asks.

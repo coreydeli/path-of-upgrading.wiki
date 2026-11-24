@@ -24,7 +24,7 @@ To move the popup, drag it by its title, the item's name at the top. It stays wh
 
 ## The verdict
 
-The verdict is the main word, in a banner under the title. The gear score sits in the banner as a ring. When there is no verdict, the gear score is shown as text instead. The verdicts are:
+The verdict is the main word, in a banner under the title. The gear score sits in the banner, drawn the way the look you picked draws it, such as a number with five diamonds for its grade in Dossier or a ring in Pocket. See [Appearance](Appearance). When there is no verdict, the gear score is shown as text instead. The verdicts are:
 
 | Verdict | What it means |
 | --- | --- |

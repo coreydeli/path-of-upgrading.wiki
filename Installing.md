@@ -69,7 +69,7 @@ An AppImage mounts itself with FUSE. If it won't start because FUSE is missing, 
 ./PathOfUpgrading-*-x86_64.AppImage --appimage-extract-and-run
 ```
 
-It updates itself. When a newer release is out, Update Now downloads it, checks it, puts it in place of the file you started and restarts the app. The new copy waits up to a minute for the old one to quit, then starts anyway. The folder the AppImage is in must be writable, as the new file is written next to it. "Start with your desktop" starts the AppImage file itself, so if you move the file, turn that switch off and on again.
+It updates itself. When a newer release is out, the app downloads it and checks it. With "Install updates for me" on, the default, it then puts the new file in place of the file you started and restarts the app. Otherwise Update Now does the same. The new copy waits up to a minute for the old one to quit, then starts anyway. The folder the AppImage is in must be writable, as the new file is written next to it. The old file stays beside it as a file ending in `.old` until the new one has started up properly. If the new one stops before then, the next start puts the old one back. "Start with your desktop" starts the AppImage file itself, so if you move the file, turn that switch off and on again.
 
 ## Other Linux distros
 
@@ -137,7 +137,7 @@ The app looks for a newer release when it starts, and about once a day while it 
 - Later leaves it until the next time the app starts.
 - Skip This Version doesn't offer that version again. A newer one is still offered.
 
-Nothing is installed unless you press Update Now. The dialog waits until the setup guide is finished.
+With "Install updates for me" on, which is the default, an AppImage or Windows update is installed by itself and the app restarts, and a Debian, Fedora or Arch package is downloaded by itself and waits for you to press Install. With the switch off, nothing is installed unless you press Update Now. The dialog waits until the setup guide is finished.
 
 With the window hidden, a notification says a new version is out instead. On KDE, its Update button opens the window, where the dialog is. Windows tray messages have no button, so open the window from the tray icon's menu.
 
@@ -145,6 +145,7 @@ The Updates page, in the Settings group of the sidebar, has these:
 
 - "Check for updates when the app starts", on by default. Turn it off and the app doesn't ask GitHub on its own, daily check included. Check Now still asks.
 - "Include beta builds", on in a beta and off in a release.
+- "Install updates for me", on by default. The app downloads a new version, installs it and starts it again. Installs that ask for your password, the Debian, Fedora and Arch packages, wait for you to press Install. Turn it off and nothing is downloaded or installed until you press Update Now.
 - "You have version" followed by your version, with what the last check found. Check Now asks again straight away. It also brings back a version you skipped or left for later.
 
 What Update Now does depends on how you installed the app:
@@ -152,7 +153,7 @@ What Update Now does depends on how you installed the app:
 - AppImage: replaces the file you started with the new one, in the same folder, and restarts the app.
 - Windows: runs the new setup quietly. The setup installs the new version and starts it. A copy you unzipped gets the setup too, so the new version goes into `AppData\Local\Programs\Path of Upgrading`, and the unzipped copy stays as it was.
 - Debian 13 and Fedora packages: asks PackageKit to install the file, with your desktop's password prompt. PackageKit may also say the file isn't from a repository. When the package is in, the app restarts by itself, as the AppImage does.
-- Arch Linux: downloads the package and shows the `sudo pacman -U` command for it. Run that command yourself.
+- Arch Linux: downloads the package, then Install asks for your password through `pkexec` and runs `pacman -U`. The app restarts by itself when it's in. If `pkexec` isn't there, you turn away its prompt, or pacman fails, the dialog shows the `sudo pacman -U` command to run instead.
 - Built from source: opens the release page on GitHub.
 
 If the new version is in place but the app can't start it by itself, the app
