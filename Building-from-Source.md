@@ -92,6 +92,32 @@ option is off by default, so a build without it has no trade at all: no Trade
 page and no results window. The beta releases are built with it. A build without it still has the league, on the
 General page.
 
+## Path of Exile account options
+
+Linking a Path of Exile account needs three settings from Grinding Gear Games.
+They're empty by default, and the account section on the Characters page
+stays hidden until all three are set, in a beta. Grinding Gear Games isn't
+registering new apps for now, so no build has them yet, and you can leave them
+out:
+
+- `POU_POE_CLIENT_ID` is the OAuth client id that Grinding Gear Games gave the app.
+- `POU_POE_CONTACT` is a contact that Grinding Gear Games can reach about the
+  app. It goes in the User-Agent of the requests to them.
+- `POU_POE_REDIRECT_PORTS` is the loopback ports on 127.0.0.1 that are registered
+  as redirects, separated by commas, such as `49082,49083,49084`. The sign-in
+  hears back on one of them.
+
+They go on the configure step with the beta option:
+
+```bash
+cmake -B build -G Ninja -DCMAKE_BUILD_TYPE=Release -DPOU_BETA=ON \
+    -DPOU_POE_CLIENT_ID=<client id> -DPOU_POE_CONTACT=<contact> \
+    -DPOU_POE_REDIRECT_PORTS=49082,49083,49084
+```
+
+See [Characters and Builds](Characters-and-Builds#your-path-of-exile-account-betas-only)
+for what the card does.
+
 ## Running it from the build folder
 
 The program is in the build folder, so you can run it without installing:

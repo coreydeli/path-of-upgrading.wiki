@@ -49,13 +49,13 @@ To see the guide again, start the program with `--setup`. If the program is alre
 
 ## 3. Add a character, or import a build
 
-You play one character at a time, and the app judges items for that character. You don't need a build to start. Add a character or import a build on the Import Character
+You play one character at a time, and the app judges items for that character. You don't need a build to start. Add a character or import a build on the Characters
 page, in the Gear Settings group of the sidebar.
 
 - To start from nothing, type a name under **Add a Character** and press **Add**. The new character is the one you play.
 - To start from your build, copy its code or link from Path of Building, paste it under **Import a Build**, and press **Import**. The gear and the build come with it, and the gear score is a general start until Path of Building weighs the build. If you have no character yet, one is made for the build.
 - You can also choose a `.xml` file with **From a File**, or pick a build saved in Path of Building's Builds folder under **Saved in Path of Building**.
-- If you equip gear or set stat weights before adding a character, the app makes one called **My character** and plays it. Rename it on the Import Character page.
+- If you equip gear or set stat weights before adding a character, the app makes one called **My character** and plays it. Rename it on the Characters page.
 
 More on this is on [Characters and Builds](Characters-and-Builds).
 

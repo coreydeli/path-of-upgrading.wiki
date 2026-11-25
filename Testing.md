@@ -42,6 +42,20 @@ Window tests use the offscreen platform. `initMain` in the test helpers sets
 `QTest::failOnWarning()`, so a Qt warning fails the test. Keep it that way: a
 warning is a bug to fix, not noise to skip.
 
+The main window's tests are in seven programs, one for each part of the
+window: `tst_mainwindow_pages`, `tst_mainwindow_gear`,
+`tst_mainwindow_settings`, `tst_mainwindow_looks`,
+`tst_mainwindow_popuplooks`, `tst_mainwindow_sidebar` and
+`tst_mainwindow_guide`. CTest runs them side by side, so the slowest one sets
+how long the whole run takes. They share their helpers in
+`tests/mainwindowtest.h`, in the `pou::windowtest` namespace.
+
+To add a window test, put it in the program for its part of the window. For a
+new part, add `tests/tst_mainwindow_<part>.cpp` and list it in
+`tests/CMakeLists.txt` with `pou_add_window_test`. Then give it a cost and a
+timeout with `set_tests_properties`, as the others have, so CTest starts the
+slow ones first.
+
 Some QML details matter in the window tests:
 
 - A ListView only makes its rows once it's laid out, so call `w.shown()` to

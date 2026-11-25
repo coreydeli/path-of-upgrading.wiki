@@ -3,11 +3,11 @@
 You can keep several characters. Each has its own gear, build, stat weights, ignored stats, gear score and resistances. You play one at a time, and the app judges items for that character.
 
 Your Gear is shown first when the app opens. You add characters and import builds on the
-Import Character page, in the Gear Settings group of the sidebar.
+Characters page, in the Gear Settings group of the sidebar.
 
-## The Import Character page
+## The Characters page
 
-The page is called **Import Character** in the sidebar, under **Gear Settings**.
+The page is called **Characters** in the sidebar, under **Gear Settings**.
 
 Your characters are listed under **Your Characters**. Each row shows the name and the build, or "No build imported", and where its gear score comes from: weighed by Path of Building for your build, a general start until Path of Building weighs it, or your stat weights alone.
 
@@ -20,7 +20,7 @@ To add one, type a name under **Add a Character** and press **Add**. The new cha
 
 ## My character
 
-You don't need to add a character before you use the app. If you equip gear or set stat weights with no character yet, the app makes one called **My character** and plays it. Rename it on the Import Character page.
+You don't need to add a character before you use the app. If you equip gear or set stat weights with no character yet, the app makes one called **My character** and plays it. Rename it on the Characters page.
 
 ## Importing a build
 
@@ -39,6 +39,23 @@ After an import, a message says what happened, or why the import failed. Some li
 - "That's a build for Path of Exile 1."
 - "That isn't a Path of Building code or a link to one."
 - "That link doesn't give a Path of Building code."
+
+## Your Path of Exile account (betas only)
+
+A beta can link your Path of Exile account and import a character from the game. It's the **Your Path of Exile account** section of the Characters page. It only shows in a beta built with the app's registration with Grinding Gear Games, which is set when the build is made. No build has that yet, because Grinding Gear Games isn't registering new apps for now. So this can't be used yet, and the section stays hidden.
+
+- **Link Your Account** opens the Path of Exile sign-in page in your browser. Sign in there. The app never sees your password. It waits for the website to send you back to a port on your own computer, and then it keeps the link. **Cancel** stops a sign-in that's still waiting.
+- **Unlink** takes the link away from the app. The app forgets it and removes it from your keyring.
+- **Revoke Access** opens your account's applications page on the Path of Exile website, where you can take the link away there as well.
+- Once you're linked, the card lists the characters on your account, with **Refresh** to ask for them again. **Import** brings one in as a character of its own, named after it, with its gear, from weapons and armour to jewellery, flasks, charms and jewels. That character is linked to the game character it came from.
+- After an import, that character's row says **Update From the Game** in place of Import. Updating puts its gear from the game on the same character, and keeps the name you gave it.
+- With Path of Building found, an import also makes a Path of Building build from the character's passive tree and skills. See [Path of Building](Path-of-Building).
+
+The link lasts 7 days from when you sign in, and Grinding Gear Games can refuse it sooner. Then the app drops it and asks you to link again.
+
+The trade site still uses your session ID, which you paste on the Trade page. The account link is separate from it.
+
+The section says the app isn't made or endorsed by Grinding Gear Games.
 
 ## Start profile on import
 

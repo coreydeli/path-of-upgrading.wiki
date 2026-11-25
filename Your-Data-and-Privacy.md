@@ -38,6 +38,11 @@ Your session ID (POESESSID) is not in any of them. It is in the system keyring:
 The app has no insecure fallback. If the keyring isn't running, the app can't
 keep your session ID, and it says so.
 
+A beta that can link a Path of Exile account keeps that link in the same
+keyring, under the name `poe-oauth`. The link is a refresh token and when it
+runs out. The access token is kept in memory only, and it's gone when the app
+closes.
+
 ## What the app sends
 
 The app talks to these places, and only these.
@@ -55,6 +60,15 @@ The app talks to these places, and only these.
 - poe.ninja, for currency prices, in a beta. While trade is on, the app asks for
   them every
   10 minutes by default, and you can change that on the Trade page.
+- The Path of Exile website and its API, for linking your account, in a beta
+  built with the app's registration. Linking opens the sign-in page in your
+  browser, so the app never sees your password. With the link, the app asks
+  for your account's characters, and for the one you import, its gear and
+  passive tree and skills. The link only goes to the Path of Exile website. The
+  requests name the app's version and the contact the build was made with, in
+  their User-Agent. Like any web request, they show your IP address to the
+  website. Revoke Access on the Characters page opens the website's page
+  where you can take the link away.
 - Path of Building, which runs on your computer with no network access. The
   Flatpak runs with `--unshare=network`, so it can't send anything out.
 
@@ -68,6 +82,7 @@ keyring. The update check runs in a release and in a beta alike.
 Don't post these in an issue, a chat or a screenshot:
 
 - your session ID (POESESSID),
+- your Path of Exile link, the `poe-oauth` entry in your keyring,
 - your settings file, or
 - your own Path of Building builds.
 
@@ -95,7 +110,8 @@ Cancel leaves everything as it is.
 
 Starting over removes your settings, your characters and imported builds, your
 gear, weights and item history, the saved site data and downloads, your session
-ID in the keyring, the autostart entry, and the app's hotkeys on your desktop.
+ID and your Path of Exile link in the keyring, the autostart entry, and the
+app's hotkeys on your desktop.
 It can't be undone.
 
 On Windows the cache is in `AppData\Local\path-of-upgrading`, and Start Over removes that whole folder.
@@ -107,7 +123,9 @@ the setup guide.
 
 To remove everything the app keeps, close the app, then remove the folders above.
 Remove the autostart entry as well if it's there. The session ID stays in
-the keyring until you sign out, or remove it with your keyring tool.
+the keyring until you sign out, or remove it with your keyring tool. Unlink
+your Path of Exile account on the Characters page first, so its link
+goes too.
 
 On Linux, removing the package doesn't remove these folders or the autostart
 entry, so turn off "Start with your desktop" before you uninstall. See

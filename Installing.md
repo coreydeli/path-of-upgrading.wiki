@@ -141,6 +141,8 @@ With "Install updates for me" on, which is the default, an AppImage or Windows u
 
 With the window hidden, a notification says a new version is out instead. On KDE, its Update button opens the window, where the dialog is. Windows tray messages have no button, so open the window from the tray icon's menu.
 
+If an update that the app installed by itself fails while the window is hidden, a notification called "The Update Didn't Finish" says which version it was and why. Its Open button shows the window. You can turn this notification off in your desktop's notification settings, under "An update didn't finish".
+
 The Updates page, in the Settings group of the sidebar, has these:
 
 - "Check for updates when the app starts", on by default. Turn it off and the app doesn't ask GitHub on its own, daily check included. Check Now still asks.

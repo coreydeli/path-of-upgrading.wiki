@@ -85,7 +85,7 @@ an item. See [Gear Score and Stat Weights](Gear-Score-and-Stat-Weights#where-the
 
 ## Import a build
 
-Import your build on the Import Character page, in the Gear Settings group of the sidebar. You can use:
+Import your build on the Characters page, in the Gear Settings group of the sidebar. You can use:
 
 - a Path of Building code,
 - the XML of a build,

@@ -166,6 +166,7 @@ The app doesn't look for updates on its own while "Check for updates when the ap
   app can't match them, so it doesn't install them. Wait for the next beta.
 - "Couldn't copy the update next to" followed by the AppImage's name, then "Is the folder writable?" The AppImage's folder can't be written to. Move the AppImage to a folder you own, then start it again.
 - "Couldn't replace" followed by the AppImage's name and the reason. The old AppImage is still there and still works.
+- "The Update Didn't Finish", a notification, when an update the app installed by itself failed while the window was hidden. It names the version and the reason, which is one of the messages above. Its Open button shows the window. You can turn it off in your desktop's notification settings, as "An update didn't finish".
 - A file ending in `.old` next to the AppImage. It's the version an update replaced. It goes once the new one has run for a minute. If the new one stopped before then, the next start puts the old one back.
 - "pkexec isn't installed, so the app can't ask for your password.", "The password prompt was turned away." or "pacman couldn't install it (it stopped with code N)." On Arch, the install didn't happen. The window shows the `sudo pacman -U` command, so you can run it yourself.
 - "PackageKit isn't available here: " followed by the reason. PackageKit, the desktop's software service, isn't running. The dialog shows the install command to run in a terminal.
