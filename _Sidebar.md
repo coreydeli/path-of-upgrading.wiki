@@ -13,6 +13,7 @@ Keys: F2 checks an item, Ctrl+Shift+D shows the trade results in a beta ([Hotkey
 - [Trade Results](Trade-Results)
 - [Hotkeys and the Overlay](Hotkeys-and-the-Overlay)
 - [Appearance](Appearance)
+- [Colors](Colors)
 - [Linux Desktops](Linux-Desktops)
 - [Windows](Windows)
 - [Your Data and Privacy](Your-Data-and-Privacy)

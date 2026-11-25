@@ -40,7 +40,7 @@ The verdict is the main word, in a banner under the title. The gear score sits i
 | Equipped | It is the item you have equipped |
 | Unique | A unique judged without Path of Building. Uniques have fixed mods, so they don't get a gear score. |
 
-Green is better and red is worse. "Colorblind-friendly colors" on the General page makes them blue and orange.
+Green is better and red is worse. "Colorblind-friendly colors" on the General page makes them blue and orange. Every other color in the app is on the [Colors](Colors) page.
 
 Under the score, a line says what it replaces, such as "vs Grim Crown", or "in your Helmet slot" for the item you have equipped.
 

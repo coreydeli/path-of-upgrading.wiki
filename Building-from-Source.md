@@ -118,6 +118,17 @@ cmake -B build -G Ninja -DCMAKE_BUILD_TYPE=Release -DPOU_BETA=ON \
 See [Characters and Builds](Characters-and-Builds#your-path-of-exile-account-betas-only)
 for what the card does.
 
+Two more are for trade searches as the linked account, once Grinding Gear
+Games offers them:
+
+- `POU_POE_TRADE_SCOPE` is the OAuth scope that allows trade searches.
+- `POU_POE_TRADE_URL` is the API address the searches go to. It has to be an
+  https address.
+
+There's no such scope or address yet, so both stay empty, and the Trade page
+only offers the session ID. With both set, it has a Search with choice
+between the session ID and the account.
+
 ## Running it from the build folder
 
 The program is in the build folder, so you can run it without installing:

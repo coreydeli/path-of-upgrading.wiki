@@ -28,6 +28,7 @@ It is made for Linux first, with KDE Plasma on Wayland as the first desktop, and
 - [Trade Results](Trade-Results): the results window and how it judges each listing.
 - [Hotkeys and the Overlay](Hotkeys-and-the-Overlay): the hotkeys, where the popup goes, and the tray icon.
 - [Appearance](Appearance): the look, colors, decorations and fonts, in the Settings group of the sidebar.
+- [Colors](Colors): what each color in the app means, and the Color Key page in the sidebar.
 - [Linux Desktops](Linux-Desktops): KDE Plasma, and what other desktops can and can't do.
 - [Windows](Windows): the installer, the zip, and running the app on Windows.
 - [Your Data and Privacy](Your-Data-and-Privacy): where settings, characters and the session ID are kept.

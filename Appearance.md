@@ -16,7 +16,7 @@ The Theme card has these settings:
   - **Cinder**: square and bold, with hard shadows and monospace labels.
 
   Under the picker, a line says what the look you picked is like. The look changes right away.
-- **Colors**: the look's own colors, or your desktop's. Dossier has the app's own dark colors, or your desktop's.
+- **Colors**: the look's own colors, or your desktop's. Dossier has the app's own dark colors, or your desktop's. What each color means is on the [Colors](Colors) page.
 - **Light or dark**: shown for a look that has a light version, when it uses its own colors. Your desktop's by default, or Light or Dark. Dossier is dark only.
 - **Decorations**: Full, the default, or Plain. In Dossier, Plain squares off the cut corners, leaves out the popup's fade and rise, and shows a listing's gear score as text rather than in a ring. In the other looks, Plain leaves out the animation.
 
